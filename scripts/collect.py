@@ -57,7 +57,11 @@ SEED_PRESS_MAP = {
     "starnewskorea.com": "스타뉴스", "sportschosun.com": "스포츠조선", "osen.co.kr": "OSEN",
     "dailian.co.kr": "데일리안", "biz.chosun.com": "조선비즈",
     "travelnbike.com": "트래블바이크뉴스", "traveltimes.co.kr": "여행신문",
-    "seoulilbo.co.kr": "서울일보",
+    "seoulilbo.co.kr": "서울일보", "mydaily.co.kr": "마이데일리", "insight.co.kr": "인사이트",
+    "newdaily.co.kr": "뉴데일리", "breaknews.com": "브레이크뉴스", "bbsi.co.kr": "BBS뉴스",
+    "getnews.co.kr": "글로벌경제신문", "weeklytoday.com": "위클리오늘", "thebigdata.co.kr": "빅데이터뉴스",
+    "tournews21.com": "투어코리아", "thedailypost.kr": "데일리포스트", "hansbiz.co.kr": "한스경제",
+    "dizzo.com": "디지틀조선일보", "dtnews24.com": "디트뉴스24",
 }
 
 
