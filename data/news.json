@@ -1,12 +1,12 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-18 16:45",
- "total": 98,
+ "updated_at": "2026-12-18 16:46",
+ "total": 99,
  "last_run": {
-  "at": "2026-12-18 16:45",
+  "at": "2026-12-18 16:46",
   "google": 99,
   "naver": 0,
-  "added": 0
+  "added": 1
  },
  "items": [
   {
@@ -188,7 +188,7 @@
   {
    "published_at": "2026-07-13 16:00",
    "title": "경주월드, 잇단 놀이기구 이상에 전면 휴장…시설 전반 정밀점검",
-   "press": "https://www.seoulilbo.co.kr/",
+   "press": "서울일보",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fdFBzZ0hjdDEwaEFmR2steEp6ZnF0Z0FoRVpDc29qWWpjTFEyRzlLVWozYkx4YmI0OVNhc3VDakNDZzBBSkstOExldHFza21ldHFnUjVTU3FHTEk5elRJRFk1UlBBbkFRaFJzUzZn?oc=5",
    "source": "google",
    "collected_at": "2026-12-18 16:44"
@@ -376,6 +376,14 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6a2d3dnF2RGYzbDRHQ3VQWTVJNlNuUDhsdVJGendCWlBOUkdKdkVmZXpRZmpOaGNMelI1SGF3SmpydmdkeHc3aHhEX0YtckhiMWxHcHhYODhPcEZVVWRGMml2Q0tMNjlVVmc?oc=5",
    "source": "google",
    "collected_at": "2026-12-18 16:44"
+  },
+  {
+   "published_at": "2026-07-12 16:00",
+   "title": "'경주월드 이틀 만에 또' 이번엔 롤러코스터 '드라켄' 멈춰 섰다…탑승객 24명 대피",
+   "press": "네이트",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYTXJKS2cteklSN0FRNElTNlpvRFRfSnIyeWp0REFQc2s4RUtyZEFBYmh5R2QtczMwcXZHUXNjTU4xOFBUcUROMDRNbjB0MmVjQm1n?oc=5",
+   "source": "google",
+   "collected_at": "2026-12-18 16:46"
   },
   {
    "published_at": "2026-07-12 16:00",
