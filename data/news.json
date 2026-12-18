@@ -1,12 +1,13 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-18 17:18",
+ "updated_at": "2026-12-18 17:24",
  "total": 134,
  "last_run": {
-  "at": "2026-12-18 17:17",
+  "at": "2026-12-18 17:23",
   "google": 99,
   "naver": 3,
-  "added": 0
+  "added": 0,
+  "excluded": 0
  },
  "items": [
   {
