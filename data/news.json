@@ -1,16 +1,16 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-18 18:07",
- "total": 127,
+ "updated_at": "2026-12-18 18:08",
+ "total": 130,
  "last_run": {
-  "at": "2026-12-18 18:07",
+  "at": "2026-12-18 18:08",
   "google": 99,
   "naver": 3,
-  "added": 2,
+  "added": 3,
   "excluded": 0,
   "no_keyword": 0,
-  "pending": 3,
-  "body_checks": 5,
+  "pending": 0,
+  "body_checks": 3,
   "url_resolved": "0/0"
  },
  "items": [
@@ -85,6 +85,17 @@
    "title": "'바가지 논란' 광장시장 300위 밖으로... 강릉·부산 시장은 첫 평가에 ...",
    "press": "인사이트",
    "url": "https://www.insight.co.kr/news/584933",
+   "source": "naver",
+   "collected_at": "2026-12-18 17:17",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": ""
+  },
+  {
+   "published_at": "2026-12-05 06:20",
+   "title": "시장·골목 뜨는데 광장시장은 추락…달라지는 韓관광 명소",
+   "press": "뉴스1",
+   "url": "https://www.news1.kr/industry/hotel-tourism/6376549",
    "source": "naver",
    "collected_at": "2026-12-18 17:17",
    "match": "body",
@@ -511,6 +522,17 @@
   },
   {
    "published_at": "2026-07-13 16:00",
+   "title": "이틀 만에 또 놀이기구 사고 경주월드 16일까지 임시 휴장(종합)",
+   "press": "뉴스1",
+   "url": "https://www.news1.kr/local/daegu-gyeongbuk/6225800",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "8",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01bXIzSlZiM3FfSVdGTVFfSU9iN1pPQkNsSXA2UXBOemlmcGpocmxmQU9VWWtFRlBwUzVUSC1GNlR2bjl3TXpTbFdJN1VJNzJVZ2VnNXZvNk5aNGRhekow?oc=5"
+  },
+  {
+   "published_at": "2026-07-13 16:00",
    "title": "이틀 만에 또 놀이기구 사고 경주월드 16일까지 임시 휴장",
    "press": "동아일보",
    "url": "https://www.donga.com/news/Society/article/all/20260713/134285560/1",
@@ -563,6 +585,17 @@
    "match": "title",
    "hits": "12",
    "gnews_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tOWg1ZzRvRXYzWGJyOEJlNDNYRXJhT2pIbkxEWFVsblhkWXBCLWlDb3pDQndxQ3o2VlJWQkhBRzc4U2tNQS1KYVBMdXBkQk54dXpR?oc=5"
+  },
+  {
+   "published_at": "2026-07-13 16:00",
+   "title": "관람차 추락 이틀 만에 롤러코스터 정지…경주월드 16일까지 휴장",
+   "press": "뉴스1",
+   "url": "https://www.news1.kr/local/daegu-gyeongbuk/6225623",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "7",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3MFBQeUY1U3phMmxhREQ0ZXZaeEdUeENfemZKZnJSYklQVXJ3aTBoMjc4ajlmT1BKNnlFRGdEdEJuWHlfWDRPQ3FFWlBVZVJMVmNFNGRwdVFoUWxqRTBr?oc=5"
   },
   {
    "published_at": "2026-07-13 16:00",
