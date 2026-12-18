@@ -151,13 +151,33 @@ def fetch_naver(press_map: dict, known_keys: set) -> list[dict]:
     if not (cid and secret):
         print("· 네이버 API 키가 없어 네이버 수집은 건너뜀")
         return []
-    headers = {"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": secret}
+    q = urllib.parse.quote(KEYWORD)
+    # 2026-07 이후 새 키는 NAVER API HUB(네이버 클라우드)에서만 발급된다.
+    # 예전 개발자센터 키(2027-06-30까지 동작)도 쓸 수 있게 두 주소를 차례로 시도한다.
+    endpoints = [
+        ("https://naverapihub.apigw.ntruss.com/search/v1/news?format=json&",
+         {"X-NCP-APIGW-API-KEY-ID": cid, "X-NCP-APIGW-API-KEY": secret}),
+        ("https://openapi.naver.com/v1/search/news.json?",
+         {"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": secret}),
+    ]
+    base = headers = None
+    errors = []
+    for b, h in endpoints:
+        try:
+            first = json.loads(http_get(f"{b}query={q}&display=100&start=1&sort=date", h, retries=1))
+            base, headers = b, h
+            print(f"· 네이버 API 사용: {b.split('/')[2]}")
+            break
+        except Exception as e:  # noqa: BLE001
+            errors.append(str(e))
+    if base is None:
+        raise RuntimeError("네이버 API 인증 실패 (키 또는 사용 API 설정 확인): " + " | ".join(errors))
+
     out = []
     for start in range(1, 1001, 100):  # API 한도: start ≤ 1000
-        q = urllib.parse.quote(KEYWORD)
-        url = (f"https://openapi.naver.com/v1/search/news.json"
-               f"?query={q}&display=100&start={start}&sort=date")
-        items = json.loads(http_get(url, headers)).get("items", [])
+        data = first if start == 1 else json.loads(
+            http_get(f"{base}query={q}&display=100&start={start}&sort=date", headers))
+        items = data.get("items", [])
         new_in_page = 0
         for it in items:
             title, desc = clean_text(it.get("title")), clean_text(it.get("description"))
