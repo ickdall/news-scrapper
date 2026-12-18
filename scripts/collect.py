@@ -57,6 +57,7 @@ SEED_PRESS_MAP = {
     "starnewskorea.com": "스타뉴스", "sportschosun.com": "스포츠조선", "osen.co.kr": "OSEN",
     "dailian.co.kr": "데일리안", "biz.chosun.com": "조선비즈",
     "travelnbike.com": "트래블바이크뉴스", "traveltimes.co.kr": "여행신문",
+    "seoulilbo.co.kr": "서울일보",
 }
 
 
@@ -126,7 +127,7 @@ def fetch_google(press_map: dict) -> list[dict]:
         title = clean_text(it.findtext("title", ""))
         src = it.find("source")
         press = clean_text(src.text) if src is not None and src.text else ""
-        if src is not None and src.get("url") and press:
+        if src is not None and src.get("url") and press and "." not in press:
             press_map.setdefault(domain_of(src.get("url")), press)
         if press and title.endswith(f" - {press}"):
             title = title[: -len(press) - 3].strip()
@@ -229,7 +230,8 @@ def merge(rows: list[dict], new: list[dict], now: str) -> int:
 def main() -> int:
     press_map = dict(SEED_PRESS_MAP)
     if PRESS_MAP_PATH.exists():
-        press_map.update(json.loads(PRESS_MAP_PATH.read_text(encoding="utf-8")))
+        learned = json.loads(PRESS_MAP_PATH.read_text(encoding="utf-8"))
+        press_map.update({k: v for k, v in learned.items() if "." not in v})
     rows = load_rows()
     for r in rows:  # 예전에 도메인으로 저장된 언론사명도 정리
         if "." in r["press"]:
