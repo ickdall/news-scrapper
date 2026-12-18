@@ -32,7 +32,8 @@ PRESS_MAP_PATH = DATA_DIR / "press_map.json"
 EXCLUDE_PATH = DATA_DIR / "exclude.csv"
 
 KST = timezone(timedelta(hours=9))
-FIELDS = ["published_at", "title", "press", "url", "source", "collected_at", "match"]
+FIELDS = ["published_at", "title", "press", "url", "source", "collected_at", "match", "hits"]
+MIN_BODY_HITS = 1  # 제목에 없을 때: 본문에 최소 이만큼 나와야 저장
 MAX_BODY_CHECKS = 80  # 한 번 실행에서 본문을 확인할 최대 기사 수
 UA = "Mozilla/5.0 (compatible; news-tracker/1.0)"
 
@@ -125,8 +126,10 @@ def decode_html(raw: bytes, content_type: str) -> str:
     return raw.decode("utf-8", "ignore")
 
 
-def body_mentions_keyword(url: str) -> bool | None:
-    """기사 페이지 본문에 키워드가 있는지. 페이지를 못 열면 None.
+def body_mentions_keyword(url: str) -> tuple[int, bool] | None:
+    """기사 페이지에서 (본문 속 키워드 횟수, 리드 문단에 있는지). 페이지를 못 열면 None.
+
+    리드 문단은 언론사가 페이지에 넣는 요약(meta description / og:description)으로 본다.
 
     메뉴·사이드바의 '많이 본 뉴스' 같은 다른 기사 제목에 걸리지 않도록
     script/style/nav/header/footer/aside 와 목록(ul/ol)을 빼고 찾는다.
@@ -139,11 +142,17 @@ def body_mentions_keyword(url: str) -> bool | None:
             text = decode_html(r.read(3_000_000), r.headers.get("Content-Type", ""))
     except Exception:  # noqa: BLE001
         return None
+    lead = ""
+    for tag in re.findall(r"(?is)<meta\b[^>]*>", text):
+        if re.search(r"""(?:name|property)\s*=\s*["'](?:og:)?description["']""", tag, re.I):
+            m = re.search(r"""content\s*=\s*(["'])(.*?)\1""", tag, re.S)
+            if m:
+                lead += " " + html.unescape(m.group(2))
     text = re.sub(r"(?is)<!--.*?-->", " ", text)
     for tag in ("script", "style", "noscript", "nav", "header", "footer", "aside", "ul", "ol", "select"):
         text = re.sub(rf"(?is)<{tag}\b.*?</{tag}>", " ", text)
     text = html.unescape(re.sub(r"<[^>]+>", " ", text))
-    return KEYWORD in text
+    return text.count(KEYWORD), KEYWORD in lead
 
 
 def lookup_press(domain: str, press_map: dict) -> str:
@@ -301,7 +310,9 @@ def save(rows: list[dict], press_map: dict, stats: dict) -> None:
 class Verifier:
     """제목이나 본문에 키워드가 있는 기사만 통과시킨다.
 
-    match 값: title(제목에 있음) / body(본문에서 확인) /
+    제목에 없으면 본문(메뉴·사이드바·기사 목록 제외)에 MIN_BODY_HITS번 이상 나와야 한다.
+
+    match 값: title(제목에 있음) / body(본문에서 확인, hits=본문 속 횟수) /
               summary(본문 페이지를 못 열어 네이버 요약문으로 판단, 다음 실행에서 다시 확인)
     """
 
@@ -317,9 +328,11 @@ class Verifier:
         self.checks += 1
         found = body_mentions_keyword(row.get("url", ""))
         time.sleep(0.2)
-        if found is True:
-            return "body"
-        if found is None and (row.get("_summary_hit") or row.get("match") == "summary"):
+        if found is not None:
+            hits, in_lead = found
+            row["hits"] = str(hits)
+            return "body" if hits >= MIN_BODY_HITS or in_lead else None
+        if (row.get("_summary_hit") or row.get("match") == "summary"):
             return "summary"
         return None
 
@@ -328,7 +341,7 @@ def recheck(rows: list[dict], v: Verifier) -> list[dict]:
     """이미 저장된 기사 중 제목에 키워드가 없고 본문 확인 전인 것을 다시 본다."""
     kept = []
     for r in rows:
-        if r.get("match") in ("title", "body"):
+        if r.get("match") == "title" or (r.get("match") == "body" and r.get("hits")):
             kept.append(r)
             continue
         if not r.get("match"):  # 이전 버전으로 저장된 기사: 그때 제목·요약으로 이미 걸렀음
@@ -339,7 +352,7 @@ def recheck(rows: list[dict], v: Verifier) -> list[dict]:
             kept.append(r)
         else:
             v.rejected += 1
-            print(f"  - 삭제(제목·본문에 '{KEYWORD}' 없음): {r['press']} | {r['title'][:40]}")
+            print(f"  - 삭제(제목에 없고 본문 {r.get('hits') or 0}회): {r['press']} | {r['title'][:40]}")
     return kept
 
 
@@ -412,7 +425,7 @@ def main() -> int:
         stats["errors"] = errors
     save(rows, press_map, stats)
     print(f"✓ 새 기사 {added}건 추가, 제외 목록으로 {removed}건 삭제, "
-          f"키워드 없음으로 {verifier.rejected}건 제외 (본문 확인 {verifier.checks}건, 누적 {len(rows)}건)")
+          f"기준 미달로 {verifier.rejected}건 제외 (본문 확인 {verifier.checks}건, 누적 {len(rows)}건)")
     return 1 if errors and not fetched else 0
 
 
