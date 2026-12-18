@@ -1,0 +1,44 @@
+name: 뉴스 수집
+
+on:
+  schedule:
+    # 3시간마다 (UTC 기준 17분. 정각은 GitHub 서버가 붐벼 지연이 잦음)
+    - cron: "17 */3 * * *"
+  workflow_dispatch: {}   # Actions 탭에서 수동 실행 가능
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 뉴스 수집
+        env:
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+        run: python scripts/collect.py
+
+      - name: 변경 사항 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "변경 없음"
+          else
+            ADDED=$(python -c "import json;print(json.load(open('data/news.json'))['last_run'].get('added',0))")
+            git commit -m "data: 뉴스 수집 (+${ADDED}건)"
+            git pull --rebase --quiet
+            git push
+          fi
