@@ -29,6 +29,7 @@ DATA_DIR = ROOT / "data"
 CSV_PATH = DATA_DIR / "news.csv"
 JSON_PATH = DATA_DIR / "news.json"
 PRESS_MAP_PATH = DATA_DIR / "press_map.json"
+EXCLUDE_PATH = DATA_DIR / "exclude.csv"
 
 KST = timezone(timedelta(hours=9))
 FIELDS = ["published_at", "title", "press", "url", "source", "collected_at"]
@@ -201,6 +202,40 @@ def fetch_naver(press_map: dict, known_keys: set) -> list[dict]:
 
 
 # ------------------------------------------------------------------------ store
+def load_excludes() -> list[tuple[str, str]]:
+    """data/exclude.csv 의 (종류, 값) 목록. '#'으로 시작하는 줄은 무시한다.
+
+    종류: url(그 주소의 기사) / title(기사명이 정확히 같은 기사)
+          press(그 언론사의 모든 기사) / contains(기사명에 그 말이 들어간 기사)
+    """
+    if not EXCLUDE_PATH.exists():
+        return []
+    rules = []
+    with EXCLUDE_PATH.open(encoding="utf-8-sig", newline="") as f:
+        lines = [l for l in f if l.strip() and not l.lstrip().startswith("#")]
+    for r in csv.DictReader(lines):
+        kind = (r.get("type") or "").strip().lower()
+        value = (r.get("value") or "").strip()
+        if kind in ("url", "title", "press", "contains") and value:
+            rules.append((kind, value))
+        elif kind or value:
+            print(f"! exclude.csv 규칙을 이해하지 못함: {kind},{value}", file=sys.stderr)
+    return rules
+
+
+def is_excluded(row: dict, rules: list[tuple[str, str]]) -> bool:
+    for kind, value in rules:
+        if kind == "url" and row.get("url", "").strip() == value:
+            return True
+        if kind == "title" and norm_title(row.get("title", "")) == norm_title(value):
+            return True
+        if kind == "press" and row.get("press", "").strip() == value:
+            return True
+        if kind == "contains" and value.replace(" ", "") in row.get("title", "").replace(" ", ""):
+            return True
+    return False
+
+
 def load_rows() -> list[dict]:
     if not CSV_PATH.exists():
         return []
@@ -257,6 +292,10 @@ def main() -> int:
         learned = json.loads(PRESS_MAP_PATH.read_text(encoding="utf-8"))
         press_map.update({k: v for k, v in learned.items() if "." not in v})
     rows = load_rows()
+    excludes = load_excludes()
+    before = len(rows)
+    rows = [r for r in rows if not is_excluded(r, excludes)]
+    removed = before - len(rows)
     for r in rows:  # 예전에 도메인으로 저장된 언론사명도 정리
         if "." in r["press"]:
             r["press"] = lookup_press(r["press"].lower(), press_map)
@@ -275,12 +314,14 @@ def main() -> int:
             print(f"! {name} 수집 실패: {e}", file=sys.stderr)
 
     # Google 을 먼저 넣고 네이버로 원문 URL 을 보강
+    fetched = [n for n in fetched if not is_excluded(n, excludes)]
     added = merge(rows, fetched, now)
     stats["added"] = added
+    stats["excluded"] = removed
     if errors:
         stats["errors"] = errors
     save(rows, press_map, stats)
-    print(f"✓ 새 기사 {added}건 추가 (누적 {len(rows)}건)")
+    print(f"✓ 새 기사 {added}건 추가, 제외 목록으로 {removed}건 삭제 (누적 {len(rows)}건)")
     return 1 if errors and not fetched else 0
 
 
