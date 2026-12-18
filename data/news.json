@@ -1,17 +1,17 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-19 05:27",
- "total": 134,
+ "updated_at": "2026-12-19 08:51",
+ "total": 137,
  "last_run": {
-  "at": "2026-12-19 05:27",
+  "at": "2026-12-19 08:51",
   "google": 99,
   "naver": 3,
-  "added": 4,
+  "added": 3,
   "excluded": 0,
   "no_keyword": 0,
   "pending": 0,
-  "body_checks": 4,
-  "url_resolved": "4/4"
+  "body_checks": 3,
+  "url_resolved": "3/3"
  },
  "items": [
   {
@@ -222,6 +222,17 @@
    "match": "title",
    "hits": "3",
    "gnews_url": ""
+  },
+  {
+   "published_at": "2026-11-30 19:55",
+   "title": "영덕군청소년상담복지센터, 또래상담자 힐링데이 개최…경주월드서 교류",
+   "press": "국제뉴스",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3767887",
+   "source": "google",
+   "collected_at": "2026-12-19 08:51",
+   "match": "title",
+   "hits": "3",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tS0p3emtLN1pYZFlfdEJlMnFIV1pTaEVJWXlPczh4MEJXb3ZBNGZxYkJrUDZ1RjMtcU1tM1dhSVpmSFlQRnVjMXBWcmZHbHJNUFhwa193OEo1eTJxdzFIaDhKaDBJaUJEaVBqN1lB?oc=5"
   },
   {
    "published_at": "2026-11-30 19:28",
@@ -805,6 +816,17 @@
    "match": "title",
    "hits": "9",
    "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92c2VFNVp2bmI3OUN0Y1FLS2VmNHNTWVEzWlNONWZZejNKMXpFby1NM1pDMExMN2ZZT0JFWWlfYUdXX2ZFR2VLS0RIUE5QMFlqcEdMUkJ4emNFaE5aNHNDVkpDNlRiVXp5eTFoYnBn?oc=5"
+  },
+  {
+   "published_at": "2026-07-12 16:00",
+   "title": "경주월드 불안감 커져... 관람차 추락 이어 '드라켄' 급정지, 사고 연이어",
+   "press": "경북신문",
+   "url": "https://www.kbsm.net/news/view.php?idx=526439",
+   "source": "google",
+   "collected_at": "2026-12-19 08:51",
+   "match": "title",
+   "hits": "10",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYNmtMYWNXa3dDaHdSRG9VdUc4dWRGNl9OdlFKamhhRC1rdk1VVGp2WlB3WVotUXhDVG95WFdXakVIZERHcjk5dDI2d1k1VWJTMnk4aXhMNDc?oc=5"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -1465,6 +1487,17 @@
    "match": "title",
    "hits": "6",
    "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsSVdVZmpZZHc5RDRJVllMaXA2bTh3bXN1UXVmVGl0dE43d00zZnQxdG9GZkpvSkZSQWJHS1NHaGwwWTJudU1HMXRXRXhwWHZQR1NMUmZET2p3aWvSAWBBVV95cUxNUUZEZHhYY1BjZmRUR3JhZnlZY2xUQkpaaGd2YUxWcjh3WHdqLXRENnJaUTRJUnhVZllidHJxZHRpLVJRSmpPOUtOVXJpa29YbHV4Y0hEUjJmZzI5TVpja3o?oc=5"
+  },
+  {
+   "published_at": "2026-06-26 16:00",
+   "title": "경주월드, 5년간 1억원 기부…나눔명문기업 가입",
+   "press": "매일경제 마켓",
+   "url": "https://stock.mk.co.kr/news/view/1111118",
+   "source": "google",
+   "collected_at": "2026-12-19 08:51",
+   "match": "title",
+   "hits": "6",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NVndyTC02SHN2M3U2S2VRRF9WcjlsMGlPRzBuNkctdEJVUXowUllkNndxSWFLMUZNcG5oT2Z5S0VrNWE2WTVEcEdTNmY1ZnNGS1E?oc=5"
   },
   {
    "published_at": "2026-06-26 16:00",
