@@ -1,13 +1,15 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-18 17:26",
- "total": 132,
+ "updated_at": "2026-12-18 17:31",
+ "total": 130,
  "last_run": {
-  "at": "2026-12-18 17:26",
+  "at": "2026-12-18 17:31",
   "google": 99,
   "naver": 3,
   "added": 0,
-  "excluded": 2
+  "excluded": 0,
+  "no_keyword": 2,
+  "body_checks": 33
  },
  "items": [
   {
@@ -16,7 +18,8 @@
    "press": "경상일보",
    "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075269",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-12-15 07:49",
@@ -24,7 +27,8 @@
    "press": "매일경제",
    "url": "https://www.mk.co.kr/article/12234286",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-12-14 15:36",
@@ -32,7 +36,8 @@
    "press": "빅데이터뉴스",
    "url": "https://www.thebigdata.co.kr/view.php?ud=202612141456291460d0a8833aad_23",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-12-09 17:06",
@@ -40,7 +45,8 @@
    "press": "대경일보",
    "url": "https://www.dkilbo.com/news/articleView.html?idxno=563912",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-12-07 04:00",
@@ -48,7 +54,8 @@
    "press": "머니투데이",
    "url": "https://www.mt.co.kr/living/2026/12/07/2026120619182346629",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-12-06 08:00",
@@ -56,7 +63,8 @@
    "press": "머니투데이",
    "url": "https://www.mt.co.kr/living/2026/12/07/2026120409432762265",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-12-05 07:28",
@@ -64,7 +72,8 @@
    "press": "인사이트",
    "url": "https://www.insight.co.kr/news/584933",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-12-05 06:20",
@@ -72,7 +81,8 @@
    "press": "뉴스1",
    "url": "https://www.news1.kr/industry/hotel-tourism/6376549",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "summary"
   },
   {
    "published_at": "2026-12-04 18:52",
@@ -80,7 +90,8 @@
    "press": "위클리오늘",
    "url": "http://www.weeklytoday.com/news/articleView.html?idxno=804680",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-12-04 17:15",
@@ -88,7 +99,8 @@
    "press": "마이데일리",
    "url": "https://www.mydaily.co.kr/page/view/2026120417115801079",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-12-03 18:38",
@@ -96,7 +108,8 @@
    "press": "아시아경제",
    "url": "https://view.asiae.co.kr/article/2026120318185075100",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-12-02 20:58",
@@ -104,15 +117,8 @@
    "press": "투어코리아",
    "url": "https://www.tournews21.com/news/articleView.html?idxno=149743",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
-  },
-  {
-   "published_at": "2026-12-02 18:40",
-   "title": "야놀자리서치 '관광지 500' 1티어 28곳 교체…비수도권 72곳으로 늘었다",
-   "press": "디지틀조선일보",
-   "url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/02/2026120280223.html",
-   "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-12-02 18:25",
@@ -120,7 +126,8 @@
    "press": "이데일리",
    "url": "https://www.edaily.co.kr/News/Read?newsId=04339446645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-12-02 18:08",
@@ -128,7 +135,8 @@
    "press": "한국경제",
    "url": "https://www.hankyung.com/article/202612024326g",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-12-02 17:00",
@@ -136,7 +144,8 @@
    "press": "베이비뉴스",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXamZ6bjd6WlhkejdVLW8xRURJMFhnTml2Y0V5UXRRRkFkOTNyYnE3d25iOWdrVk1XeGFJNTNOLXl6RXJDUG5KZ0VGRFEtMjJsanc?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-12-02 16:58",
@@ -144,7 +153,8 @@
    "press": "한국경제",
    "url": "https://www.hankyung.com/article/2026120238231",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-12-02 16:40",
@@ -152,7 +162,8 @@
    "press": "데일리포스트",
    "url": "https://www.thedailypost.kr/news/articleView.html?idxno=117524",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-12-01 15:42",
@@ -160,7 +171,8 @@
    "press": "BBS뉴스",
    "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122220",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-11-30 19:56",
@@ -168,7 +180,8 @@
    "press": "국제뉴스",
    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3767887",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "title"
   },
   {
    "published_at": "2026-11-30 19:28",
@@ -176,7 +189,8 @@
    "press": "경북도민일보",
    "url": "https://www.hidomin.com/news/articleView.html?idxno=731761",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-11-29 15:32",
@@ -184,7 +198,8 @@
    "press": "경북도민일보",
    "url": "https://www.hidomin.com/news/articleView.html?idxno=731531",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-11-28 17:16",
@@ -192,7 +207,8 @@
    "press": "헤럴드경제",
    "url": "https://biz.heraldcorp.com/article/10952515?ref=naver",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-11-28 05:02",
@@ -200,7 +216,8 @@
    "press": "아주경제",
    "url": "https://www.ajunews.com/view/20261128015128596",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-11-27 22:36",
@@ -208,7 +225,8 @@
    "press": "글로벌경제신문",
    "url": "https://www.getnews.co.kr/news/articleView.html?idxno=888725",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-11-27 19:10",
@@ -216,7 +234,8 @@
    "press": "BBS뉴스",
    "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121497",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-11-27 17:24",
@@ -224,7 +243,8 @@
    "press": "위클리오늘",
    "url": "http://www.weeklytoday.com/news/articleView.html?idxno=803795",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-11-27 16:20",
@@ -232,7 +252,8 @@
    "press": "한스경제",
    "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888111",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-11-27 16:16",
@@ -240,15 +261,8 @@
    "press": "디트뉴스24",
    "url": "http://www.dtnews24.com/news/articleView.html?idxno=817761",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
-  },
-  {
-   "published_at": "2026-11-27 15:06",
-   "title": "경주시, 경북 첫 ‘나눔명문기업 명예의 전당’ 조성",
-   "press": "뉴데일리",
-   "url": "https://tk.newdaily.co.kr/site/data/html/2026/11/27/2026112750229.html",
-   "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-11-27 14:12",
@@ -256,7 +270,8 @@
    "press": "이로운넷",
    "url": "https://www.eroun.net/news/articleView.html?idxno=96753",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-11-27 13:34",
@@ -264,7 +279,8 @@
    "press": "브레이크뉴스",
    "url": "http://www.breaknews.com/1254638",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-11-27 13:20",
@@ -272,7 +288,8 @@
    "press": "뉴시스",
    "url": "https://www.newsis.com/view/NISX20261127_0003886133",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-11-27 10:10",
@@ -280,7 +297,8 @@
    "press": "BBS뉴스",
    "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121309",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-11-25 07:00",
@@ -288,7 +306,8 @@
    "press": "조선비즈",
    "url": "https://biz.chosun.com/topics/topics_social/2026/11/25/J3TQGZKCK5C4JG5OR3GGBTKSVY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
    "source": "naver",
-   "collected_at": "2026-12-18 17:17"
+   "collected_at": "2026-12-18 17:17",
+   "match": "body"
   },
   {
    "published_at": "2026-11-22 17:00",
@@ -296,7 +315,8 @@
    "press": "웹이코노미",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzdFZqdklKOTlZZ1VreUlORS1TVHZwazc0YWNzckloVVdXTG5pYmJlcmVGLUQtLW9wRFVKRWFyMlFocUhTTnVCR3oyTlRfbmhpcmZaNWhzT1VTQTl1TkNDUTBxc2ZIQVlBVlBzZGp1R05xQQ?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-09-23 16:00",
@@ -304,7 +324,8 @@
    "press": "울진투데이",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kSEdfU2ZLR2ZuOFZCSWlUNm1ud0M0VE9fVUFPNEhsTVhJSEFNdkIxYWJHdHl6aDhCdVlhY29ERldvTi1tNFhlazhwSW4tWjRaWW96eTltVW91V3EwZUpPN0pyMl81ZmtPR3FMOQ?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-08-07 16:00",
@@ -312,7 +333,8 @@
    "press": "더쎈뉴스",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5RXlUd2hNN09nRldjQmpaM2xyTHNYWElWSlpwTGxZdWdWU01Lc2VUcmREQ1piWG10U1d6V1BMeXJQaDZmY2c5bjdYNWlSRTZLeHZBQUI0UVdHeENDTXVSQUVHT3dXYi01?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-08-05 16:00",
@@ -320,7 +342,8 @@
    "press": "이데일리",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcnk2cVJ5UlMyOUtBX0o0ekpMdzNiRUt2Zll2dXNkWUh5akRscFF2dC12QW83ZURSeW5jZ0R1VE1fZWpJd2w3RWJrSnNRTGFJWUtwbERkbTJqaXBtamVYSnJ5R3pWMWpicXFZVmFkTWNUb3Y5ckE4QkpjNnJfWElKNQ?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-08-02 16:00",
@@ -328,7 +351,8 @@
    "press": "비욘드포스트",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsWUxpY2trUXdrMi1IUkZzVmtKWUJzRnpqbElqRVAxc3cwakctV0kzTVcycUxWbzZNWmJzNWYtNGpBa3E5Smc2NXU3RS1UZS00bkFJSHBfbEh3cjQtc3J6OGNZd3RKSDBlV0Fad2lpUzg4NnN0cXlvd1lyUVg?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-30 16:00",
@@ -336,7 +360,8 @@
    "press": "서울신문",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uZTRQMmNFblRZVzZTMkdpZmFIbXhTN0JEYzBILUxrZHNESlFIV1lubHRjSDV0MkJYNDVYeHdNU3ZsMlREclNiRkpPQmlaUzh4Zmx1ZTQ3dnRvREdJTXpuaDlBcXlySElVX0NGLVk4Zw?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-30 16:00",
@@ -344,7 +369,8 @@
    "press": "서울Pn",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fYTRUTi1aMEtYei01ZlNDUjh6YVRNbGE2NXA1WnlkU3I3RFlJaFhaMUNtZHQ4NmhQSkktVWJjTVV6cWJ5Wkt5TTdhUXBsRWczOFpxRU40WlNPWnhkVnJOVGd5RnJRZnNKYXVUNTVn?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-21 16:00",
@@ -352,7 +378,8 @@
    "press": "대구일보",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VRzlSZTJyTGtiMGx6WEd6czRhOXFTcTdfRzhfZ3JwWjEyMjdKRTV6LURfbTVhaEZoZXJxR3NCUkZPOFNkT3NjMWJ5SS1BTFFHMjdsZ1V2Um5FSGd1TVQ2VUkzejMtSWty?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-14 16:00",
@@ -360,7 +387,8 @@
    "press": "SBS 뉴스",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UbG5ZcF9tSDIxSDdrWnc0UUtrN0g0T0hfMjZYMGt2bGhsSk1pLTRpYnUwRTVjRUFROENwc0pydHAtVUhqR1o0THlWUnpTT3hXdmczaEFhTGR1MEpJa0x6SDNqNzBRcGEtMVHSAWZBVV95cUxPeUZnYjI4aTdGTE1IV2o4MTF2UVJDYXVMRE9BVWEyU1ZBb3Z5Unh1WHhFVHF3cC16YW1iTlJiNWNDdFNrcE9lbTdHeUoyeXEyTnZwRUtwa1N4WWh1YkFSQ2Qzc1loa0E?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-14 16:00",
@@ -368,7 +396,8 @@
    "press": "대구MBC",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9haExEdkh5bUVoNGphRU9pSzdBY3lNN2RHYm1JREhiS0lxcjBfUTR0Y1RKc2t1UEJPR0dVc2RQUDdmSEhqTXQ3bUNiakM?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-14 16:00",
@@ -376,7 +405,8 @@
    "press": "대구일보",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FUGJLdDlPQnBYbWNuR1oyVlZiRWJGb2NRSzM2SDhpQWFBNkFCZUFnWTYzNkgwd2NwQmZMTVBEa2lfNGh2VjgxMXlEZEVlUW1Nd1NvLVN1NGdtbHNkTEZEb0hmbG16Z1ZH?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-13 16:00",
@@ -384,7 +414,8 @@
    "press": "이데일리",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSlhfblBXN1NEcXJmNm50Ui1tN3lEa1JGUmx2ckRaaXZLNWZESGdTMU1sUVdyR0V5eVNkYU1LRms0ZHctRjVQa0EwcjVpcG4yVVlPV0gzNW1mTEc2TGFPTV9MOXIxVFFEQWRDRFZ1eXJhX2xtemtJZTlCSklRMGtJUw?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-13 16:00",
@@ -392,7 +423,8 @@
    "press": "YTN",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41MU5Ib0ZUaXdXcm9PcS0tR05pMVU3UXVvcVh1eUxFX2xJYmJyMkRKaUhlWlZrZExZaWRwUWU2Rm8zZzBHdmRtUmVZWFM5WnZOMzg3QWkzLTZfQXE2Zmc?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-13 16:00",
@@ -400,7 +432,8 @@
    "press": "뉴스1",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01bXIzSlZiM3FfSVdGTVFfSU9iN1pPQkNsSXA2UXBOemlmcGpocmxmQU9VWWtFRlBwUzVUSC1GNlR2bjl3TXpTbFdJN1VJNzJVZ2VnNXZvNk5aNGRhekow?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-13 16:00",
@@ -408,7 +441,8 @@
    "press": "동아일보",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Wa2Qxa0dOeGwzZUFVTGFDbEktTjJHSHZ2SGhwSEJLUk5KaU1Yc1FVUEhtaWdVUURvRlZKWEtmXzJfSnRVb3IteDdHYThvUjFQTGpiZFFxNnNYbHRFOElkSnJWeGpfVmJCdmYyNVVPX1dPSzdxd1HSAWZBVV95cUxOQ0pqTXJrclc4Z2xpcWw3ajlBVVhyc2NaeV9TbXFONlE0WHdmTElLOGh2bUE5MTM2OWsxQXozT1V5aFpZU3R2QWJ3MzFPd3JHOUQ2eWczTmFWUEVuNGFUOWRZeGVLOUE?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 17:07"
+   "collected_at": "2026-12-18 17:07",
+   "match": "title"
   },
   {
    "published_at": "2026-07-13 16:00",
@@ -416,7 +450,8 @@
    "press": "SBS 뉴스",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Pb3pIa3FaYVdSMDRLMFl3ZG1ZY0FvUWZqNEVCTHB1cWVzcG5XLWdvWnFVd0NDcGJCa2xjZjZKRlZLcFRLS0Z1UVc1XzF5c2FIN2hlOXQzdk9NLTlnYVNwYkt1bmdMYVY2MlE?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-13 16:00",
@@ -424,7 +459,8 @@
    "press": "아주경제",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvUjBRdFNOZUR6c0haSktDdElwLWhCbzQ5V0dtdk0tNElrYVIwWVMtYkgzaEdpNjRpQ3BsOHNJRHFBLXhBUmJORmlXZzFjc19iV1pqYnhsRmdzZ9IBWEFVX3lxTFBwUTNIN1RFU3VsSjlYTDRIZ1VSOVBDNllPNmhzS0dSWjc0Nkl3dlFMVGhLODhaSWNmejZfS1JZMHNnVjhQVTdCY3pNckpnZkphWkhxVl9IT08?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-13 16:00",
@@ -432,7 +468,8 @@
    "press": "머니투데이",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Dc1lqVXBadVdFWlozZFRMb29XUGtua1dxSDBneWt6U1VpR1ViaXZqT1h1NzdHNXlEb1ZPRWF5TEkxNHFrbkNfUmpTazhQN1dtQ19YQjBEQlBmZXhWcEdpRi1mZzJNTm5CZVVF0gFwQVVfeXFMTVIxTDcwd2tITUY2NkdSdDNXZmRoQktNYmFzcXBaTG14ZVdJZ0gzV0FaOGZnQXllRVNpbC05dVVib1VDcngzS3R4QWpqOUxfdFdoaFFzcmdEbFVzclQ4UGVHdTVUNVQwdnpFeDRsYVNxVw?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-13 16:00",
@@ -440,7 +477,8 @@
    "press": "네이트",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tOWg1ZzRvRXYzWGJyOEJlNDNYRXJhT2pIbkxEWFVsblhkWXBCLWlDb3pDQndxQ3o2VlJWQkhBRzc4U2tNQS1KYVBMdXBkQk54dXpR?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-13 16:00",
@@ -448,7 +486,8 @@
    "press": "뉴스1",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3MFBQeUY1U3phMmxhREQ0ZXZaeEdUeENfemZKZnJSYklQVXJ3aTBoMjc4ajlmT1BKNnlFRGdEdEJuWHlfWDRPQ3FFWlBVZVJMVmNFNGRwdVFoUWxqRTBr?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-13 16:00",
@@ -456,7 +495,8 @@
    "press": "서울일보",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fdFBzZ0hjdDEwaEFmR2steEp6ZnF0Z0FoRVpDc29qWWpjTFEyRzlLVWozYkx4YmI0OVNhc3VDakNDZzBBSkstOExldHFza21ldHFnUjVTU3FHTEk5elRJRFk1UlBBbkFRaFJzUzZn?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-13 16:00",
@@ -464,7 +504,8 @@
    "press": "세계일보",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWZ3hxbTdoeE80STNkaUsyejNOcWtNWlVVSWFHaEFzRVh4cERKd1pQamlKeGZ2VmVNVEZZMGVyN0lhU2J0N0ZVMEIyUjJsUUN6bHVqczE3QWjSAVRBVV95cUxPZzVOZVNpLUt1bVhhQTRHY09NU0c1OG1NbDJNY3F0ODR4Rkc2bGhVVlp6S2JKLUtKS1ZCR0FORlZvNzZVcDZmVUdiR2VVOWlMQi1PVW8?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-13 16:00",
@@ -472,7 +513,8 @@
    "press": "서울경제",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWRzJlN3haeGc2ZW5lREVFbDFwX2JjZEFzNnA0bVVJOENkbkNuNDNSRlRmbGo3bm1jT1RySFhVOW54Sk1UWnZmOXktNlNxN1dOM3fSAVNBVV95cUxPamhEVlY1WTYtV2tLYldNWkZjOUN2QTlvR0lTZ2JKY3lfSzhKU1pFSnZWOU12QnFsQVZtN3pSWThDNlk1MmxwQ01pWGJrZHlmcUtuOA?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-13 16:00",
@@ -480,7 +522,8 @@
    "press": "아주경제",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRYU8yRlF4N081Mm1VazlCU1czWVFPanhkd3VheVFlZXFXMWZXTVotLVRuUzhvaWxhWDRxTzRYWDZWZ1BLOEw1Y3ViQ2JfTHYyZmJKcHVlaG5zQdIBWEFVX3lxTE9UdllweVJ6cmNBMmRUdlJzclRWNVRYbi1odUJ4LWNQYVY1OENGODJFWjZJWUdHNnJZR1p0Xy1sNTdNWm53RWU0Skx0OWdoV0JPS0xpakYyMDg?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -488,7 +531,8 @@
    "press": "아시아경제",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13MVE1VVAzTXM0bVFVZExudVVHY2V1NDdHdlU2MllJWGE4OExSbE5XWE1INWxBdDNoS1l0RG9yd3dsNFU3djRxeEkxd2lqakc5VkM4ZnB4U3dsckRUMGN1Ug?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -496,7 +540,8 @@
    "press": "연합뉴스",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lZGkzUENXNklGSGptTktGdnJmNTl4b2dMMk1lTTk3OFBJWE1CSHBKZEZLY3lsVE1NdXZlSTJhZHpiNnFJalgwMkJ5d2lMekctOHhPRHJHbTNiNzDSAWBBVV95cUxNN2h1YmVPSko4dFRESXMwSWtfRzBvSVowZWpwQ1FLOFREcldWMFBTZlJYblRJTlM5Umk0TjZxT1VqeUg3TVEwYVhCZ1hLN25yMlFLS0ZGcjNkOVZmX2V3cnI?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -504,7 +549,8 @@
    "press": "연합뉴스",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zUWc4bG5LX3c5T0NzUGhqTFZ4dnZLUGE0V1dGX0l2TTN6TGJKMW5YUVNhVzdobDZIUWRKTzNnMVEyNkRkejdzTUQyMXZ4Ny1rRVI1ZVJ2X2NaMjjSAWBBVV95cUxOMndRbzI0WTJoVTBlTUx1Snh0cWlSeWVzZGhGTXFzbWhrbGptNzM4aVRYWUZnOE9KZm1JQWVMVlptZjBPR1FwaUlRcFJtMVVja1BINW5YcHdWNWpNakdoZ20?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -512,7 +558,8 @@
    "press": "트래블아이",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15MXVueGV3MTlxQ3dzQWFvNW5WZnRYaFhTZ1Q4c2lieUZkcVlyOG5FalRVM0JJSVNOWlRqSUg0YTlWVWlXREgzc0l5enVWWEk?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -520,7 +567,8 @@
    "press": "경상투데이",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XcHVQRFg0dzdEa3JHaVRkNXo1ZXl0d3FnRm14MzI5bGF3Z2lnNGQ3RDQtWS13WmdqM0hfaWhyTC14d1ZnanIxMS1sazcwM0VzbWV5ZEFHMHdyZHE3SW1vQ1NGM0l5RFU?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -528,7 +576,8 @@
    "press": "뉴시스",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fVWU2V2VtbVk3YU9LdjNXOUc5cm1FVUFLeWpqUHZ6cU5GLWhJcEtIWE1JS3dTTURUNDNLaGZrM3dFME56YnNacVdIMU92Uk1Ma05MeWhYczNOcHU4NVBnNdIBeEFVX3lxTE13ckpGYnZaclE1TURlcXA1V0VZQ0hwbFVBTW1TSGhQT3lnbmdsNE1kVFUxUE12Z1UtT1YxSENRNk1lcnlCaUpBb2N4V0FGbGFrOVk0Nm1OcVNJak93U3RudHdGenYzWEZra0dsSGV5SXkwZ00tQTZkRw?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -536,7 +585,8 @@
    "press": "대경일보",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mbXVhMlNKSGFQUExtX1ljdUpZbkRRd00weXpZWjNrcEVsRGh0S3UzTEVNYlNUREdPWFpacjhHV3ZJd3E0dFI3dDFPeTJHWTdJU1pORnRkVU1HTlVQN2o2eTZ3OWd2UmhQ?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -544,7 +594,8 @@
    "press": "한국일보",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGUk85ZHhmRi1iTV9HSmI0eHVGc215MGlTT01sQ1RPWDZtTks0TmpEbU1BYUI4TlhxX0NEMWc4U3BscDRxRDJSYWljb1RYUTVKVTVPRFhxbTc1X212SV9XQzF4ckt2a29RblU5RmhB0gFzQVVfeXFMUExtYmhyc3lJUVJfTVhlNEJOT2RVNjZldDdKblp4ZVVfS2YteDVwdTlUMTNSd0NkOVp0Zll5UjdIVGlMOXZ3b1NESXEyd0hmUWlHTldJckc3RDNFak1FNzRJeENSTFJUX2VHT3ptT01YbUthTQ?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -552,7 +603,8 @@
    "press": "중앙일보",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtX3Q1ZEgxbkhxc3lDcUpsVnF3T3pLaFI3Ykw2RXZzRVhLbWptNlBKcWRiN2VaUmZUR2daRjNsODJTUThRTkVLZWMxSEx6TF9LdDVnRjJB?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -560,7 +612,8 @@
    "press": "중앙일보",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ldmVqNjFHTzdYV25UdHhkWGdKMDhlc1plOVFBd1RBVEhBd1U5Uk5kTXlvbENzanJteTUxRzl0ZUVxSnBLMkRyekE4WGd3anpkYmFVbm9B?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -568,7 +621,8 @@
    "press": "OBC 뉴스",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zT2FzcU95R3c2UGVGN09Wc2xBZ0tQRG5DQnc3bHJzdjdsUmY2N296WlVaS251Ti12aGExZzVsTWItTzc3dEpWLTBwVTB5V2Eyc3pLNzJUY2lDeHpwRkF2V0ZiZzFTcVBGSkE?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -576,7 +630,8 @@
    "press": "중앙일보",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNVEJZclFPZ1N4QlJYYlJrVTZESGlaVEdCUU1lWmloQTRYMmNiMFNCWWZqNE5OMlN4Mm9KeEtueC0wQW12MHFmUjhrVm51cTJDWE9DejJR?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -584,7 +639,8 @@
    "press": "헤럴드경제",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HUHBBNXhDUWFTUEpTQUZlSkVteVlRbU5QVFpuZzVDWU1WSEpOdTFyYU1oWUpXaVg0dFFLMEJXMEpuTjV4NTdyMnZPOWtScGNqWk9zVmd3?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -592,7 +648,8 @@
    "press": "경주신문",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGNkxpaDl1S05IakRyb28xSjBJTXJ5S3V3d09zeVFVVGk1b1NENzdzdU5PWEViaC1fanRHY2Q2VWJaQ3dzcXBZcnpuM0l0dWpjN0xmWjNnMmhXQQ?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -600,7 +657,8 @@
    "press": "국제뉴스",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92c2VFNVp2bmI3OUN0Y1FLS2VmNHNTWVEzWlNONWZZejNKMXpFby1NM1pDMExMN2ZZT0JFWWlfYUdXX2ZFR2VLS0RIUE5QMFlqcEdMUkJ4emNFaE5aNHNDVkpDNlRiVXp5eTFoYnBn?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -608,7 +666,8 @@
    "press": "Chosunbiz",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOXA2WU9lOUppMlR1cHV5TE1xeTE2dWs5SjFHY05XQUFSM2c2M1RkVVFCOXVDLURFUkFISkN1aW15US1lYjhKYzFmQmp0Y2lPcXFOcjh3UUhmVEI3MFRDeVBfRGZIOG9SZC1hdjlISmk1bHVvNjJtMVJ0ZGFfMzVTYXNLcTFNS3VSWWfSAZ4BQVVfeXFMTk9GV1lCQUlTUDVweXctVEFBbmIxbUFXOG9fUmZaM1dMWS1ya29FMG5mNWVxaHJ4RFhESUNweC0wd1FLSFNOeWpLd0VhN2l2S1kyb2Q1TUZlMDlWUTVQalpkSkRYLURudWdyZnEtUHU5cW1BMHZocXMyT0V0TlAyVUVpU2RIQUtZT1hfMnMtVkpFYVNhcEpVOTgzSVJIekE?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -616,7 +675,8 @@
    "press": "경북도민일보",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jT1NpbXlpUUl4cjVxZFBSeUtWc3JWczhYdHc2cEdMeGI2a0RUaGNyWnY2YUtsVTlmb19WRU4zczhybTMzZVdMbTBsSWlBTmZma2hlcFRFSW9jaDVXWmdFNUtMeUxUTVU2TFE?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -624,7 +684,8 @@
    "press": "부산일보",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMUmthcl9kU2dkWlFobjRpZTJ4bkJ5OEJjbHQyZVhSckZBUkdBRS05QXFXM2diZkR1RHhzQ1VyS0JaZ21CSnBKRkh0bUVsMVBCSGthWkpoYzBYbUlhczBDb3pqR1pjMF9BWk95R0NWZnFicGdfQjFRSzh4TDc?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -632,7 +693,8 @@
    "press": "대구일보",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIOU5wd01VNnBQZkpnUXJvdU5SMGEtMVpnVXJkNWZadXJXTHRxWTFRQTdLblM4cFpNVTFQeUcwWW5MX2hQbGJKRWhqSm1qZEFwSERXYW5VWl9xSmVSUER0LUVUVmw5bTNQ?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -640,7 +702,8 @@
    "press": "경북도민일보",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6a2d3dnF2RGYzbDRHQ3VQWTVJNlNuUDhsdVJGendCWlBOUkdKdkVmZXpRZmpOaGNMelI1SGF3SmpydmdkeHc3aHhEX0YtckhiMWxHcHhYODhPcEZVVWRGMml2Q0tMNjlVVmc?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -648,7 +711,8 @@
    "press": "네이트",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYTXJKS2cteklSN0FRNElTNlpvRFRfSnIyeWp0REFQc2s4RUtyZEFBYmh5R2QtczMwcXZHUXNjTU4xOFBUcUROMDRNbjB0MmVjQm1n?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:46"
+   "collected_at": "2026-12-18 16:46",
+   "match": "title"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -656,7 +720,8 @@
    "press": "뉴스피릿",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CR2JYcFhvZkttNkZxX1IzUHg2ZG9ESmlNY1JybjJ0VXk1TkhTMlVlc3N3R2szanJ6cHN2TTlMeFU3Q0hQN1hkNVVfMm9mcWRRR3Z1Q1JIYlZwVDdUb0FVdWFVd2l1NHI4aVdz?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-11 16:00",
@@ -664,7 +729,8 @@
    "press": "연합뉴스",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XOUJ5cHVRLXRta3ZES1FlLURCM281dlp4T01kV1Z6RG44Ym5Cbm1zSG5sMWhaNFZnemhOdUZZd3ByZU5GUjdoZm9BVms3VzcxeVdzR2RMTmZFbU3SAWBBVV95cUxNTVJFTjVpS29CRkZSanVyRzhxNkpteTN1c0t0eUs5WE5fVTBtbmxYTFBFWnRTS3AxanBfMmJqU1NhenVMcXVNZENidXZkQWItNm52aEMwVkNndFNrT3BPV1U?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-11 16:00",
@@ -672,7 +738,8 @@
    "press": "한국일보",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPWV9YTFlTQl9aa2FhRzZ2U0hMeTdGSEFFUnVGLUJkTjRWcVVjbGNMQnFWTzJtNk9VR2xsWDVBbjYzV3V1X2hoaUxTS0s2a0RzUjFIdG42UjRsX0xYUHZFYlBmU2pZOGJOSWR0N1B30gFzQVVfeXFMTXRGSmRQc2gzVjM3MGhoaEJJSmlUVnVxRGQyQ2RBR2NseHB1cTZqQ2Fpakd3RXNrMU0xVTlUaUQ4SGp3TGg5N19UYndzMXNIMEhFM3hIMjYzd2ltdnFVUHl1Q1FwMzdGc2VURkd5U2F0RWFNbw?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-11 16:00",
@@ -680,7 +747,8 @@
    "press": "한국일보",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZRHZoaDZ5bHNXTVdja2E1eEx6RllqazlwTUx3TDFUZmVxWHRscnhUS01NWUI5ZGUwQldoX1pmdUdEc2hYa3Q5anNraDB5M0QzZkhySjktY2tKSmpZdkstYnQ0czhhaE13Vzh2RVZ30gFzQVVfeXFMTXozd0F3MDdXUDY0Q0Z3OWlEYUtZczdGSjdsXzJacUk2UEpVdktzSlJwRk5SdTRDd3FFVHhkU21ZMnUwTWJDangyVnQ2dFJCWU1laExTazVfeTNTY0o2WkRZNG9HcDMyOTZZS1N1ckRxY1JoRQ?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-11 16:00",
@@ -688,7 +756,8 @@
    "press": "매일경제",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55eDhUbzA3bFU2S3YtTldCQnV0WU8xdFlZYzkxLXVYU3Bjcy1yTkYzVnhibGZLSllBQ0taajd6SXN6dnRBeUY3WjVCekFpNWtwTEZQVg?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-11 16:00",
@@ -696,7 +765,8 @@
    "press": "세계일보",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94YXN5amtFbHhTNHBvZVFrSGEycW0tcnpjeVFZazROMmdNVUFkeHhhZ040MEdHbnhZdWJCempzQ1hucmlZM1VZUlhzNXBvQWFqaWJZNG1EU0fSAVRBVV95cUxPN0FWNzR3TFJITXA4eU9QMldZWE1RUW90eTNOYTVxQU4xZGlNVFlNaHMwOGF2V3hUSFNyRUVnSUVGOE1STFh3UlJ3endfN1R0NXZOOVM?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-11 16:00",
@@ -704,7 +774,8 @@
    "press": "뉴시스",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mR0ZwNUFxV0dFR2NVTWkwRHVwcHR3WFRBb29RdmVaaTVheEZDbEVacll2NlVrN2hENTRyeGt4RWxENWpVeWxFZkEwLTdvVVl4WFVwZnZRS2s4U2ZSNlh5MtIBeEFVX3lxTE84UmhMWkFoTV9ueFo0bnQ2dUZmdFZGLUU5VkdYLXVIU0plTV9TcjNocnE4cWZNaHlfbEpWaVJjMy1SX1FpYXR2b04wcG15c2l5NHhFM3o0ZG90WEhOdjNHdWhyNUItYlpNLUJtX1pnVnBzZ0dSODdLTg?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-11 16:00",
@@ -712,7 +783,8 @@
    "press": "KBS 뉴스",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NUG5BLUhBV3FvTWxnOXFxX2NiTDg0NmdIeDFremVIb3pDYWU5Xy16MmVDVy1FaG01R2tsbWw4bnI2Rlh2WVJ1SmduMndtYjRZckZ4Yk9la3BQNG8?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-11 16:00",
@@ -720,7 +792,8 @@
    "press": "KBS 뉴스",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lZmJpMTNHb3RrZHk2U2Itb1VWRFhMdFQtMnVxOXQybTRFNUY2UjNpekU2Y2hwTkxKX3JHZ0xBamRPWE9kdk8takQxaVFQcHdwVDNiZ0dWZjhmc00?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-11 16:00",
@@ -728,7 +801,8 @@
    "press": "창업일보",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RWXFRcDYzSWR2SHV1YkVGdFhnd3Q2aDdyWGxFMzhqT1pEU1ZDc2dSOGJEY2RuQmlLd3NvQ3FYWjdyWlo1YzVKajJuNmhmUjYwX2pkM3V6ZWZRcUQwakFoYlBfZWRpWDFU?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-11 16:00",
@@ -736,7 +810,8 @@
    "press": "국제뉴스",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ybV9BS21PVU55dXBMRENkZkcwREpqMmZlNnBhd2YteUM5aEstUjFfMldJSXM4RjZ5Vk1yWnNjcjV3LXNtdERGUy1NdHJKcDdRR0tHTGFoSWM2bHN6Ynp5bWhSMURoTnd0MXlTWExR?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-11 16:00",
@@ -744,7 +819,8 @@
    "press": "문화일보",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlMzk4NVFkMHhieEJDdmJzbUtyQzNLNWdEUWEtQURRNzhyd3NiQWxZSVhfcTdCOEVIS045dERaTnZXS1lOaVVWUzVLRlNrcldM?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-11 16:00",
@@ -752,7 +828,8 @@
    "press": "데일리안",
    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNQmd0dTROcFpZZnFNV3Q5UnZXYzBJUjIydkk3SGdMYjJPS3dmbzU1M1pwLURUSFY3N0JXdjdhem52aUNRQlVNUHBCR0lhbTFTcXBQSjRmWlViSXJLeFEyTmFXa0xHTzlHcVFjbWlRYXN3bE5pY0M5NDB3V1BxYTNiN2ktM1paR0dPNDVIb2RmdHkyUkl2VkMtLXdIQWJtUkFHVnBXYmVRN25McGxuZEU4UjQwem9VSUxhcWlQTHVaOVIxbTdrbUpNZG4xc183cW1kWTNtdkJZMHlCV2NZcElvbXZRbzZ1eWFkVVloRW9YTEZpUTZuS3kyaHlRSWhFUXhhSmVPMmMycERUZVVaN3ZaVU1PNXlCQWRDNDFTZmxlQ21WRUk?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-11 16:00",
@@ -760,7 +837,8 @@
    "press": "헤럴드경제",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Lc2FQQmtVUHg1bFlLN1prMTFHSi05b3ByeGlfcVkwVmlFZjF5SVJfc0tMNC1XeWZYdWJKTzhyWXJwRmIyWGNxbUFONkJPQXVWeF9aV1hn?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-11 16:00",
@@ -768,7 +846,8 @@
    "press": "머니투데이",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Ba1B0bU9ta2hmdk5EbTM4Zl9td1k3VkxyTGNLVjNPTkhnMjQyUmgtVGhLN015a29VWWh5WHBGTFhlMWtxWE43VWE1MWJnYW8za0JWblFDczltdmlLUno5dXBXYnpUN1RzV3lN0gFwQVVfeXFMTVRvR2k0SzM1MVlDUW82bm9WejZJT3NBYlJXZTlibllyUTRXM0ctX1JjcU5rRWcxTXRKd29yYXUxemZ4cS1fZUdpbWhpaFI3dXpleDFNaGpIVk1qdnpIbkh3Nm1LLVJqOW9LeW5CQUlPeg?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-11 16:00",
@@ -776,7 +855,8 @@
    "press": "머니투데이",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiNkVtLWxYZGtMN1V6TDlOZVp5Wnktb2JSb1JyWnZXM2tJOFJTNURsa1hyd0h6b1JFeXZoaER0TERoM3pNWHhQWTRDdUZoYk1SMWpLcFVvNUdKYlhDLWhGR0VSRGxEUG5DMUVF0gFwQVVfeXFMTUtZQS1qdmw2QnBQbm94U0lCNUNnRFhYdjF1bklUN0g1V0NhZTZnQVhMMG52MnF4bDBleW1iazlSOVBHNGl4dnRkU3FnUjJkTDRwOW56SmlZVEdUWjBhOHJzU1ZUbVZCZE1kT05IU0JyXw?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-10 16:00",
@@ -784,7 +864,8 @@
    "press": "조선일보",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdUdyVHcxeFBLejl1Q21rX0laMmU2X3pvcHpQUk9SeW9JTnlaR0d5MXQzQkkycEwwX0hKQWFYRDF4cEVnTXlxd24zN01hQm8xUDIyOTFXb1RuektQTVc5d1NWeVE3R2w0R1dPRldkT3lJbXR6MXhwbVI2c3FlLTJFQ0EzVkhvQQ?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-10 16:00",
@@ -792,7 +873,8 @@
    "press": "연합뉴스",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42TXU2WU9LMzJ5Qk9BWllvc1NCZ1RUMlltalJyQkhkRjVWV0phUHIyYml6Z3BUQjk5bmRWTHZaVTFoZG9KMEFkYnduZF9QWEhWY0FjcEQ5WFZ0enPSAWBBVV95cUxNaU5iSnRLQVlvSjVyRVJVN2hMVFI4SjMza2VyZWJnWjg5Y3FxYkJjNDZ3UUd6Y2ZQdUdkV1VfcDN2T05ZZ1JJN3ozNjF4ZWpFTUllS0xVaUFVVzBVa3ctMHc?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-10 16:00",
@@ -800,7 +882,8 @@
    "press": "1코노미뉴스",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QSzdqc01IX1dybDBVZmRUOHFqYW9KckM4WDlrN0JWZm41aDlFN2Rwd2ZZSzhVcHp4ckxJUHBzOW04bE1qLWV2b1UycE9vRzlZZGVsa3NiSlNjRkNOUjRwRVRRNVhnU3dDc1ZyV2F0VDE?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-10 16:00",
@@ -808,7 +891,8 @@
    "press": "KBS 뉴스",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NTXdJTXBhY2VubEtSWlRKVDZEeV9paEh1dWRpbzlDdmw2Z0hPZ0djSXVSV0ZmOUthb2dWRzcwbjBRVFEtZDZUYTNIVnRXT1FGR2hnYVE2NnV3bzg?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-10 16:00",
@@ -816,7 +900,8 @@
    "press": "강원도민일보",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yX1BMd3B6MkRsU05JZ21HTXp0Szc0cEp1R2hROFJYVWszeGh6RW5VbldIMENCeldqaFI1RnhyRlROYlpOSTFDc2FiVkJ1WXZvVXlVeHBjNU15LVpUczJPanZBT3VoWHN1?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-10 16:00",
@@ -824,7 +909,8 @@
    "press": "SBS 뉴스",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RcWdzUmQ1UWhGM0FJWkloZ1IwU2VpaDRoX0dOUHJZc2hxeEtoRDN6eE0wT0ZPazRKVTV6di15d1RCUnpsNGwta0ZoNXBZbC02cUEwQ1hTbXFYY1ZzOXNmSWFYamstUGpOWUE?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-10 16:00",
@@ -832,7 +918,8 @@
    "press": "YTN",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6VWFvZXp5eXFEQVMyRVM0bUpHX1VLRmx6WW1zYU53U012WE1xR3pjNHY3Nk9xS0d5SmJrTEt6azQ5UDZ2OU9vSjJjOXNaVnl0LUI1V2VoVkR4ckVOMWc?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-10 16:00",
@@ -840,7 +927,8 @@
    "press": "경북도민일보",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHNUZIU2NCNjM0RGYwaW8tWWZRVTdRX3kxWW5YTENYRmdfVzRKWldnN283ZnZ1ZkZzTXp3RzhyVF9MV1VFUW50QldQWXJIRkpFM1dWQXlfMFp6QkdXUElKWlllc09RYXJhVHc?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-10 16:00",
@@ -848,7 +936,8 @@
    "press": "머니투데이",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01QXNZSWdBcS12NUxlLTVZSDNNYmtDU2RrY0tRMWM5SU1qQ3J0UmVCSDZ4elRnQTduYWg2NlVWZW9oSXVGWEFMYTZ6M2VzVm5Xak1GOE5fNXZub3dNeGZQNm1FTVk5ZTZWUnhV0gFwQVVfeXFMT1Z2V3FLS25FYmNlRGljREFyZnhhc2JZVzhkN3dLU2h5MjRtMXVPQVRFQTU1b2VxT19LTmc1b1Y2M1FfWFpSazUyaXdpSHZ3dUZmUHdDSG9RNUZZazJIOFJSamFjNDBlQ0hNUDVKUFctbg?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-10 16:00",
@@ -856,7 +945,8 @@
    "press": "채널A",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ueWZFVlZ4d0lPR0RodVdxbFhVLWc4WHVUNkJaMS1tZHZITTQwc2tqT3lMYkEwUHZWNVNKOW5yRkQyNXkxOFE4QmtpTm1yS2JJU0t6dlFsNkFaRHNLX0HSAWNBVV95cUxQZXFkaUk4LTgwVjh6TEFpRTdmbndfZWFTUmFKeV9keU1CM0p4d3hyM3NLMmt2NGxvaUdhY1VfQkNBVVNFYkNfX1hkVlRsVXhWcWtwR2p1dzVUX1NMdmV5SENWejA?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-10 16:00",
@@ -864,7 +954,8 @@
    "press": "파이낸셜뉴스",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sWmY4Z1k5ZHVlTkdZVUNleFplY001bUI4c0FMeXU4WHdTeWQzNzVUcURPTE9TUTB0S09BekZUTlFRak1KaEpWdEN3bFlLdm1KM1AycDV5bFhlUQ?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-10 16:00",
@@ -872,7 +963,8 @@
    "press": "스페셜타임스",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA1TlNrdjJndE5raFBQSTVJWkdQMEY0aEExQzFpeXFTNV9hS19laXJKMzVaRGNYdFBBTmVzS0Y5ZTJINjctZTl3cjZiVEtOZHhpSXB2SVFPdERYdDRiREVjc24wSHhEXzA4QVJ6SXhveFZuaWs?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-10 16:00",
@@ -880,7 +972,8 @@
    "press": "문화일보",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1c2ducHJZZXNyeTFzUEczLURrTDJLM1ZGYzRlOUVKS2JXRnRfendyeEV2dmYxRVgyMTZDWWtaQV80Q09JWnMxUTFzNE9kakt4?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-10 16:00",
@@ -888,7 +981,8 @@
    "press": "안전신문",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0WDZMeXpldXhfZUR2ci1NbUo5WWNwZGhKMlpsbV9KZlhpcFJJc1UyUXRQVEtPRWNDX1hjcEdJaDBrVTVpdFdRRHViRGs2Q1I3aHBiaFNNTlYxSUgzRERfX3VsS1lhcGRIeFdUcVNSMA?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-10 16:00",
@@ -896,7 +990,8 @@
    "press": "서울경제",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43b2c0MEJHUnoyeTdhOF9Wd21KQ19oaEdwXzN1YWFBY3ZpcF9yRUx1UmZSV01aTndSNlVzTHlGVDJkN1pKSWt5VDdRNnRfbVNqcVHSAVNBVV95cUxOcnNFRzhSMExmWEphaHIxVW1ab05pcUNFdUtBcndfcmUzbDJld1F5N2pETkZlRVBVeVRSRzdlbzNPSXdkdjg3LUxxeG1hb2VKYlpkNA?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-10 16:00",
@@ -904,7 +999,8 @@
    "press": "더리포트",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SbTh3eDVzVE81bG9hZWdFVWhJOEprbkJLLXc5Rmt6R0JfbXI0UENMWWFmaFRXaEh4Q2FWUFhCRTFhVi1sVDRPR1VCSkZKQU80Yl9oMjBuWXhQcVRvN1E0WWZwcWZsX3pRMzJvQTZn?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-10 16:00",
@@ -912,7 +1008,8 @@
    "press": "연합뉴스",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MUUJuUVVzbjB4VGVsZHdqb3pUaWhCbWIyNmk3aVo5cXczV1MwQkVMcDhIYURaRXNycXhqSzh0RzRoNjRCLWtjXzZfVUpZQ1EteW1rbGdITUFYYUHSAWBBVV95cUxQSFdHWHF6eFFjWFk2VlNPc3pJdzFHWFpzbTUxR25RZ3VfLUdsTVY5MVZhV2hKWG1FNDJBVmJGaVppNTlFNGExS3hsSFpVNlc0TE5VUHl0aEtXaHhpRmpGU28?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-10 16:00",
@@ -920,7 +1017,8 @@
    "press": "경기일보",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ic1JqMzFHX0QxemU3NlRCQl9FeXpwWWszWUV4LWJUSjMxT0ctdG5jMlhmTi1KRTlWamhLcjdZc0tsQU1mSnRPZDJyTWY5V0h5YkhpYnd1S1RfVUE?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-09 16:00",
@@ -928,7 +1026,8 @@
    "press": "연합뉴스TV",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ORlh4a044QkY4VVB2RmlVY2lSaXZOQVFXdnFRUll3UUNLZjRsZGRCRXVvMnVROUdrdFdPSFc0aWxYaE5rTWtJUFQ0ZFlUeUU5Vl9mYlZpOWpjQ0NJdjl0ZHd2VnBKTEk?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-09 16:00",
@@ -936,7 +1035,8 @@
    "press": "조선일보",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSmRZc1ZYWnRtNmxCbDdIWHNESGwybzVQNU1YWjhWeC03YTRhZUg2OGh4Z1BBNFA0TlA0WmdISFVpT0Zsd0p6OGZVdUZUVGpzOWhEcWg0aGgwYnRESm9PcFJodjVmSm5jSHVMdGFGb0ptSVhNdzg4ZzVhV2FjZk43aW9jZ2dlZw?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-09 16:00",
@@ -944,7 +1044,8 @@
    "press": "세계일보",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xZzZsc3lxRkp3eEtGUjI5eHRxUzR1RDZ5c2g4VmVzSHFGWDNFank1NEVDVXVHY29qS3ZJSjZLZWVBMndJWm1zNkowZmZyOC01S09XNjdLRlQ?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-09 16:00",
@@ -952,7 +1053,8 @@
    "press": "경향신문",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yRGtxRVZKbkVlREdwd2x0UTVDVUYxZ0ZFa2xuX2NQRThyQ2pRU2R0NUp2cEtNLS05aUV3VmxTVEFEUlF0SEwxWHJ5OFNRVXdrbEl2UHlXYXc5UQ?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-09 16:00",
@@ -960,7 +1062,8 @@
    "press": "더팩트",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFWWlibnEzWFhIUVkxbmhzaWVBUmFLbWlzMW0wanBrNGtYenl1aC1wNzRwQ3J4dFRSTG11NUNpLXpiNzk4eVdOaE5xVzdlQWdGTWpsY180NUIxS2vSAVZBVV95cUxNQk9nNEdKSUtfRUpPRk1qRDB0VDRmUGRjMk9ZSXphSUhvcm5yZHlUOWFFSkhqN0UzaElZeTQxdlFWQjBTdzIzUHJGeWsxRTFxNXZLWldpQQ?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-09 16:00",
@@ -968,7 +1071,8 @@
    "press": "중앙일보",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrWmU2NjNESVdSUzhiYm5wY21FX3RsNXNoR1RKck80MmpBeW5lYUhQbGo3WGJDcFBkVXFPUDFDUzZwYTdrZEFUSDd6aEpiNnAwN1hGX1dR?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-09 16:00",
@@ -976,7 +1080,8 @@
    "press": "경상매일신문",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05NGl1cFF5c3RCczFwM0FIUkE4Qk9JWTB4aEFvcEVfNTctWlFDdTU3dmZYRHpoMGxtMmhfaE5paW54WHcwLWxvU0Z2VU1Sbktic3RXek5zMzJnWUZnRnFr?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-09 16:00",
@@ -984,7 +1089,8 @@
    "press": "동아일보",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVUUQ4bEdUckE5OFMyREM1djNvTlJHaWViZl9LUnBHbVVNQzI5Yzd2cXk0LTJJOF91TDFUNk5sZ1lvZ0ZCT2Npd3NUcXg2b1oxbVZRV2Z5QkFvMjVMS3Q0Y08xQ08xWjc0T3ZkYUQza2lMZFNwWkHSAWZBVV95cUxNdnhhQ2Q3OV9WckNMdHNzS2l4MUE0VDdIaXFpLU96dm5Ud2d1ejlwODZsY0dQRmc0VjhBN1BzVVBSbFNjUFM1eXJzN09qYkU3M2hlS1hXTUdRVFQxcU9OQ2VMdHhlaVE?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-09 16:00",
@@ -992,7 +1098,8 @@
    "press": "한국경제",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kZFJWYUlEOWppV01nV1lfVXBxcjZfM2lYYXlmUmhERVZFMkRnUlF6c3NxYWROUV93ZXJlMG9aS0hsbmpVY2FSdjQ0RkwtZzc0UW5ZY2tKRnE1UQ?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-09 16:00",
@@ -1000,7 +1107,8 @@
    "press": "매일신문",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oeVBVal9RU3VMd2kwMjk3VTdNdE9QSmR6Vnh2RHJ4eVN1SnhrcS1odUh0YzRCUUFrNWxFMzkzOWdTMHFrWE81ck5HRl9EMVRJSG9VYkFzNUtkdmo5M1BrcWhB?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-09 16:00",
@@ -1008,7 +1116,8 @@
    "press": "헤럴드경제",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIcjRoRVBHVGZ5bU9VZThnQnFCQkVJSXhvUGs0TlBncmd0X0Fva25WTDZacVEtZmR2UGQ5WWEyTnJROWtPMklNdzdnZ2VfX2VwWnVrY3N3?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-09 16:00",
@@ -1016,7 +1125,8 @@
    "press": "KBS 뉴스",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Zekd6WTFrenMzNVFEeTNodEJsc1Zvc29RTzRfX3M4MzVteGpRY0hOVDBPUmRWREtlM3NhZnZpY3hUbVNmX19UOGFDbFFHUmoyTUNvbkpSRjVHbkE?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-09 16:00",
@@ -1024,7 +1134,8 @@
    "press": "경기일보",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CX0JKaWNsM01tTW9FSE5yS1ZUak9iS054TnVHX0FpZmZwOEdPN2tKTWlWYTJ5UDdYZWkwNU5BakU4TF93MDctSkpIS3Rqa0ZnVkZOQkp1YjB1SWM?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-07-09 16:00",
@@ -1032,7 +1143,8 @@
    "press": "뉴시스",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wR0o3VUMyUVFWOW9TVURuWXdzeHJYZGFTME5kNFN5WEM5QThVSHZadnNXbWEyRzVaQ1VVUDJNdWVRTkFkYkdhODd2Y0JxTHR2c2ZfVk5SV3FMZkJ3eFB5SGZ6NG9CRC0xcXA5NU1XT01ZRXNiM2JhNdIBeEFVX3lxTE0wR0o3VUMyUVFWOW9TVURuWXdzeHJYZGFTME5kNFN5WEM5QThVSHZadnNXbWEyRzVaQ1VVUDJNdWVRTkFkYkdhODd2Y0JxTHR2c2ZfVk5SV3FMZkJ3eFB5SGZ6NG9CRC0xcXA5NU1XT01ZRXNiM2JhNQ?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-06-26 16:00",
@@ -1040,7 +1152,8 @@
    "press": "이로운넷",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vckp0ZlkyY3E5c2ZIM1A2U2ZocUxJaTdPZV9HcDc5dWpBRjVGbl83QnM2djE1SFAxQmJyMXNZVzlVTXBzMXdNcFVtdy1xcEg3OTMxbXRyNGFzc0daV3J3OVhKQVhqdw?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-06-26 16:00",
@@ -1048,7 +1161,8 @@
    "press": "경북일보",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hNkt3OFZvem50NUtDcUJuSmw1TFgzVVFMMmlVVEllelV3MElmQkphNGE3Wm1zR21nZk5BQTFLMHFZdVkyQzdqMlFGSXVHc3Q1cnoyUFlDQ1g3SmxGZWN1eThKUkFDRUFqQXlqcXhmOA?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-06-26 16:00",
@@ -1056,7 +1170,8 @@
    "press": "연합뉴스",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsSVdVZmpZZHc5RDRJVllMaXA2bTh3bXN1UXVmVGl0dE43d00zZnQxdG9GZkpvSkZSQWJHS1NHaGwwWTJudU1HMXRXRXhwWHZQR1NMUmZET2p3aWvSAWBBVV95cUxNUUZEZHhYY1BjZmRUR3JhZnlZY2xUQkpaaGd2YUxWcjh3WHdqLXRENnJaUTRJUnhVZllidHJxZHRpLVJRSmpPOUtOVXJpa29YbHV4Y0hEUjJmZzI5TVpja3o?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   },
   {
    "published_at": "2026-06-26 16:00",
@@ -1064,7 +1179,8 @@
    "press": "데일리대구경북뉴스",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uWEtYQXJhMFFEMzV2Rk5OM3VFbGlZMFlIV1M4emJ4Wmtmd3pBQVhZRE1MNG9kOWhLRlBpRFlCak9ZVWU2Q2gtNmluOFlJM3ZsdHlFbmhaOF9OcUFKcUdBQWlIRi13QQ?oc=5",
    "source": "google",
-   "collected_at": "2026-12-18 16:44"
+   "collected_at": "2026-12-18 16:44",
+   "match": "title"
   }
  ]
 }
