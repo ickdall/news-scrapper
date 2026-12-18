@@ -1,9 +1,9 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-18 16:46",
- "total": 99,
+ "updated_at": "2026-12-18 17:07",
+ "total": 100,
  "last_run": {
-  "at": "2026-12-18 16:46",
+  "at": "2026-12-18 17:07",
   "google": 99,
   "naver": 0,
   "added": 1
@@ -144,6 +144,14 @@
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01bXIzSlZiM3FfSVdGTVFfSU9iN1pPQkNsSXA2UXBOemlmcGpocmxmQU9VWWtFRlBwUzVUSC1GNlR2bjl3TXpTbFdJN1VJNzJVZ2VnNXZvNk5aNGRhekow?oc=5",
    "source": "google",
    "collected_at": "2026-12-18 16:44"
+  },
+  {
+   "published_at": "2026-07-13 16:00",
+   "title": "이틀 만에 또 놀이기구 사고 경주월드 16일까지 임시 휴장",
+   "press": "동아일보",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Wa2Qxa0dOeGwzZUFVTGFDbEktTjJHSHZ2SGhwSEJLUk5KaU1Yc1FVUEhtaWdVUURvRlZKWEtmXzJfSnRVb3IteDdHYThvUjFQTGpiZFFxNnNYbHRFOElkSnJWeGpfVmJCdmYyNVVPX1dPSzdxd1HSAWZBVV95cUxOQ0pqTXJrclc4Z2xpcWw3ajlBVVhyc2NaeV9TbXFONlE0WHdmTElLOGh2bUE5MTM2OWsxQXozT1V5aFpZU3R2QWJ3MzFPd3JHOUQ2eWczTmFWUEVuNGFUOWRZeGVLOUE?oc=5",
+   "source": "google",
+   "collected_at": "2026-12-18 17:07"
   },
   {
    "published_at": "2026-07-13 16:00",
