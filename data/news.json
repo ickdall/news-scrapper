@@ -1,17 +1,17 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-18 18:08",
- "total": 130,
+ "updated_at": "2026-12-19 05:27",
+ "total": 134,
  "last_run": {
-  "at": "2026-12-18 18:08",
+  "at": "2026-12-19 05:27",
   "google": 99,
   "naver": 3,
-  "added": 3,
+  "added": 4,
   "excluded": 0,
   "no_keyword": 0,
   "pending": 0,
-  "body_checks": 3,
-  "url_resolved": "0/0"
+  "body_checks": 4,
+  "url_resolved": "4/4"
  },
  "items": [
   {
@@ -918,6 +918,17 @@
   },
   {
    "published_at": "2026-07-11 16:00",
+   "title": "관람차 추락 이어 '드라켄' 급정지…경주월드, 이틀 만에 또 사고",
+   "press": "노컷뉴스",
+   "url": "https://www.nocutnews.co.kr/news/6546716",
+   "source": "google",
+   "collected_at": "2026-12-19 05:27",
+   "match": "title",
+   "hits": "16",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FWnhWT25LaTZqSUhLTWpTYXR3OGEtNjBVc2hKNVZYbS1pLVB6dkJnbTRZU0QyNG9ZcGMwQWlxcHJoVzN1b0p6cGJkVkdRemxsckE?oc=5"
+  },
+  {
+   "published_at": "2026-07-11 16:00",
    "title": "공포의 경주월드, 관람차 툭 떨어졌는데…처벌도 제재도 못 한다고?",
    "press": "매일경제",
    "url": "https://www.mk.co.kr/news/society/12095939",
@@ -1401,6 +1412,17 @@
    "gnews_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wR0o3VUMyUVFWOW9TVURuWXdzeHJYZGFTME5kNFN5WEM5QThVSHZadnNXbWEyRzVaQ1VVUDJNdWVRTkFkYkdhODd2Y0JxTHR2c2ZfVk5SV3FMZkJ3eFB5SGZ6NG9CRC0xcXA5NU1XT01ZRXNiM2JhNdIBeEFVX3lxTE0wR0o3VUMyUVFWOW9TVURuWXdzeHJYZGFTME5kNFN5WEM5QThVSHZadnNXbWEyRzVaQ1VVUDJNdWVRTkFkYkdhODd2Y0JxTHR2c2ZfVk5SV3FMZkJ3eFB5SGZ6NG9CRC0xcXA5NU1XT01ZRXNiM2JhNQ?oc=5"
   },
   {
+   "published_at": "2026-07-09 16:00",
+   "title": "\"'대형 참사' 될 뻔…경주월드 관람차 객차 추락, 사람 탄 객차까지 덮쳤다\"",
+   "press": "데일리25",
+   "url": "https://www.daily25news.com/news/articleView.html?idxno=5013",
+   "source": "google",
+   "collected_at": "2026-12-19 05:27",
+   "match": "title",
+   "hits": "8",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xV2pNeFh3b0N2bWpEVVV2akhPSmJCZGgwVnY0bWkxbUtwQmJvWVhqcFdPQjV6Vjl3MHdWWHltQWlkaGNwbTROWVZQRTgwcmUwdVVRcm1OLXBQVXNRSnFzNGdQMmFOTklwaTZfdA?oc=5"
+  },
+  {
    "published_at": "2026-06-26 16:00",
    "title": "경주의 자존심 경주월드, 누적 기부 1억 달성… ‘착한 기업’ 명예의 전당 올랐다",
    "press": "이로운넷",
@@ -1410,6 +1432,17 @@
    "match": "title",
    "hits": "15",
    "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vckp0ZlkyY3E5c2ZIM1A2U2ZocUxJaTdPZV9HcDc5dWpBRjVGbl83QnM2djE1SFAxQmJyMXNZVzlVTXBzMXdNcFVtdy1xcEg3OTMxbXRyNGFzc0daV3J3OVhKQVhqdw?oc=5"
+  },
+  {
+   "published_at": "2026-06-26 16:00",
+   "title": "경주월드, 사랑의열매 나눔명문기업 777호 가입… “방문객에게 받은 사랑, 나눔으로 보답한다”",
+   "press": "문화일보",
+   "url": "https://www.munhwa.com/article/11598422",
+   "source": "google",
+   "collected_at": "2026-12-19 05:27",
+   "match": "title",
+   "hits": "9",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Xb1gzTXJseHZGcTNqeW8zbkw1d1B5MkM5RUhpUlE4NlpZRHQ3aXNVM0E3TG1kV0dwc01IWUNuOVFUY0VVQnpqWTR2RzB4cFBw?oc=5"
   },
   {
    "published_at": "2026-06-26 16:00",
@@ -1443,6 +1476,17 @@
    "match": "title",
    "hits": "10",
    "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uWEtYQXJhMFFEMzV2Rk5OM3VFbGlZMFlIV1M4emJ4Wmtmd3pBQVhZRE1MNG9kOWhLRlBpRFlCak9ZVWU2Q2gtNmluOFlJM3ZsdHlFbmhaOF9OcUFKcUdBQWlIRi13QQ?oc=5"
+  },
+  {
+   "published_at": "2026-06-07 16:00",
+   "title": "‘35년째 같은 놀이기구’ 광주패밀리랜드…‘경주월드급 투자’는 언감생심",
+   "press": "한겨레",
+   "url": "https://www.hani.co.kr/arti/area/honam/1262340.html",
+   "source": "google",
+   "collected_at": "2026-12-19 05:27",
+   "match": "title",
+   "hits": "3",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56by1tY2pUQkdaUlpZbERPT09VVklBTFhDdW82QUpkbDdjUHhVMzZPVTVldEg5NVFaLVgzVjZkQzlYMS1zR2ExOUJSdGxDMS0yVHBTU3dsbE4xZXlRbThEbA?oc=5"
   }
  ]
 }
