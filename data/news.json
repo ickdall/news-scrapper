@@ -1,13 +1,13 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-18 17:24",
- "total": 134,
+ "updated_at": "2026-12-18 17:26",
+ "total": 132,
  "last_run": {
-  "at": "2026-12-18 17:23",
+  "at": "2026-12-18 17:26",
   "google": 99,
   "naver": 3,
   "added": 0,
-  "excluded": 0
+  "excluded": 2
  },
  "items": [
   {
@@ -295,22 +295,6 @@
    "title": "남구 드림스타트, 우리가족 해피데이-경주월드 나들이 진행",
    "press": "웹이코노미",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzdFZqdklKOTlZZ1VreUlORS1TVHZwazc0YWNzckloVVdXTG5pYmJlcmVGLUQtLW9wRFVKRWFyMlFocUhTTnVCR3oyTlRfbmhpcmZaNWhzT1VTQTl1TkNDUTBxc2ZIQVlBVlBzZGp1R05xQQ?oc=5",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44"
-  },
-  {
-   "published_at": "2026-10-02 16:00",
-   "title": "경주월드 코스터, 안 움직이면 무조건 고장일까",
-   "press": "브런치",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xSkQ2SENpN3czTVAzOWV6am85UWZYeEt1UDg1QjRCbFZJU3lzcTNkRHkzcWdwdG5KaWMzeGhoZldkZ3g0eFJzS1plSW9tU2s?oc=5",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44"
-  },
-  {
-   "published_at": "2026-10-02 16:00",
-   "title": "07화 경주월드 드라켄, 맨 앞자리에서 함께 달려준 언니에게",
-   "press": "브런치",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUV0RZeTFVcHZPa1ZOMnZaUnE2YlI3RUdMaWYzMHJsYlJoY1RSZmlGd18waVFJTTRXTXlxemtCNkx0VkFVQVNaZl9TdWJZUQ?oc=5",
    "source": "google",
    "collected_at": "2026-12-18 16:44"
   },
