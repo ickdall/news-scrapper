@@ -1,12 +1,12 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-18 17:17",
+ "updated_at": "2026-12-18 17:18",
  "total": 134,
  "last_run": {
   "at": "2026-12-18 17:17",
   "google": 99,
-  "naver": 34,
-  "added": 34
+  "naver": 3,
+  "added": 0
  },
  "items": [
   {
@@ -28,7 +28,7 @@
   {
    "published_at": "2026-12-14 15:36",
    "title": "에버랜드, 11월 테마파크 소비자 관심도 1위...전년비 37.1% 상승",
-   "press": "thebigdata.co.kr",
+   "press": "빅데이터뉴스",
    "url": "https://www.thebigdata.co.kr/view.php?ud=202612141456291460d0a8833aad_23",
    "source": "naver",
    "collected_at": "2026-12-18 17:17"
@@ -60,7 +60,7 @@
   {
    "published_at": "2026-12-05 07:28",
    "title": "'바가지 논란' 광장시장 300위 밖으로... 강릉·부산 시장은 첫 평가에 ...",
-   "press": "insight.co.kr",
+   "press": "인사이트",
    "url": "https://www.insight.co.kr/news/584933",
    "source": "naver",
    "collected_at": "2026-12-18 17:17"
@@ -76,7 +76,7 @@
   {
    "published_at": "2026-12-04 18:52",
    "title": "[위클리오늘] 기장군도시관리공단 소식(12.4)",
-   "press": "weeklytoday.com",
+   "press": "위클리오늘",
    "url": "http://www.weeklytoday.com/news/articleView.html?idxno=804680",
    "source": "naver",
    "collected_at": "2026-12-18 17:17"
@@ -84,7 +84,7 @@
   {
    "published_at": "2026-12-04 17:15",
    "title": "에버랜드·경복궁 다 제쳤다…한국인이 가장 많이 찾은 관광지 1위는",
-   "press": "mydaily.co.kr",
+   "press": "마이데일리",
    "url": "https://www.mydaily.co.kr/page/view/2026120417115801079",
    "source": "naver",
    "collected_at": "2026-12-18 17:17"
@@ -100,7 +100,7 @@
   {
    "published_at": "2026-12-02 20:58",
    "title": "에버랜드·경복궁 제친 골목과 숲…요즘 여행자들은 '일상 공간'에 꽂혔...",
-   "press": "tournews21.com",
+   "press": "투어코리아",
    "url": "https://www.tournews21.com/news/articleView.html?idxno=149743",
    "source": "naver",
    "collected_at": "2026-12-18 17:17"
@@ -108,7 +108,7 @@
   {
    "published_at": "2026-12-02 18:40",
    "title": "야놀자리서치 '관광지 500' 1티어 28곳 교체…비수도권 72곳으로 늘었다",
-   "press": "digitalchosun.dizzo.com",
+   "press": "디지틀조선일보",
    "url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/02/2026120280223.html",
    "source": "naver",
    "collected_at": "2026-12-18 17:17"
@@ -148,7 +148,7 @@
   {
    "published_at": "2026-12-02 16:40",
    "title": "야놀자리서치 '2026 한국 관광지 500' 발표…시장·골목 뜨고 테마파크 ...",
-   "press": "thedailypost.kr",
+   "press": "데일리포스트",
    "url": "https://www.thedailypost.kr/news/articleView.html?idxno=117524",
    "source": "naver",
    "collected_at": "2026-12-18 17:17"
@@ -156,7 +156,7 @@
   {
    "published_at": "2026-12-01 15:42",
    "title": "수성구청소년수련관 방과후아카데미 '바람개비', 졸업 앞두고 경주서 주...",
-   "press": "news.bbsi.co.kr",
+   "press": "BBS뉴스",
    "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122220",
    "source": "naver",
    "collected_at": "2026-12-18 17:17"
@@ -204,7 +204,7 @@
   {
    "published_at": "2026-11-27 22:36",
    "title": "경주시, 경북 첫 나눔명문기업 명예의 전당",
-   "press": "getnews.co.kr",
+   "press": "글로벌경제신문",
    "url": "https://www.getnews.co.kr/news/articleView.html?idxno=888725",
    "source": "naver",
    "collected_at": "2026-12-18 17:17"
@@ -212,7 +212,7 @@
   {
    "published_at": "2026-11-27 19:10",
    "title": "경주시, '나눔명문기업 명예의 전당' 조성...경북 최다 나눔명문기업 보...",
-   "press": "news.bbsi.co.kr",
+   "press": "BBS뉴스",
    "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121497",
    "source": "naver",
    "collected_at": "2026-12-18 17:17"
@@ -220,7 +220,7 @@
   {
    "published_at": "2026-11-27 17:24",
    "title": "[위클리오늘] 경주시 오늘(11. 27)",
-   "press": "weeklytoday.com",
+   "press": "위클리오늘",
    "url": "http://www.weeklytoday.com/news/articleView.html?idxno=803795",
    "source": "naver",
    "collected_at": "2026-12-18 17:17"
@@ -228,7 +228,7 @@
   {
    "published_at": "2026-11-27 16:20",
    "title": "경북 최다 나눔명문기업 보유 경주시, '명예의 전당' 세워 사회공헌 기...",
-   "press": "hansbiz.co.kr",
+   "press": "한스경제",
    "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888111",
    "source": "naver",
    "collected_at": "2026-12-18 17:17"
@@ -236,7 +236,7 @@
   {
    "published_at": "2026-11-27 16:16",
    "title": "경주, 경북 첫 '나눔명문기업 명예의 전당' 조성",
-   "press": "dtnews24.com",
+   "press": "디트뉴스24",
    "url": "http://www.dtnews24.com/news/articleView.html?idxno=817761",
    "source": "naver",
    "collected_at": "2026-12-18 17:17"
@@ -244,7 +244,7 @@
   {
    "published_at": "2026-11-27 15:06",
    "title": "경주시, 경북 첫 ‘나눔명문기업 명예의 전당’ 조성",
-   "press": "tk.newdaily.co.kr",
+   "press": "뉴데일리",
    "url": "https://tk.newdaily.co.kr/site/data/html/2026/11/27/2026112750229.html",
    "source": "naver",
    "collected_at": "2026-12-18 17:17"
@@ -260,7 +260,7 @@
   {
    "published_at": "2026-11-27 13:34",
    "title": "경주시, 경북 첫 ‘나눔명문기업 명예의 전당’ 조성…기업 기부문화 확...",
-   "press": "breaknews.com",
+   "press": "브레이크뉴스",
    "url": "http://www.breaknews.com/1254638",
    "source": "naver",
    "collected_at": "2026-12-18 17:17"
@@ -276,7 +276,7 @@
   {
    "published_at": "2026-11-27 10:10",
    "title": "경주시, 경북 첫 나눔명문기업 명예의 전당 제막",
-   "press": "news.bbsi.co.kr",
+   "press": "BBS뉴스",
    "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121309",
    "source": "naver",
    "collected_at": "2026-12-18 17:17"
