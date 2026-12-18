@@ -32,9 +32,10 @@ PRESS_MAP_PATH = DATA_DIR / "press_map.json"
 EXCLUDE_PATH = DATA_DIR / "exclude.csv"
 
 KST = timezone(timedelta(hours=9))
-FIELDS = ["published_at", "title", "press", "url", "source", "collected_at", "match", "hits"]
+FIELDS = ["published_at", "title", "press", "url", "source", "collected_at", "match", "hits", "gnews_url"]
 MIN_BODY_HITS = 1  # 제목에 없을 때: 본문에 최소 이만큼 나와야 저장
-MAX_BODY_CHECKS = 80  # 한 번 실행에서 본문을 확인할 최대 기사 수
+MAX_BODY_CHECKS = 150  # 한 번 실행에서 본문을 확인할 최대 기사 수
+MAX_URL_RESOLVES = 150  # 한 번 실행에서 Google 링크를 원문 주소로 바꿀 최대 기사 수
 UA = "Mozilla/5.0 (compatible; news-tracker/1.0)"
 
 # 네이버 API 는 언론사 이름을 주지 않으므로 원문 도메인으로 이름을 찾는다.
@@ -196,36 +197,18 @@ def fetch_google(press_map: dict) -> list[dict]:
 
 
 def fetch_naver(press_map: dict, known_keys: set) -> list[dict]:
-    cid, secret = os.environ.get("NAVER_CLIENT_ID"), os.environ.get("NAVER_CLIENT_SECRET")
-    if not (cid and secret):
+    if not (os.environ.get("NAVER_CLIENT_ID") and os.environ.get("NAVER_CLIENT_SECRET")):
         print("· 네이버 API 키가 없어 네이버 수집은 건너뜀")
         return []
+    ep = naver_endpoint()
+    if ep is None:
+        raise RuntimeError("네이버 API 인증 실패 (키 또는 사용 API 설정 확인): "
+                           + " | ".join(_NAVER.get("errors", [])))
+    base, headers = ep
     q = urllib.parse.quote(KEYWORD)
-    # 2026-07 이후 새 키는 NAVER API HUB(네이버 클라우드)에서만 발급된다.
-    # 예전 개발자센터 키(2027-06-30까지 동작)도 쓸 수 있게 두 주소를 차례로 시도한다.
-    endpoints = [
-        ("https://naverapihub.apigw.ntruss.com/search/v1/news?format=json&",
-         {"X-NCP-APIGW-API-KEY-ID": cid, "X-NCP-APIGW-API-KEY": secret}),
-        ("https://openapi.naver.com/v1/search/news.json?",
-         {"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": secret}),
-    ]
-    base = headers = None
-    errors = []
-    for b, h in endpoints:
-        try:
-            first = json.loads(http_get(f"{b}query={q}&display=100&start=1&sort=date", h, retries=1))
-            base, headers = b, h
-            print(f"· 네이버 API 사용: {b.split('/')[2]}")
-            break
-        except Exception as e:  # noqa: BLE001
-            errors.append(str(e))
-    if base is None:
-        raise RuntimeError("네이버 API 인증 실패 (키 또는 사용 API 설정 확인): " + " | ".join(errors))
-
     out = []
     for start in range(1, 1001, 100):  # API 한도: start ≤ 1000
-        data = first if start == 1 else json.loads(
-            http_get(f"{base}query={q}&display=100&start={start}&sort=date", headers))
+        data = json.loads(http_get(f"{base}query={q}&display=100&start={start}&sort=date", headers))
         items = data.get("items", [])
         new_in_page = 0
         for it in items:
@@ -307,41 +290,153 @@ def save(rows: list[dict], press_map: dict, stats: dict) -> None:
         json.dumps(dict(sorted(press_map.items())), ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+# ------------------------------------------------------------ 원문 주소 찾기
+def decode_google_news_url(gurl: str) -> str | None:
+    """Google 뉴스 경유 주소(news.google.com/rss/articles/…)를 언론사 원문 주소로 바꾼다.
+
+    Google 이 공식 제공하는 기능이 아니라 뉴스 페이지 내부 요청을 쓰므로
+    Google 이 방식을 바꾸면 실패할 수 있다. 실패하면 None.
+    """
+    m = re.search(r"/articles/([^/?#]+)", gurl or "")
+    if not m:
+        return None
+    art_id = m.group(1)
+    sig = ts = None
+    for page in (f"https://news.google.com/articles/{art_id}",
+                 f"https://news.google.com/rss/articles/{art_id}"):
+        try:
+            text = http_get(page, retries=1).decode("utf-8", "ignore")
+        except Exception:  # noqa: BLE001
+            continue
+        s1 = re.search(r'data-n-a-sg="([^"]+)"', text)
+        t1 = re.search(r'data-n-a-ts="([^"]+)"', text)
+        if s1 and t1:
+            sig, ts = s1.group(1), t1.group(1)
+            break
+    if not sig:
+        return None
+    inner = ('["garturlreq",[["X","X",["X","X"],null,null,1,1,"US:en",null,1,null,null,null,null,null,0,1],'
+             f'"X","X",1,[1,1,1],1,1,null,0,0,null,0],"{art_id}",{ts},"{sig}"]')
+    body = "f.req=" + urllib.parse.quote(json.dumps([[["Fbv4je", inner]]]))
+    try:
+        req = urllib.request.Request(
+            "https://news.google.com/_/DotsSplashUi/data/batchexecute", data=body.encode(),
+            headers={"Content-Type": "application/x-www-form-urlencoded;charset=UTF-8", "User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            text = r.read().decode("utf-8", "ignore")
+        chunk = json.loads(text.split("\n\n")[1])[:-2]
+        url = json.loads(chunk[0][2])[1]
+        return url if isinstance(url, str) and url.startswith("http") else None
+    except Exception:  # noqa: BLE001
+        return None
+
+
+_NAVER = {}
+
+
+def naver_endpoint() -> tuple[str, dict] | None:
+    """사용 가능한 네이버 검색 API 주소와 인증 헤더. 키가 없거나 인증 실패면 None."""
+    if "ep" in _NAVER:
+        return _NAVER["ep"]
+    cid, secret = os.environ.get("NAVER_CLIENT_ID"), os.environ.get("NAVER_CLIENT_SECRET")
+    _NAVER["ep"] = None
+    if not (cid and secret):
+        return None
+    # 2026-07 이후 새 키는 NAVER API HUB(네이버 클라우드)에서만 발급된다.
+    # 예전 개발자센터 키(2027-06-30까지 동작)도 쓸 수 있게 두 주소를 차례로 시도한다.
+    errors = []
+    for b, h in (("https://naverapihub.apigw.ntruss.com/search/v1/news?format=json&",
+                  {"X-NCP-APIGW-API-KEY-ID": cid, "X-NCP-APIGW-API-KEY": secret}),
+                 ("https://openapi.naver.com/v1/search/news.json?",
+                  {"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": secret})):
+        try:
+            http_get(f"{b}query={urllib.parse.quote(KEYWORD)}&display=1", h, retries=1)
+            _NAVER["ep"] = (b, h)
+            print(f"· 네이버 API 사용: {b.split('/')[2]}")
+            break
+        except Exception as e:  # noqa: BLE001
+            errors.append(str(e))
+    if _NAVER["ep"] is None:
+        _NAVER["errors"] = errors
+    return _NAVER["ep"]
+
+
+def naver_find_original(title: str) -> str | None:
+    """기사명으로 네이버를 검색해 같은 제목 기사의 원문 주소를 찾는다."""
+    ep = naver_endpoint()
+    if not ep:
+        return None
+    base, headers = ep
+    try:
+        data = json.loads(http_get(f"{base}query={urllib.parse.quote(title)}&display=10&sort=sim", headers, retries=1))
+    except Exception:  # noqa: BLE001
+        return None
+    want = norm_title(title)
+    for it in data.get("items", []):
+        if norm_title(clean_text(it.get("title"))) == want:
+            return it.get("originallink") or it.get("link")
+    return None
+
+
 class Verifier:
-    """제목이나 본문에 키워드가 있는 기사만 통과시킨다.
+    """제목이나 본문에 키워드가 있는 기사만 통과시키고, 모든 기사의 본문을 확인한다.
 
-    제목에 없으면 본문(메뉴·사이드바·기사 목록 제외)에 MIN_BODY_HITS번 이상 나와야 한다.
+    - 제목에 있으면 저장. 본문도 열어 hits(본문 속 횟수)를 기록한다(0이어도 저장).
+    - 제목에 없으면 본문(메뉴·사이드바·기사 목록 제외)에 MIN_BODY_HITS번 이상 나와야 저장.
+    - Google 경유 주소는 먼저 원문 주소로 바꾼다(실패하면 네이버에서 기사명으로 찾음).
 
-    match 값: title(제목에 있음) / body(본문에서 확인, hits=본문 속 횟수) /
+    match 값: title(제목에 있음) / body(본문에서 확인) /
               summary(본문 페이지를 못 열어 네이버 요약문으로 판단, 다음 실행에서 다시 확인)
+    hits 값: 비어 있으면 아직 본문 확인 전(다음 실행에서 다시 시도)
     """
 
     def __init__(self) -> None:
         self.checks = 0
         self.rejected = 0
+        self.resolves = 0
+        self.resolved = 0
 
-    def judge(self, row: dict) -> str | None:
-        if mentions_keyword(row.get("title")):
-            return "title"
-        if self.checks >= MAX_BODY_CHECKS:
-            return row.get("match") or ("summary" if row.get("_summary_hit") else None)
+    def ensure_original(self, row: dict) -> None:
+        if "news.google.com" not in row.get("url", "") or self.resolves >= MAX_URL_RESOLVES:
+            return
+        self.resolves += 1
+        url = decode_google_news_url(row["url"]) or naver_find_original(row.get("title", ""))
+        time.sleep(0.3)
+        if url:
+            row["gnews_url"] = row["url"]
+            row["url"] = url
+            self.resolved += 1
+
+    def body(self, row: dict) -> tuple[int, bool] | None:
+        if self.checks >= MAX_BODY_CHECKS or "news.google.com" in row.get("url", ""):
+            return None
         self.checks += 1
         found = body_mentions_keyword(row.get("url", ""))
         time.sleep(0.2)
         if found is not None:
+            row["hits"] = str(found[0])
+        return found
+
+    def judge(self, row: dict) -> str | None:
+        self.ensure_original(row)
+        if mentions_keyword(row.get("title")):
+            if not row.get("hits"):
+                self.body(row)
+            return "title"
+        found = self.body(row)
+        if found is not None:
             hits, in_lead = found
-            row["hits"] = str(hits)
             return "body" if hits >= MIN_BODY_HITS or in_lead else None
-        if (row.get("_summary_hit") or row.get("match") == "summary"):
-            return "summary"
+        if row.get("match") in ("body", "summary") or row.get("_summary_hit"):
+            return row.get("match") or "summary"  # 이번엔 확인 못 함: 이전 판단 유지
         return None
 
 
 def recheck(rows: list[dict], v: Verifier) -> list[dict]:
-    """이미 저장된 기사 중 제목에 키워드가 없고 본문 확인 전인 것을 다시 본다."""
+    """저장된 기사 중 본문 확인 전(hits 비어 있음)이거나 임시 판단(summary)인 것을 다시 본다."""
     kept = []
     for r in rows:
-        if r.get("match") == "title" or (r.get("match") == "body" and r.get("hits")):
+        if r.get("hits") and r.get("match") in ("title", "body"):
             kept.append(r)
             continue
         if not r.get("match"):  # 이전 버전으로 저장된 기사: 그때 제목·요약으로 이미 걸렀음
@@ -359,7 +454,7 @@ def recheck(rows: list[dict], v: Verifier) -> list[dict]:
 def merge(rows: list[dict], new: list[dict], now: str, v: Verifier) -> int:
     """제목+언론사가 같으면 같은 기사로 본다. 네이버 원문 URL 이 있으면 Google 링크를 대체."""
     index = {(norm_title(r["title"]), r["press"]): r for r in rows}
-    urls = {r["url"] for r in rows}
+    urls = {r["url"] for r in rows} | {r.get("gnews_url") for r in rows if r.get("gnews_url")}
     added = 0
     for n in new:
         if not n["title"] or not n["published_at"]:
@@ -421,11 +516,13 @@ def main() -> int:
     stats["excluded"] = removed
     stats["no_keyword"] = verifier.rejected
     stats["body_checks"] = verifier.checks
+    stats["url_resolved"] = f"{verifier.resolved}/{verifier.resolves}"
     if errors:
         stats["errors"] = errors
     save(rows, press_map, stats)
     print(f"✓ 새 기사 {added}건 추가, 제외 목록으로 {removed}건 삭제, "
-          f"기준 미달로 {verifier.rejected}건 제외 (본문 확인 {verifier.checks}건, 누적 {len(rows)}건)")
+          f"기준 미달로 {verifier.rejected}건 제외 (원문 주소 찾음 {verifier.resolved}/{verifier.resolves}건, "
+          f"본문 확인 {verifier.checks}건, 누적 {len(rows)}건)")
     return 1 if errors and not fetched else 0
 
 

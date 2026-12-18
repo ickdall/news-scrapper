@@ -71,6 +71,8 @@ th { color: var(--text-secondary); font-weight: 500; font-size: 12px; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 td.date { white-space: nowrap; color: var(--text-secondary); font-variant-numeric: tabular-nums; width: 128px; }
 td.press { white-space: nowrap; width: 140px; }
+td.hits { white-space: nowrap; width: 76px; }
+.muted { color: var(--text-secondary); font-size: 12px; }
 td a { color: var(--text-primary); text-decoration: none; }
 td a:hover { color: var(--link); text-decoration: underline; }
 input[type=search] {
@@ -135,7 +137,7 @@ footer { margin-top: 24px; color: var(--text-secondary); font-size: 12px; }
       <input type="search" id="q" placeholder="기사명·언론사 검색">
     </div>
     <table>
-      <thead><tr><th>발행일시</th><th>기사명</th><th>언론사</th></tr></thead>
+      <thead><tr><th>발행일시</th><th>기사명</th><th>언론사</th><th class="num" title="기사 본문에 '경주월드'가 나온 횟수">본문 언급</th></tr></thead>
       <tbody id="rows"></tbody>
     </table>
     <div class="more" id="more"></div>
@@ -340,6 +342,11 @@ function renderPress(items) {
 }
 
 // ----------------------------------------------------------------------- table
+function hitsLabel(r) {
+  if (r.hits === undefined || r.hits === "") return '<span class="muted" title="아직 본문을 열어 보지 못함">확인 중</span>';
+  return +r.hits ? `${fmt(+r.hits)}회` : '<span class="muted" title="기사명에만 있고 본문에는 없음">0회</span>';
+}
+
 function renderTable(items) {
   const q = state.q.trim().toLowerCase();
   let rows = items;
@@ -349,8 +356,8 @@ function renderTable(items) {
   const chipBtn = $("#pressChip button");
   if (chipBtn) chipBtn.onclick = () => { state.press = null; render(); };
   $("#rows").innerHTML = rows.length ? rows.slice(0, state.shown).map((r) =>
-    `<tr><td class="date">${esc(r.published_at)}</td><td><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a></td><td class="press">${esc(r.press)}</td></tr>`).join("")
-    : `<tr><td colspan="3" class="empty">조건에 맞는 기사가 없습니다.</td></tr>`;
+    `<tr><td class="date">${esc(r.published_at)}</td><td><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a></td><td class="press">${esc(r.press)}</td><td class="num hits">${hitsLabel(r)}</td></tr>`).join("")
+    : `<tr><td colspan="4" class="empty">조건에 맞는 기사가 없습니다.</td></tr>`;
   $("#more").innerHTML = rows.length > state.shown ? `<button>더 보기 (${fmt(rows.length - state.shown)}건 남음)</button>` : (rows.length ? `<span class="note" style="color:var(--text-secondary);font-size:12px">총 ${fmt(rows.length)}건</span>` : "");
   const mb = $("#more button");
   if (mb) mb.onclick = () => { state.shown += 100; renderTable(items); };
