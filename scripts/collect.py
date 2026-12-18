@@ -106,6 +106,8 @@ def mentions_keyword(*texts: str) -> bool:
 
 
 def lookup_press(domain: str, press_map: dict) -> str:
+    if "://" in domain:
+        domain = domain_of(domain)
     parts = domain.split(".")
     for i in range(len(parts) - 1):  # news.chosun.com → chosun.com 순으로 찾음
         cand = ".".join(parts[i:])
@@ -128,6 +130,8 @@ def fetch_google(press_map: dict) -> list[dict]:
             press_map.setdefault(domain_of(src.get("url")), press)
         if press and title.endswith(f" - {press}"):
             title = title[: -len(press) - 3].strip()
+        if "." in press:  # 언론사명 대신 도메인이 오는 경우 이름으로 바꿈
+            press = lookup_press(press.lower(), press_map)
         desc = clean_text(it.findtext("description", ""))
         if not mentions_keyword(title, desc):
             continue
@@ -227,6 +231,9 @@ def main() -> int:
     if PRESS_MAP_PATH.exists():
         press_map.update(json.loads(PRESS_MAP_PATH.read_text(encoding="utf-8")))
     rows = load_rows()
+    for r in rows:  # 예전에 도메인으로 저장된 언론사명도 정리
+        if "." in r["press"]:
+            r["press"] = lookup_press(r["press"].lower(), press_map)
     known = {(norm_title(r["title"]), r["press"]) for r in rows}
     now = datetime.now(KST).strftime("%Y-%m-%d %H:%M")
 
