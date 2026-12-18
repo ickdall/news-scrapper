@@ -381,8 +381,11 @@ def naver_endpoint() -> tuple[str, dict] | None:
     return _NAVER["ep"]
 
 
-def naver_find_original(title: str) -> str | None:
-    """기사명으로 네이버를 검색해 같은 제목 기사의 원문 주소를 찾는다."""
+def naver_find_original(title: str, want_naver_page: bool = False) -> str | None:
+    """기사명으로 네이버를 검색해 같은 제목 기사의 원문 주소를 찾는다.
+
+    want_naver_page=True 이면 네이버 뉴스에 실린 같은 기사 페이지(n.news.naver.com) 주소를 준다.
+    """
     ep = naver_endpoint()
     if not ep:
         return None
@@ -394,6 +397,9 @@ def naver_find_original(title: str) -> str | None:
     want = norm_title(title)
     for it in data.get("items", []):
         if norm_title(clean_text(it.get("title"))) == want:
+            if want_naver_page:
+                link = it.get("link", "")
+                return link if "news.naver.com" in link else None
             return it.get("originallink") or it.get("link")
     return None
 
@@ -435,6 +441,11 @@ class Verifier:
         self.checks += 1
         found = body_mentions_keyword(row.get("url", ""))
         time.sleep(0.2)
+        if found is None:  # 언론사 페이지가 막혀 있으면 네이버 뉴스에 실린 같은 기사로 확인
+            alt = naver_find_original(row.get("title", ""), want_naver_page=True)
+            if alt:
+                found = body_mentions_keyword(alt)
+                time.sleep(0.2)
         if found is None:
             return PENDING
         row["hits"] = str(found[0])
