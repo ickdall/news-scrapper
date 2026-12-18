@@ -32,7 +32,8 @@ PRESS_MAP_PATH = DATA_DIR / "press_map.json"
 EXCLUDE_PATH = DATA_DIR / "exclude.csv"
 
 KST = timezone(timedelta(hours=9))
-FIELDS = ["published_at", "title", "press", "url", "source", "collected_at"]
+FIELDS = ["published_at", "title", "press", "url", "source", "collected_at", "match"]
+MAX_BODY_CHECKS = 80  # 한 번 실행에서 본문을 확인할 최대 기사 수
 UA = "Mozilla/5.0 (compatible; news-tracker/1.0)"
 
 # 네이버 API 는 언론사 이름을 주지 않으므로 원문 도메인으로 이름을 찾는다.
@@ -107,8 +108,42 @@ def to_kst(dt_str: str) -> str:
 
 
 def mentions_keyword(*texts: str) -> bool:
-    k = KEYWORD.replace(" ", "")
-    return any(k in (t or "").replace(" ", "") for t in texts)
+    """'경주월드'가 그대로(띄어쓰기 없이) 들어 있는지."""
+    return any(KEYWORD in (t or "") for t in texts)
+
+
+def decode_html(raw: bytes, content_type: str) -> str:
+    m = re.search(r"charset=([\w-]+)", content_type or "", re.I) or \
+        re.search(rb'<meta[^>]+charset=["\']?([\w-]+)', raw[:4000], re.I)
+    enc = m.group(1) if m else "utf-8"
+    enc = enc.decode() if isinstance(enc, bytes) else enc
+    for e in (enc, "utf-8", "cp949"):
+        try:
+            return raw.decode(e)
+        except (LookupError, UnicodeDecodeError):
+            continue
+    return raw.decode("utf-8", "ignore")
+
+
+def body_mentions_keyword(url: str) -> bool | None:
+    """기사 페이지 본문에 키워드가 있는지. 페이지를 못 열면 None.
+
+    메뉴·사이드바의 '많이 본 뉴스' 같은 다른 기사 제목에 걸리지 않도록
+    script/style/nav/header/footer/aside 와 목록(ul/ol)을 빼고 찾는다.
+    """
+    if not url or "news.google.com" in url:
+        return None
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            text = decode_html(r.read(3_000_000), r.headers.get("Content-Type", ""))
+    except Exception:  # noqa: BLE001
+        return None
+    text = re.sub(r"(?is)<!--.*?-->", " ", text)
+    for tag in ("script", "style", "noscript", "nav", "header", "footer", "aside", "ul", "ol", "select"):
+        text = re.sub(rf"(?is)<{tag}\b.*?</{tag}>", " ", text)
+    text = html.unescape(re.sub(r"<[^>]+>", " ", text))
+    return KEYWORD in text
 
 
 def lookup_press(domain: str, press_map: dict) -> str:
@@ -186,12 +221,13 @@ def fetch_naver(press_map: dict, known_keys: set) -> list[dict]:
         new_in_page = 0
         for it in items:
             title, desc = clean_text(it.get("title")), clean_text(it.get("description"))
-            if not mentions_keyword(title, desc):
+            if not mentions_keyword(title, desc):  # 제목·요약 어디에도 없으면 후보에서 제외
                 continue
             link = it.get("originallink") or it.get("link")
             press = lookup_press(domain_of(link), press_map)
             row = {"published_at": to_kst(it.get("pubDate", "")), "title": title,
-                   "press": press, "url": link, "source": "naver"}
+                   "press": press, "url": link, "source": "naver",
+                   "_summary_hit": mentions_keyword(desc)}
             if (norm_title(title), press) not in known_keys:
                 new_in_page += 1
             out.append(row)
@@ -262,7 +298,52 @@ def save(rows: list[dict], press_map: dict, stats: dict) -> None:
         json.dumps(dict(sorted(press_map.items())), ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def merge(rows: list[dict], new: list[dict], now: str) -> int:
+class Verifier:
+    """제목이나 본문에 키워드가 있는 기사만 통과시킨다.
+
+    match 값: title(제목에 있음) / body(본문에서 확인) /
+              summary(본문 페이지를 못 열어 네이버 요약문으로 판단, 다음 실행에서 다시 확인)
+    """
+
+    def __init__(self) -> None:
+        self.checks = 0
+        self.rejected = 0
+
+    def judge(self, row: dict) -> str | None:
+        if mentions_keyword(row.get("title")):
+            return "title"
+        if self.checks >= MAX_BODY_CHECKS:
+            return row.get("match") or ("summary" if row.get("_summary_hit") else None)
+        self.checks += 1
+        found = body_mentions_keyword(row.get("url", ""))
+        time.sleep(0.2)
+        if found is True:
+            return "body"
+        if found is None and (row.get("_summary_hit") or row.get("match") == "summary"):
+            return "summary"
+        return None
+
+
+def recheck(rows: list[dict], v: Verifier) -> list[dict]:
+    """이미 저장된 기사 중 제목에 키워드가 없고 본문 확인 전인 것을 다시 본다."""
+    kept = []
+    for r in rows:
+        if r.get("match") in ("title", "body"):
+            kept.append(r)
+            continue
+        if not r.get("match"):  # 이전 버전으로 저장된 기사: 그때 제목·요약으로 이미 걸렀음
+            r["_summary_hit"] = True
+        m = v.judge(r)
+        if m:
+            r["match"] = m
+            kept.append(r)
+        else:
+            v.rejected += 1
+            print(f"  - 삭제(제목·본문에 '{KEYWORD}' 없음): {r['press']} | {r['title'][:40]}")
+    return kept
+
+
+def merge(rows: list[dict], new: list[dict], now: str, v: Verifier) -> int:
     """제목+언론사가 같으면 같은 기사로 본다. 네이버 원문 URL 이 있으면 Google 링크를 대체."""
     index = {(norm_title(r["title"]), r["press"]): r for r in rows}
     urls = {r["url"] for r in rows}
@@ -278,6 +359,11 @@ def merge(rows: list[dict], new: list[dict], now: str) -> int:
             continue
         if n["url"] in urls:
             continue
+        m = v.judge(n)
+        if not m:
+            v.rejected += 1
+            continue
+        n["match"] = m
         n["collected_at"] = now
         rows.append(n)
         index[key] = n
@@ -299,6 +385,8 @@ def main() -> int:
     for r in rows:  # 예전에 도메인으로 저장된 언론사명도 정리
         if "." in r["press"]:
             r["press"] = lookup_press(r["press"].lower(), press_map)
+    verifier = Verifier()
+    rows = recheck(rows, verifier)
     known = {(norm_title(r["title"]), r["press"]) for r in rows}
     now = datetime.now(KST).strftime("%Y-%m-%d %H:%M")
 
@@ -315,13 +403,16 @@ def main() -> int:
 
     # Google 을 먼저 넣고 네이버로 원문 URL 을 보강
     fetched = [n for n in fetched if not is_excluded(n, excludes)]
-    added = merge(rows, fetched, now)
+    added = merge(rows, fetched, now, verifier)
     stats["added"] = added
     stats["excluded"] = removed
+    stats["no_keyword"] = verifier.rejected
+    stats["body_checks"] = verifier.checks
     if errors:
         stats["errors"] = errors
     save(rows, press_map, stats)
-    print(f"✓ 새 기사 {added}건 추가, 제외 목록으로 {removed}건 삭제 (누적 {len(rows)}건)")
+    print(f"✓ 새 기사 {added}건 추가, 제외 목록으로 {removed}건 삭제, "
+          f"키워드 없음으로 {verifier.rejected}건 제외 (본문 확인 {verifier.checks}건, 누적 {len(rows)}건)")
     return 1 if errors and not fetched else 0
 
 
