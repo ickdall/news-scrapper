@@ -30,6 +30,9 @@ CSV_PATH = DATA_DIR / "news.csv"
 JSON_PATH = DATA_DIR / "news.json"
 PRESS_MAP_PATH = DATA_DIR / "press_map.json"
 EXCLUDE_PATH = DATA_DIR / "exclude.csv"
+PENDING_PATH = DATA_DIR / "pending.json"    # 원문 페이지가 안 열려 본문 확인을 기다리는 기사
+REJECTED_PATH = DATA_DIR / "rejected.json"  # 본문에 키워드가 없어 걸러진 기사(다시 확인하지 않음)
+PENDING_DAYS = 3  # 이 기간 동안 본문을 끝내 확인하지 못하면 버림
 
 KST = timezone(timedelta(hours=9))
 FIELDS = ["published_at", "title", "press", "url", "source", "collected_at", "match", "hits", "gnews_url"]
@@ -271,23 +274,40 @@ def load_rows() -> list[dict]:
         return list(csv.DictReader(f))
 
 
-def save(rows: list[dict], press_map: dict, stats: dict) -> None:
+def _write_if_changed(path: Path, text: str) -> bool:
+    if path.exists() and path.read_text(encoding="utf-8") == text:
+        return False
+    path.write_text(text, encoding="utf-8")
+    return True
+
+
+def save(rows: list[dict], press_map: dict, stats: dict, pending: list[dict], rejected: dict) -> bool:
+    """바뀐 내용이 있을 때만 파일을 쓴다(변화 없으면 커밋도 생기지 않음). 바뀌었으면 True."""
     DATA_DIR.mkdir(exist_ok=True)
     rows.sort(key=lambda r: (r["published_at"], r["title"]), reverse=True)
-    with CSV_PATH.open("w", encoding="utf-8-sig", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=FIELDS)
-        w.writeheader()
-        w.writerows({k: r.get(k, "") for k in FIELDS} for r in rows)
-    payload = {
-        "keyword": KEYWORD,
-        "updated_at": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
-        "total": len(rows),
-        "last_run": stats,
-        "items": [{k: r.get(k, "") for k in FIELDS} for r in rows],
-    }
-    JSON_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
-    PRESS_MAP_PATH.write_text(
-        json.dumps(dict(sorted(press_map.items())), ensure_ascii=False, indent=1), encoding="utf-8")
+    items = [{k: r.get(k, "") for k in FIELDS} for r in rows]
+    old_items = None
+    if JSON_PATH.exists():
+        try:
+            old_items = json.loads(JSON_PATH.read_text(encoding="utf-8")).get("items")
+        except ValueError:
+            pass
+    changed = False
+    if items != old_items:
+        with CSV_PATH.open("w", encoding="utf-8-sig", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=FIELDS)
+            w.writeheader()
+            w.writerows(items)
+        payload = {"keyword": KEYWORD, "updated_at": stats["at"], "total": len(rows),
+                   "last_run": stats, "items": items}
+        JSON_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+        changed = True
+    pend = [{k: r.get(k, "") for k in FIELDS + ["first_seen"]} for r in pending]
+    changed |= _write_if_changed(PENDING_PATH, json.dumps(pend, ensure_ascii=False, indent=1))
+    changed |= _write_if_changed(REJECTED_PATH, json.dumps(rejected, ensure_ascii=False, indent=1))
+    changed |= _write_if_changed(
+        PRESS_MAP_PATH, json.dumps(dict(sorted(press_map.items())), ensure_ascii=False, indent=1))
+    return changed
 
 
 # ------------------------------------------------------------ 원문 주소 찾기
@@ -378,16 +398,17 @@ def naver_find_original(title: str) -> str | None:
     return None
 
 
+STORE, PENDING, REJECT = "store", "pending", "reject"
+
+
 class Verifier:
-    """제목이나 본문에 키워드가 있는 기사만 통과시키고, 모든 기사의 본문을 확인한다.
+    """본문에 키워드가 한 번이라도 있는 것이 확인된 기사만 저장한다.
 
-    - 제목에 있으면 저장. 본문도 열어 hits(본문 속 횟수)를 기록한다(0이어도 저장).
-    - 제목에 없으면 본문(메뉴·사이드바·기사 목록 제외)에 MIN_BODY_HITS번 이상 나와야 저장.
-    - Google 경유 주소는 먼저 원문 주소로 바꾼다(실패하면 네이버에서 기사명으로 찾음).
+    - Google 경유 주소는 먼저 언론사 원문 주소로 바꾼다(실패하면 네이버에서 기사명으로 찾음).
+    - 원문을 열어 본문(메뉴·사이드바·기사 목록 제외)에서 키워드를 센다(hits).
+    - hits ≥ MIN_BODY_HITS → 저장 / 0 → 버림 / 페이지를 못 열면 확인 대기(pending)
 
-    match 값: title(제목에 있음) / body(본문에서 확인) /
-              summary(본문 페이지를 못 열어 네이버 요약문으로 판단, 다음 실행에서 다시 확인)
-    hits 값: 비어 있으면 아직 본문 확인 전(다음 실행에서 다시 시도)
+    match 값: title(제목과 본문 모두에 있음) / body(본문에만 있음)
     """
 
     def __init__(self) -> None:
@@ -407,100 +428,79 @@ class Verifier:
             row["url"] = url
             self.resolved += 1
 
-    def body(self, row: dict) -> tuple[int, bool] | None:
+    def judge(self, row: dict) -> str:
+        self.ensure_original(row)
         if self.checks >= MAX_BODY_CHECKS or "news.google.com" in row.get("url", ""):
-            return None
+            return PENDING
         self.checks += 1
         found = body_mentions_keyword(row.get("url", ""))
         time.sleep(0.2)
-        if found is not None:
-            row["hits"] = str(found[0])
-        return found
-
-    def judge(self, row: dict) -> str | None:
-        self.ensure_original(row)
-        if mentions_keyword(row.get("title")):
-            if not row.get("hits"):
-                self.body(row)
-            return "title"
-        found = self.body(row)
-        if found is not None:
-            hits, in_lead = found
-            return "body" if hits >= MIN_BODY_HITS or in_lead else None
-        if row.get("match") in ("body", "summary") or row.get("_summary_hit"):
-            return row.get("match") or "summary"  # 이번엔 확인 못 함: 이전 판단 유지
-        return None
+        if found is None:
+            return PENDING
+        row["hits"] = str(found[0])
+        if found[0] < MIN_BODY_HITS:
+            return REJECT
+        row["match"] = "title" if mentions_keyword(row.get("title")) else "body"
+        return STORE
 
 
-def recheck(rows: list[dict], v: Verifier) -> list[dict]:
-    """저장된 기사 중 본문 확인 전(hits 비어 있음)이거나 임시 판단(summary)인 것을 다시 본다."""
-    kept = []
-    for r in rows:
-        if r.get("hits") and r.get("match") in ("title", "body"):
-            kept.append(r)
-            continue
-        if not r.get("match"):  # 이전 버전으로 저장된 기사: 그때 제목·요약으로 이미 걸렀음
-            r["_summary_hit"] = True
-        m = v.judge(r)
-        if m:
-            r["match"] = m
-            kept.append(r)
-        else:
-            v.rejected += 1
-            print(f"  - 삭제(제목에 없고 본문 {r.get('hits') or 0}회): {r['press']} | {r['title'][:40]}")
-    return kept
+def row_keys(r: dict) -> set:
+    keys = {("k", norm_title(r.get("title", "")), r.get("press", ""))}
+    for f in ("url", "gnews_url"):
+        if r.get(f):
+            keys.add(("u", r[f]))
+    return keys
 
 
-def merge(rows: list[dict], new: list[dict], now: str, v: Verifier) -> int:
-    """제목+언론사가 같으면 같은 기사로 본다. 네이버 원문 URL 이 있으면 Google 링크를 대체."""
-    index = {(norm_title(r["title"]), r["press"]): r for r in rows}
-    urls = {r["url"] for r in rows} | {r.get("gnews_url") for r in rows if r.get("gnews_url")}
-    added = 0
-    for n in new:
-        if not n["title"] or not n["published_at"]:
-            continue
-        key = (norm_title(n["title"]), n["press"])
-        if key in index:
-            old = index[key]
-            if n["source"] == "naver" and "news.google.com" in old["url"]:
-                old["url"], old["source"] = n["url"], "google+naver"
-            continue
-        if n["url"] in urls:
-            continue
-        m = v.judge(n)
-        if not m:
-            v.rejected += 1
-            continue
-        n["match"] = m
-        n["collected_at"] = now
-        rows.append(n)
-        index[key] = n
-        urls.add(n["url"])
-        added += 1
-    return added
+def load_json(path: Path, default):
+    if path.exists():
+        try:
+            return json.loads(path.read_text(encoding="utf-8"))
+        except ValueError:
+            pass
+    return default
 
 
 def main() -> int:
     press_map = dict(SEED_PRESS_MAP)
-    if PRESS_MAP_PATH.exists():
-        learned = json.loads(PRESS_MAP_PATH.read_text(encoding="utf-8"))
-        press_map.update({k: v for k, v in learned.items() if "." not in v})
-    rows = load_rows()
+    learned = load_json(PRESS_MAP_PATH, {})
+    press_map.update({k: v for k, v in learned.items() if "." not in v})
+    now_dt = datetime.now(KST)
+    now = now_dt.strftime("%Y-%m-%d %H:%M")
     excludes = load_excludes()
+    v = Verifier()
+    log = []
+
+    rows = load_rows()
     before = len(rows)
     rows = [r for r in rows if not is_excluded(r, excludes)]
     removed = before - len(rows)
     for r in rows:  # 예전에 도메인으로 저장된 언론사명도 정리
         if "." in r["press"]:
             r["press"] = lookup_press(r["press"].lower(), press_map)
-    verifier = Verifier()
-    rows = recheck(rows, verifier)
-    known = {(norm_title(r["title"]), r["press"]) for r in rows}
-    now = datetime.now(KST).strftime("%Y-%m-%d %H:%M")
 
+    rejected = load_json(REJECTED_PATH, {})  # {url: 기사명}
+    rejected_urls = set(rejected)
+
+    # 1) 이미 저장된 기사 중 본문 확인이 안 된 것(이전 기준으로 저장된 것)을 다시 확인
+    pending = load_json(PENDING_PATH, [])
+    kept = []
+    for r in rows:
+        if r.get("hits") and int(r["hits"]) >= MIN_BODY_HITS:
+            kept.append(r)
+            continue
+        r.setdefault("first_seen", r.get("collected_at") or now)
+        pending.append(r)  # 확인될 때까지 목록에서 빼고 대기
+        log.append(f"  · 본문 미확인 → 확인 대기: {r['press']} | {r['title'][:40]}")
+    rows = kept
+
+    # 2) 새 기사 수집
+    known = set().union(*(row_keys(r) for r in rows + pending)) if rows or pending else set()
+    known |= {("u", u) for u in rejected_urls}
+    known_tp = {(k[1], k[2]) for k in known if k[0] == "k"}
     stats, errors, fetched = {"at": now}, [], []
     for name, fn in (("google", lambda: fetch_google(press_map)),
-                     ("naver", lambda: fetch_naver(press_map, known))):
+                     ("naver", lambda: fetch_naver(press_map, known_tp))):
         try:
             got = fn()
             stats[name] = len(got)
@@ -509,20 +509,64 @@ def main() -> int:
             errors.append(f"{name}: {e}")
             print(f"! {name} 수집 실패: {e}", file=sys.stderr)
 
-    # Google 을 먼저 넣고 네이버로 원문 URL 을 보강
-    fetched = [n for n in fetched if not is_excluded(n, excludes)]
-    added = merge(rows, fetched, now, verifier)
-    stats["added"] = added
-    stats["excluded"] = removed
-    stats["no_keyword"] = verifier.rejected
-    stats["body_checks"] = verifier.checks
-    stats["url_resolved"] = f"{verifier.resolved}/{verifier.resolves}"
+    index = {}
+    for r in rows:
+        for k in row_keys(r):
+            index[k] = r
+    for n in fetched:
+        if not n["title"] or not n["published_at"] or is_excluded(n, excludes):
+            continue
+        hit = next((index[k] for k in row_keys(n) if k in index), None)
+        if hit is not None:
+            continue  # 이미 저장된 기사
+        if row_keys(n) & known:
+            continue  # 대기 중이거나 이미 걸러진 기사
+        n["first_seen"] = now
+        n["collected_at"] = now
+        pending.append(n)
+        known |= row_keys(n)
+
+    # 3) 확인 대기 기사의 본문 확인 (새 기사 포함)
+    added, still = 0, []
+    for r in pending:
+        r.pop("_summary_hit", None)
+        if is_excluded(r, excludes):
+            continue
+        verdict = v.judge(r)
+        if verdict == STORE:
+            r.setdefault("collected_at", now)
+            rows.append(r)
+            for k in row_keys(r):
+                index[k] = r
+            added += 1
+        elif verdict == REJECT:
+            v.rejected += 1
+            for f in ("url", "gnews_url"):
+                if r.get(f):
+                    rejected[r[f]] = r["title"][:80]
+            log.append(f"  - 제외(본문에 '{KEYWORD}' 없음): {r['press']} | {r['title'][:40]}")
+        else:
+            try:
+                age = now_dt - datetime.strptime(r["first_seen"], "%Y-%m-%d %H:%M").replace(tzinfo=KST)
+            except (KeyError, ValueError):
+                age = timedelta(0)
+            if age > timedelta(days=PENDING_DAYS):
+                log.append(f"  - 버림({PENDING_DAYS}일 동안 본문 확인 못 함): {r['press']} | {r['title'][:40]}")
+            else:
+                still.append(r)
+    pending = still
+    if len(rejected) > 5000:  # 너무 커지지 않게 오래된 것부터 정리
+        rejected = dict(list(rejected.items())[-5000:])
+
+    stats.update({"added": added, "excluded": removed, "no_keyword": v.rejected, "pending": len(pending),
+                  "body_checks": v.checks, "url_resolved": f"{v.resolved}/{v.resolves}"})
     if errors:
         stats["errors"] = errors
-    save(rows, press_map, stats)
-    print(f"✓ 새 기사 {added}건 추가, 제외 목록으로 {removed}건 삭제, "
-          f"기준 미달로 {verifier.rejected}건 제외 (원문 주소 찾음 {verifier.resolved}/{verifier.resolves}건, "
-          f"본문 확인 {verifier.checks}건, 누적 {len(rows)}건)")
+    changed = save(rows, press_map, stats, pending, rejected)
+    print("\n".join(log))
+    print(f"✓ 새 기사 {added}건 저장, 본문에 없어 {v.rejected}건 제외, 확인 대기 {len(pending)}건, "
+          f"제외 목록으로 {removed}건 삭제 (원문 주소 찾음 {v.resolved}/{v.resolves}건, "
+          f"본문 확인 {v.checks}건, 누적 {len(rows)}건){'' if changed else ' — 변경 없음'}")
     return 1 if errors and not fetched else 0
 
 

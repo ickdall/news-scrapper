@@ -2,8 +2,8 @@ name: 뉴스 수집
 
 on:
   schedule:
-    # 3시간마다 (UTC 기준 17분. 정각은 GitHub 서버가 붐벼 지연이 잦음)
-    - cron: "17 */3 * * *"
+    # 30분마다 (매시 7분·37분. 정각은 GitHub 서버가 붐벼 지연이 잦음)
+    - cron: "7,37 * * * *"
   workflow_dispatch: {}   # Actions 탭에서 수동 실행 가능
   push:
     # 제외 목록이나 기사 데이터를 직접 고쳐 저장하면 바로 다시 반영

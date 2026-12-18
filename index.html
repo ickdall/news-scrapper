@@ -144,7 +144,7 @@ footer { margin-top: 24px; color: var(--text-secondary); font-size: 12px; }
   </section>
 
   <footer>
-    Google 뉴스 RSS · 네이버 뉴스 검색 API에서 GitHub Actions가 3시간마다 자동 수집합니다.
+    Google 뉴스 RSS · 네이버 뉴스 검색 API에서 GitHub Actions가 30분마다 자동 수집하며, 본문에 '경주월드'가 확인된 기사만 저장합니다.
     발행일시는 한국 시간 기준입니다.
   </footer>
 </div>
@@ -383,7 +383,7 @@ let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(ren
 load().then((d) => {
   state.all = d.items.filter((r) => r.published_at).map((r) => ({ ...r, _t: parse(r.published_at).getTime(), _d: r.published_at.slice(0, 10) }))
     .sort((a, b) => b._t - a._t);
-  $("#meta").textContent = `키워드 "${d.keyword}" · 누적 ${fmt(d.total)}건 · 마지막 수집 ${d.updated_at} (KST)`;
+  $("#meta").textContent = `키워드 "${d.keyword}" · 누적 ${fmt(d.total)}건 · 마지막 업데이트 ${d.updated_at} (KST)`;
   render();
 }).catch((e) => {
   $("#meta").textContent = "";
