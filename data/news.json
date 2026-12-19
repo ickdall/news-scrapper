@@ -1,6 +1,6 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-19 21:54",
+ "updated_at": "2026-12-20 02:26",
  "total": 405,
  "topics": [
   "사고·안전",
@@ -12,15 +12,15 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-19 21:54",
+  "at": "2026-12-20 02:26",
   "google": 100,
-  "naver": 35,
-  "time_fixed": 49,
-  "added": 1,
+  "naver": 4,
+  "time_fixed": 6,
+  "added": 0,
   "excluded": 0,
-  "no_keyword": 2,
+  "no_keyword": 0,
   "pending": 4,
-  "body_checks": 7,
+  "body_checks": 4,
   "url_resolved": "0/0"
  },
  "items": [
@@ -5173,6 +5173,19 @@
    "topic": "연예·화제"
   },
   {
+   "published_at": "2025-02-01 00:14",
+   "title": "\"사람 아니었다\"…경주 놀이공원서 '리얼돌'과 데이트 목격담",
+   "press": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20250131_0003048209",
+   "source": "google",
+   "collected_at": "2026-12-19 10:33",
+   "match": "body",
+   "hits": "3",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mdE13LURBUTBtNmFTRmNlZ1JSUnVFZGlBX3U0aGRKdThzN09qQ3VkLWhiXzM0WjlZcjRqdS13ZzZPRkZwUEd2UHl5eHRreVJzaW9yampHeUtzeU5fYVlUMdIBeEFVX3lxTE4weHZoMXVvVmNxeUVtUkozYW4xNVhwYkRGMkp5ZHBhQkRRN1A2VkRYU01vZTJURzIweDMzeDVkLWRRTkd6dzFid1ZZY0h3VFNlUVdYOEx0cnpiaDZlOV9fZFZoUmtOZEZWWXhudVpZSXJZM2hidnNDRA?oc=5",
+   "time_src": "page",
+   "topic": "연예·화제"
+  },
+  {
    "published_at": "2025-01-31 22:30",
    "title": "리얼돌과 놀이공원 데이트 한 남성...“일본 아닌 우리나라”",
    "press": "뉴스와",
@@ -5183,32 +5196,6 @@
    "hits": "4",
    "gnews_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlODg5MDAwYmFJdUh1dlBac3hWU2dZY1pOc3FEY2VsV0hMS29Sb1NlMkZTeGNNYWZRREZHeUZJN2NlX185akxZWUxTMDhiMThPMnB3SWlCZFU2VTdXdmNTeVlLVE93c0tFOTl0UkFiaE9PcWVxUlUzYg?oc=5",
    "time_src": "page",
-   "topic": "연예·화제"
-  },
-  {
-   "published_at": "2025-01-31 17:00",
-   "title": "\"정말 놀랐다\" 리얼돌과 함께 놀이공원 즐긴 남성",
-   "press": "파이낸셜뉴스",
-   "url": "https://www.fnnews.com/news/202501302130535284",
-   "source": "google",
-   "collected_at": "2026-12-19 10:33",
-   "match": "body",
-   "hits": "5",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8td3dPLWNGWF9CSHpEdmVERDd5eS1OMnNETER4WE5CcGp0RmZfY2RHQk15c08tdV9oalNkTEowUkp6XzNaZGdXOEtQY0VHOEN3Rk5WOTZZTV9Wdw?oc=5",
-   "time_src": "",
-   "topic": "연예·화제"
-  },
-  {
-   "published_at": "2025-01-31 17:00",
-   "title": "\"사람 아니었다\"…경주 놀이공원서 '리얼돌'과 데이트 목격담",
-   "press": "뉴시스",
-   "url": "https://www.newsis.com/view/NISX20250131_0003048209",
-   "source": "google",
-   "collected_at": "2026-12-19 10:33",
-   "match": "body",
-   "hits": "3",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mdE13LURBUTBtNmFTRmNlZ1JSUnVFZGlBX3U0aGRKdThzN09qQ3VkLWhiXzM0WjlZcjRqdS13ZzZPRkZwUEd2UHl5eHRreVJzaW9yampHeUtzeU5fYVlUMdIBeEFVX3lxTE4weHZoMXVvVmNxeUVtUkozYW4xNVhwYkRGMkp5ZHBhQkRRN1A2VkRYU01vZTJURzIweDMzeDVkLWRRTkd6dzFid1ZZY0h3VFNlUVdYOEx0cnpiaDZlOV9fZFZoUmtOZEZWWXhudVpZSXJZM2hidnNDRA?oc=5",
-   "time_src": "",
    "topic": "연예·화제"
   },
   {
@@ -5238,20 +5225,20 @@
    "topic": "연예·화제"
   },
   {
-   "published_at": "2025-01-30 17:00",
-   "title": "경주월드에 등장한 ‘리얼돌’... 놀이기구 데이트 후기 화제",
-   "press": "조선일보",
-   "url": "https://www.chosun.com/national/national_general/2025/01/30/GU2QIIPK35E4BDQJEQLHD2WZBA/",
+   "published_at": "2025-01-31 06:00",
+   "title": "\"정말 놀랐다\" 리얼돌과 함께 놀이공원 즐긴 남성",
+   "press": "파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202501302130535284",
    "source": "google",
-   "collected_at": "2026-12-19 10:25",
-   "match": "title",
-   "hits": "1",
-   "gnews_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU2NzbXd1ZVpoVHhmV3NUanh5RDZTRVlGbDJZYWtYZ1ZaTzU3aUwyem5IWW1Semtxa3FGYXREdjNQNFFJUlVKMS1NaUE4LVdHcUFVbW5yS051RGMtTVNhalE0UVFsSHIyOWpPTERBcFptdW4xTXhJWG5scGtVWEFqVUx4cU9fX09qYUFmZzVBSmM?oc=5",
-   "time_src": "",
+   "collected_at": "2026-12-19 10:33",
+   "match": "body",
+   "hits": "5",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8td3dPLWNGWF9CSHpEdmVERDd5eS1OMnNETER4WE5CcGp0RmZfY2RHQk15c08tdV9oalNkTEowUkp6XzNaZGdXOEtQY0VHOEN3Rk5WOTZZTV9Wdw?oc=5",
+   "time_src": "page",
    "topic": "연예·화제"
   },
   {
-   "published_at": "2025-01-30 17:00",
+   "published_at": "2025-01-30 16:35",
    "title": "\"일본 아닌 경주라니\"…리얼돌과 함께 놀이공원 데이트 후기 화제",
    "press": "아시아경제",
    "url": "https://www.asiae.co.kr/article/2025013016342150609",
@@ -5260,11 +5247,24 @@
    "match": "body",
    "hits": "7",
    "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0WkZheGFUOU80Y3FWTk5SSEJ1dFBqeGxCaXZ1Ml95UjZvSXZMdWRuWFZSYWp5RnpCUTNjVkREb3JqZzBlRnhoODVheXJlS2hndmVuNWRqWXdiX2JOTG5taQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "연예·화제"
   },
   {
-   "published_at": "2025-01-15 17:00",
+   "published_at": "2025-01-30 14:44",
+   "title": "경주월드에 등장한 ‘리얼돌’... 놀이기구 데이트 후기 화제",
+   "press": "조선일보",
+   "url": "https://www.chosun.com/national/national_general/2025/01/30/GU2QIIPK35E4BDQJEQLHD2WZBA/",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "1",
+   "gnews_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU2NzbXd1ZVpoVHhmV3NUanh5RDZTRVlGbDJZYWtYZ1ZaTzU3aUwyem5IWW1Semtxa3FGYXREdjNQNFFJUlVKMS1NaUE4LVdHcUFVbW5yS051RGMtTVNhalE0UVFsSHIyOWpPTERBcFptdW4xTXhJWG5scGtVWEFqVUx4cU9fX09qYUFmZzVBSmM?oc=5",
+   "time_src": "page",
+   "topic": "연예·화제"
+  },
+  {
+   "published_at": "2025-01-15 20:00",
    "title": "누적 적자 1200억 원 육박... 애물단지 전락한 '대전오월드'",
    "press": "한국일보",
    "url": "https://www.hankookilbo.com/news/article/A2025010713220001037",
@@ -5273,11 +5273,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nX1dJNjdRYThEVkpDaEItWjJLcUVzYjBndkZ1dmdTc0J2eWxUV0NzN1ZLSmRRNEQtRWNSb0hKeTVFSkpwZEFWd01zbjU4TzUyZ0sxTXdINXN6V3dBN3ZhRDJjRW1wcUtDbG9ST1Z30gFzQVVfeXFMT3RRUXJBekJCeVp1X3BBQUJ5ZmNLS2d1U2ZYZkJtelhIZXM0VWdDOEhfT25pWkZJZkJtNHhqUEhlNy0zcGtHdk1CaFpPYlAzYjc1bzRtc1hReUhEeXEtUFk4V0RZaGVaVENYZTlOYXBxYTFoaw?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-01-09 17:00",
+   "published_at": "2025-01-09 00:00",
    "title": "경주 방문객 3년 연속 4000만명 돌파",
    "press": "영남일보",
    "url": "https://www.yeongnam.com/web/view.php?key=20250108010000989",
@@ -5286,7 +5286,7 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vRkRMNEZORzVnWWV6Ni1idndsdGhpRFVHWUZzMXFiVzlEdDNDdHRqTDB5dUFybTR0MEMxd0liZm03bnVXYmNkdGNRS2NjSTBydnBCN1dRVkJWcU1lRjNZM2tXczZxV1lDY3Rj?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   }
  ]
