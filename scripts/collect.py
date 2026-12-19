@@ -37,8 +37,14 @@ PENDING_DAYS = 3  # 이 기간 동안 본문을 끝내 확인하지 못하면 �
 KST = timezone(timedelta(hours=9))
 FIELDS = ["published_at", "title", "press", "url", "source", "collected_at", "match", "hits", "gnews_url"]
 MIN_BODY_HITS = 1  # 제목에 없을 때: 본문에 최소 이만큼 나와야 저장
-MAX_BODY_CHECKS = 150  # 한 번 실행에서 본문을 확인할 최대 기사 수
-MAX_URL_RESOLVES = 150  # 한 번 실행에서 Google 링크를 원문 주소로 바꿀 최대 기사 수
+# 한 번 실행에서 본문을 확인할 / Google 링크를 원문 주소로 바꿀 최대 기사 수 (남은 건 다음 실행에서)
+MAX_BODY_CHECKS = int(os.environ.get("MAX_BODY_CHECKS") or 150)
+MAX_URL_RESOLVES = int(os.environ.get("MAX_URL_RESOLVES") or 150)
+# 과거 기사 채우기: 이 날짜(YYYY-MM-DD)부터 오늘까지 Google 뉴스를 기간별로 나눠 검색
+BACKFILL_FROM = os.environ.get("BACKFILL_FROM", "").strip()
+# 이 시간(분)이 지나면 본문 확인을 멈추고 저장 (남은 기사는 확인 대기로 다음 실행에서 처리)
+TIME_LIMIT_MIN = float(os.environ.get("TIME_LIMIT_MIN") or 20)
+STARTED = time.time()
 UA = "Mozilla/5.0 (compatible; news-tracker/1.0)"
 
 # 네이버 API 는 언론사 이름을 주지 않으므로 원문 도메인으로 이름을 찾는다.
@@ -171,8 +177,10 @@ def lookup_press(domain: str, press_map: dict) -> str:
 
 
 # ---------------------------------------------------------------------- sources
-def fetch_google(press_map: dict) -> list[dict]:
-    q = urllib.parse.quote(f'"{KEYWORD}"')
+def fetch_google(press_map: dict, after: str = "", before: str = "") -> list[dict]:
+    """after/before(YYYY-MM-DD)를 주면 그 기간에 나온 기사만 검색한다(before 당일은 제외)."""
+    query = f'"{KEYWORD}"' + (f" after:{after}" if after else "") + (f" before:{before}" if before else "")
+    q = urllib.parse.quote(query)
     url = f"https://news.google.com/rss/search?q={q}&hl=ko&gl=KR&ceid=KR:ko"
     root = ET.fromstring(http_get(url))
     out = []
@@ -196,6 +204,33 @@ def fetch_google(press_map: dict) -> list[dict]:
             "url": it.findtext("link", "").strip(),
             "source": "google",
         })
+    return out
+
+
+def fetch_google_backfill(press_map: dict, start: str) -> list[dict]:
+    """start 부터 오늘까지 1주 단위로 검색한다. 한 주에 결과가 너무 많으면(검색 한도 100건)
+    하루 단위로 다시 나눠 검색해 빠지는 기사가 없게 한다."""
+    day = timedelta(days=1)
+    cur = datetime.strptime(start, "%Y-%m-%d").date()
+    end = datetime.now(KST).date() + day
+    out, windows = [], 0
+    while cur < end:
+        nxt = min(cur + 7 * day, end)
+        got = fetch_google(press_map, cur.isoformat(), nxt.isoformat())
+        windows += 1
+        if len(got) >= 90:
+            got = []
+            d = cur
+            while d < nxt:
+                got += fetch_google(press_map, d.isoformat(), (d + day).isoformat())
+                windows += 1
+                d += day
+                time.sleep(0.5)
+        out += got
+        print(f"  · 과거 기사 검색 {cur}~{nxt - day}: {len(got)}건")
+        cur = nxt
+        time.sleep(0.5)
+    print(f"· 과거 기사 채우기: {start}부터 {windows}개 구간, {len(out)}건 찾음")
     return out
 
 
@@ -404,7 +439,7 @@ def naver_find_original(title: str, want_naver_page: bool = False) -> str | None
     return None
 
 
-STORE, PENDING, REJECT = "store", "pending", "reject"
+STORE, PENDING, REJECT, LATER = "store", "pending", "reject", "later"  # LATER: 이번 실행 한도 초과
 
 
 class Verifier:
@@ -424,7 +459,8 @@ class Verifier:
         self.resolved = 0
 
     def ensure_original(self, row: dict) -> None:
-        if "news.google.com" not in row.get("url", "") or self.resolves >= MAX_URL_RESOLVES:
+        if ("news.google.com" not in row.get("url", "") or self.resolves >= MAX_URL_RESOLVES
+                or time.time() - STARTED > TIME_LIMIT_MIN * 60):
             return
         self.resolves += 1
         url = decode_google_news_url(row["url"]) or naver_find_original(row.get("title", ""))
@@ -435,8 +471,10 @@ class Verifier:
             self.resolved += 1
 
     def judge(self, row: dict) -> str:
+        if self.checks >= MAX_BODY_CHECKS or time.time() - STARTED > TIME_LIMIT_MIN * 60:
+            return LATER
         self.ensure_original(row)
-        if self.checks >= MAX_BODY_CHECKS or "news.google.com" in row.get("url", ""):
+        if "news.google.com" in row.get("url", ""):
             return PENDING
         self.checks += 1
         found = body_mentions_keyword(row.get("url", ""))
@@ -510,8 +548,11 @@ def main() -> int:
     known |= {("u", u) for u in rejected_urls}
     known_tp = {(k[1], k[2]) for k in known if k[0] == "k"}
     stats, errors, fetched = {"at": now}, [], []
-    for name, fn in (("google", lambda: fetch_google(press_map)),
-                     ("naver", lambda: fetch_naver(press_map, known_tp))):
+    sources = [("google", lambda: fetch_google(press_map))]
+    if BACKFILL_FROM:
+        sources.append(("google_backfill", lambda: fetch_google_backfill(press_map, BACKFILL_FROM)))
+    for name, fn in sources + [
+                     ("naver", lambda: fetch_naver(press_map, known_tp))]:
         try:
             got = fn()
             stats[name] = len(got)
@@ -556,6 +597,8 @@ def main() -> int:
                 if r.get(f):
                     rejected[r[f]] = r["title"][:80]
             log.append(f"  - 제외(본문에 '{KEYWORD}' 없음): {r['press']} | {r['title'][:40]}")
+        elif verdict == LATER:
+            still.append(r)
         else:
             try:
                 age = now_dt - datetime.strptime(r["first_seen"], "%Y-%m-%d %H:%M").replace(tzinfo=KST)

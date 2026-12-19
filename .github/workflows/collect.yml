@@ -2,9 +2,14 @@ name: 뉴스 수집
 
 on:
   schedule:
-    # 30분마다 (매시 7분·37분. 정각은 GitHub 서버가 붐벼 지연이 잦음)
-    - cron: "7,37 * * * *"
-  workflow_dispatch: {}   # Actions 탭에서 수동 실행 가능
+    # 30분마다 (매시 0분·30분). GitHub 사정에 따라 몇 분 늦게 시작될 수 있음
+    - cron: "0,30 * * * *"
+  workflow_dispatch:      # Actions 탭에서 수동 실행 가능
+    inputs:
+      backfill_from:
+        description: "과거 기사 채우기 시작일 (YYYY-MM-DD, 비우면 평소 수집)"
+        required: false
+        default: ""
   push:
     # 제외 목록이나 기사 데이터를 직접 고쳐 저장하면 바로 다시 반영
     # (수집 봇의 커밋은 GITHUB_TOKEN 으로 올라가 이 트리거를 다시 부르지 않음)
@@ -21,6 +26,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
+    timeout-minutes: ${{ inputs.backfill_from && 330 || 30 }}
     steps:
       - uses: actions/checkout@v4
 
@@ -32,6 +38,11 @@ jobs:
         env:
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+          BACKFILL_FROM: ${{ inputs.backfill_from }}
+          # 과거 기사 채우기는 오래 걸리므로 한도를 크게 (최대 5시간)
+          MAX_BODY_CHECKS: ${{ inputs.backfill_from && '5000' || '' }}
+          MAX_URL_RESOLVES: ${{ inputs.backfill_from && '5000' || '' }}
+          TIME_LIMIT_MIN: ${{ inputs.backfill_from && '300' || '' }}
         run: python scripts/collect.py
 
       - name: 변경 사항 커밋
