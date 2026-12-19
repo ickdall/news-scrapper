@@ -35,7 +35,7 @@ REJECTED_PATH = DATA_DIR / "rejected.json"  # 본문에 키워드가 없어 걸�
 PENDING_DAYS = 3  # 이 기간 동안 본문을 끝내 확인하지 못하면 버림
 
 KST = timezone(timedelta(hours=9))
-FIELDS = ["published_at", "title", "press", "url", "source", "collected_at", "match", "hits", "gnews_url"]
+FIELDS = ["published_at", "title", "press", "url", "source", "collected_at", "match", "hits", "gnews_url", "time_src"]
 MIN_BODY_HITS = 1  # 제목에 없을 때: 본문에 최소 이만큼 나와야 저장
 # 한 번 실행에서 본문을 확인할 / Google 링크를 원문 주소로 바꿀 최대 기사 수 (남은 건 다음 실행에서)
 MAX_BODY_CHECKS = int(os.environ.get("MAX_BODY_CHECKS") or 150)
@@ -136,8 +136,42 @@ def decode_html(raw: bytes, content_type: str) -> str:
     return raw.decode("utf-8", "ignore")
 
 
-def body_mentions_keyword(url: str) -> tuple[int, bool] | None:
-    """기사 페이지에서 (본문 속 키워드 횟수, 리드 문단에 있는지). 페이지를 못 열면 None.
+_TIME_META = ("article:published_time", "og:article:published_time", "article:published",
+              "pubdate", "publishdate", "publish-date", "date", "dc.date.issued", "parsely-pub-date")
+
+
+def parse_page_time(raw_html: str) -> str:
+    """기사 페이지에 언론사가 넣어 둔 발행 시각을 KST 'YYYY-MM-DD HH:MM'으로. 없으면 ''."""
+    cands = []
+    for tag in re.findall(r"(?is)<meta\b[^>]*>", raw_html):
+        m = re.search(r"""(?:property|name|itemprop)\s*=\s*["']([^"']+)["']""", tag, re.I)
+        if m and m.group(1).lower() in _TIME_META + ("datepublished",):
+            c = re.search(r"""content\s*=\s*["']([^"']+)["']""", tag, re.I)
+            if c:
+                cands.append(c.group(1))
+    cands += re.findall(r'"datePublished"\s*:\s*"([^"]+)"', raw_html)
+    cands += re.findall(r'data-date-time="([^"]+)"', raw_html)  # 네이버 뉴스
+    for c in cands:
+        c = c.strip().replace("Z", "+00:00")
+        m = re.match(r"(\d{4})[-./](\d{1,2})[-./](\d{1,2})[T ](\d{1,2}):(\d{2})(?::\d{2}(?:\.\d+)?)?\s*([+-]\d{2}:?\d{2})?", c)
+        if not m:
+            continue
+        y, mo, d, h, mi, tz = m.groups()
+        try:
+            dt = datetime(int(y), int(mo), int(d), int(h), int(mi))
+        except ValueError:
+            continue
+        if tz:
+            tz = tz.replace(":", "")
+            off = timedelta(hours=int(tz[1:3]), minutes=int(tz[3:5])) * (1 if tz[0] == "+" else -1)
+            dt = dt.replace(tzinfo=timezone(off)).astimezone(KST)
+        return dt.strftime("%Y-%m-%d %H:%M")  # 시간대 표기가 없으면 한국 시간으로 본다
+    return ""
+
+
+def body_mentions_keyword(url: str) -> tuple[int, bool, str] | None:
+    """기사 페이지에서 (본문 속 키워드 횟수, 리드 문단에 있는지, 페이지에 적힌 발행 시각).
+    페이지를 못 열면 None.
 
     리드 문단은 언론사가 페이지에 넣는 요약(meta description / og:description)으로 본다.
 
@@ -152,6 +186,7 @@ def body_mentions_keyword(url: str) -> tuple[int, bool] | None:
             text = decode_html(r.read(3_000_000), r.headers.get("Content-Type", ""))
     except Exception:  # noqa: BLE001
         return None
+    page_time = parse_page_time(text)
     lead = ""
     for tag in re.findall(r"(?is)<meta\b[^>]*>", text):
         if re.search(r"""(?:name|property)\s*=\s*["'](?:og:)?description["']""", tag, re.I):
@@ -162,7 +197,7 @@ def body_mentions_keyword(url: str) -> tuple[int, bool] | None:
     for tag in ("script", "style", "noscript", "nav", "header", "footer", "aside", "ul", "ol", "select"):
         text = re.sub(rf"(?is)<{tag}\b.*?</{tag}>", " ", text)
     text = html.unescape(re.sub(r"<[^>]+>", " ", text))
-    return text.count(KEYWORD), KEYWORD in lead
+    return text.count(KEYWORD), KEYWORD in lead, page_time
 
 
 def lookup_press(domain: str, press_map: dict) -> str:
@@ -486,10 +521,54 @@ class Verifier:
         if found is None:
             return PENDING
         row["hits"] = str(found[0])
+        apply_page_time(row, found[2])
         if found[0] < MIN_BODY_HITS:
             return REJECT
         row["match"] = "title" if mentions_keyword(row.get("title")) else "body"
         return STORE
+
+
+def apply_page_time(row: dict, page_time: str) -> None:
+    """Google 뉴스는 날짜만 정확하므로, 기사 페이지의 발행 시각으로 바꾼다.
+    (페이지 시각이 목록 날짜와 3일 넘게 다르면 수정 시각 등일 수 있어 쓰지 않음)"""
+    if row.get("source", "").startswith("naver") and not row.get("source", "").startswith("google"):
+        row["time_src"] = "naver"
+        return
+    if not page_time:
+        row["time_src"] = row.get("time_src") or "feed"
+        return
+    try:
+        a = datetime.strptime(page_time, "%Y-%m-%d %H:%M")
+        b = datetime.strptime(row.get("published_at", ""), "%Y-%m-%d %H:%M")
+    except ValueError:
+        return
+    if abs(a - b) <= timedelta(days=3):
+        row["published_at"] = page_time
+        row["time_src"] = "page"
+    else:
+        row["time_src"] = "feed"
+
+
+MAX_TIME_FIXES = int(os.environ.get("MAX_TIME_FIXES") or 60)
+
+
+def fix_times(rows: list[dict], v: "Verifier") -> int:
+    """이미 저장된 Google 기사 중 발행 시각을 아직 못 고친 것을 페이지에서 읽어 고친다."""
+    fixed = tried = 0
+    for r in rows:
+        if r.get("time_src") or "news.google.com" in r.get("url", ""):
+            continue
+        if tried >= MAX_TIME_FIXES or time.time() - STARTED > TIME_LIMIT_MIN * 60:
+            break
+        tried += 1
+        found = body_mentions_keyword(r.get("url", ""))
+        time.sleep(0.2)
+        if found is None:
+            continue  # 다음 실행에서 다시
+        before = r["published_at"]
+        apply_page_time(r, found[2])
+        fixed += r["published_at"] != before
+    return fixed
 
 
 def row_keys(r: dict) -> set:
@@ -611,7 +690,8 @@ def main() -> int:
     if len(rejected) > 5000:  # 너무 커지지 않게 오래된 것부터 정리
         rejected = dict(list(rejected.items())[-5000:])
 
-    stats.update({"added": added, "excluded": removed, "no_keyword": v.rejected, "pending": len(pending),
+    time_fixed = fix_times(rows, v)
+    stats.update({"time_fixed": time_fixed, "added": added, "excluded": removed, "no_keyword": v.rejected, "pending": len(pending),
                   "body_checks": v.checks, "url_resolved": f"{v.resolved}/{v.resolves}"})
     if errors:
         stats["errors"] = errors
@@ -619,8 +699,10 @@ def main() -> int:
     print("\n".join(log))
     print(f"✓ 새 기사 {added}건 저장, 본문에 없어 {v.rejected}건 제외, 확인 대기 {len(pending)}건, "
           f"제외 목록으로 {removed}건 삭제 (원문 주소 찾음 {v.resolved}/{v.resolves}건, "
-          f"본문 확인 {v.checks}건, 누적 {len(rows)}건){'' if changed else ' — 변경 없음'}")
-    return 1 if errors and not fetched else 0
+          f"본문 확인 {v.checks}건, 발행 시각 보정 {time_fixed}건, 누적 {len(rows)}건){'' if changed else ' — 변경 없음'}")
+    # 데이터는 저장한 뒤, 한 출처라도 실패했으면 실패 코드로 끝내 Actions 에 '실패'로 남긴다
+    # (대시보드 상태 표시와 GitHub 실패 알림 메일에 쓰임)
+    return 2 if errors else 0
 
 
 if __name__ == "__main__":

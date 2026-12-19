@@ -35,6 +35,8 @@ jobs:
           python-version: "3.12"
 
       - name: 뉴스 수집
+        id: collect
+        continue-on-error: true   # 일부 출처가 실패해도 모은 데이터는 커밋
         env:
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
@@ -58,3 +60,9 @@ jobs:
             git pull --rebase --quiet
             git push
           fi
+
+      - name: 수집 오류 확인
+        if: steps.collect.outcome == 'failure'
+        run: |
+          echo "::error::수집 중 오류가 있었습니다. 위 '뉴스 수집' 단계 기록을 확인하세요."
+          exit 1

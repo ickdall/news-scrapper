@@ -11,7 +11,7 @@
   --text-primary: #191919; --text-secondary: #666666;
   --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11,11,11,0.10);
   --series-1: #257de0; --series-1-wash: rgba(37,125,224,0.10);
-  --link: #1b64be; --critical: #dc3c3d;
+  --link: #1b64be; --critical: #dc3c3d; --good: #0aac23; --warning: #fbb315;
 }
 @media (prefers-color-scheme: dark) {
   :root:where(:not([data-theme="light"])) .viz-root {
@@ -38,6 +38,13 @@ header p { margin: 0; color: var(--text-secondary); }
 .seg button[aria-pressed="true"] { background: var(--series-1-wash); color: var(--text-primary); font-weight: 600; }
 .seg button:hover { color: var(--text-primary); }
 .spacer { flex: 1; }
+.health { margin-top: 6px !important; font-size: 13px; color: var(--text-primary) !important; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.health .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex: none; }
+.health .sub { color: var(--text-secondary); }
+.health a { color: var(--link); }
+.tsub { display: none; color: var(--text-secondary); font-size: 12px; margin-top: 2px; }
+.tablewrap { overflow-x: auto; }
+
 .filters { margin: 20px 0 12px; padding: 12px 16px; display: grid; gap: 10px; }
 .frow { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; }
 .flabel { color: var(--text-secondary); font-size: 12px; min-width: 28px; }
@@ -99,7 +106,27 @@ input[type=search] {
 .empty, .error { padding: 40px 0; text-align: center; color: var(--text-secondary); }
 .error { color: var(--critical); }
 footer { margin-top: 24px; color: var(--text-secondary); font-size: 12px; }
-</style>
+@media (max-width: 640px) {
+  .wrap { padding: 20px 12px 48px; }
+  header h1 { font-size: 20px; }
+  .tiles { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .card { padding: 12px 14px; }
+  .tile .value { font-size: 24px; }
+  .filters { padding: 12px; }
+  .flabel { min-width: 0; width: 100%; margin-bottom: -4px; }
+  .frow .flabel + .seg { margin-right: 0; }
+  input[type=date] { flex: 1 1 130px; min-width: 0; }
+  .count { width: 100%; }
+  input[type=search] { min-width: 0; width: 100%; }
+  th.c-press, td.press { display: none; }
+  .tsub { display: block; }
+  td.date { width: 1%; font-size: 12px; white-space: nowrap; }
+  td.date .hm { display: block; }
+  td.date .yy { display: none; }
+  th, td { padding: 8px 4px; }
+  th { white-space: nowrap; }
+  td.hits { width: auto; }
+}</style>
 </head>
 <body>
 <div class="viz-root">
@@ -107,6 +134,7 @@ footer { margin-top: 24px; color: var(--text-secondary); font-size: 12px; }
   <header>
     <h1>경주월드 뉴스 트래커</h1>
     <p id="meta">데이터를 불러오는 중…</p>
+    <p id="health" class="health" hidden></p>
   </header>
 
   <div class="card filters">
@@ -160,10 +188,10 @@ footer { margin-top: 24px; color: var(--text-secondary); font-size: 12px; }
       <span class="spacer"></span>
       <input type="search" id="q" placeholder="기사명·언론사 검색">
     </div>
-    <table>
-      <thead><tr><th>발행일시</th><th>기사명</th><th>언론사</th><th class="num" title="기사 본문에 '경주월드'가 나온 횟수">본문 언급</th></tr></thead>
+    <div class="tablewrap"><table>
+      <thead><tr><th>발행일시</th><th>기사명</th><th class="c-press">언론사</th><th class="num" title="기사 본문에 '경주월드'가 나온 횟수">본문 언급</th></tr></thead>
       <tbody id="rows"></tbody>
-    </table>
+    </table></div>
     <div class="more" id="more"></div>
   </section>
 
@@ -395,7 +423,7 @@ function renderTable(items) {
     return `<tr class="yr"><td colspan="4">${y}년<span class="n">${fmt(perYear[y])}건</span></td></tr>`;
   };
   $("#rows").innerHTML = rows.length ? rows.slice(0, state.shown).map((r) => yearRow(r) +
-    `<tr><td class="date">${esc(r.published_at)}</td><td><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a></td><td class="press">${esc(r.press)}</td><td class="num hits">${hitsLabel(r)}</td></tr>`).join("")
+    `<tr><td class="date"><span class="yy">${esc(r.published_at.slice(0, 5))}</span>${esc(r.published_at.slice(5, 10))} <span class="hm">${esc(r.published_at.slice(11))}</span></td><td><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a><span class="tsub">${esc(r.press)}</span></td><td class="press">${esc(r.press)}</td><td class="num hits">${hitsLabel(r)}</td></tr>`).join("")
     : `<tr><td colspan="4" class="empty">조건에 맞는 기사가 없습니다.</td></tr>`;
   $("#more").innerHTML = rows.length > state.shown ? `<button>더 보기 (${fmt(rows.length - state.shown)}건 남음)</button>` : (rows.length ? `<span class="note" style="color:var(--text-secondary);font-size:12px">총 ${fmt(rows.length)}건</span>` : "");
   const mb = $("#more button");
@@ -447,6 +475,44 @@ $("#reset").onclick = () => setRange("", "");
 document.querySelectorAll("#gran button").forEach((b) => b.onclick = () => { state.gran = b.dataset.g; renderTrend(filtered()); });
 $("#q").addEventListener("input", (e) => { state.q = e.target.value; state.shown = 50; renderTable(filtered()); });
 let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(render, 150); });
+
+// ------------------------------------------------------------- 수집기 상태
+function ago(ms) {
+  const m = Math.round(ms / 60000);
+  if (m < 1) return "방금";
+  if (m < 60) return `${m}분 전`;
+  const h = Math.floor(m / 60);
+  return h < 48 ? `${h}시간 전` : `${Math.floor(h / 24)}일 전`;
+}
+async function loadHealth() {
+  const gh = location.hostname.match(/^([^.]+)\.github\.io$/);
+  const repo = new URLSearchParams(location.search).get("repo") ||
+    (gh && `${gh[1]}/${location.pathname.split("/").filter(Boolean)[0]}`);
+  if (!repo) return;
+  let runs;
+  try {
+    const r = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/collect.yml/runs?per_page=10`);
+    if (!r.ok) return; // 요청 한도 초과 등: 표시하지 않음
+    runs = (await r.json()).workflow_runs || [];
+  } catch (e) { return; }
+  const done = runs.find((x) => x.status === "completed");
+  const running = runs.find((x) => x.status !== "completed");
+  if (!done) return;
+  const age = Date.now() - new Date(done.updated_at).getTime();
+  let color = "var(--good)", label = "수집기 정상", note = `마지막 실행 ${ago(age)}`;
+  if (done.conclusion !== "success") {
+    color = "var(--critical)"; label = "최근 수집 실패";
+    note = `${ago(age)} · <a href="${esc(done.html_url)}" target="_blank" rel="noopener">실행 기록 보기</a>`;
+  } else if (age > 2 * 3600e3) {
+    color = "var(--warning)"; label = "수집 지연";
+    note = `${ago(age)} 이후 실행 기록 없음 · Actions 탭에서 예약 실행이 켜져 있는지 확인하세요`;
+  }
+  if (running) note += " · 지금 수집 중";
+  const el = $("#health");
+  el.innerHTML = `<span class="dot" style="background:${color}"></span><span>${label}</span><span class="sub">${note}</span>`;
+  el.hidden = false;
+}
+loadHealth();
 
 load().then((d) => {
   state.all = d.items.filter((r) => r.published_at).map((r) => ({ ...r, _t: parse(r.published_at).getTime(), _d: r.published_at.slice(0, 10) }))
