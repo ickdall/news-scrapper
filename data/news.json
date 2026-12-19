@@ -1,17 +1,17 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-19 11:17",
+ "updated_at": "2026-12-19 12:59",
  "total": 403,
  "last_run": {
-  "at": "2026-12-19 11:17",
+  "at": "2026-12-19 12:59",
   "google": 100,
   "naver": 3,
-  "time_fixed": 52,
-  "added": 1,
+  "time_fixed": 48,
+  "added": 0,
   "excluded": 0,
   "no_keyword": 0,
-  "pending": 12,
-  "body_checks": 13,
+  "pending": 4,
+  "body_checks": 4,
   "url_resolved": "0/0"
  },
  "items": [
@@ -676,7 +676,7 @@
    "time_src": "page"
   },
   {
-   "published_at": "2026-11-10 17:00",
+   "published_at": "2026-11-10 19:00",
    "title": "창녕교육지원청, 11월 7일 또래 관계 증진 행사",
    "press": "경남포스트",
    "url": "https://gyeongnampost.com/post/wkzhkh6p",
@@ -685,10 +685,10 @@
    "match": "body",
    "hits": "5",
    "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zZGxhZWdhVkduT1BKcDMtLWpIYXdZZEhmX2tESVV1TEhuVjJ2YkdOczFUMTF1R3c0dnE0UTJfT0xCeGRXS1RMcmhaRGFrVTh4?oc=5",
-   "time_src": ""
+   "time_src": "page"
   },
   {
-   "published_at": "2026-11-06 17:00",
+   "published_at": "2026-11-06 18:53",
    "title": "고성군 학교 밖 청소년, 경주월드서 문화체험",
    "press": "경남포스트",
    "url": "https://gyeongnampost.com/post/hJuTEQ9X",
@@ -697,7 +697,7 @@
    "match": "title",
    "hits": "7",
    "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LU1NrQlN5TU84b3ltQ2hyMFVIWHgzMFFFREx1QlBhVVhVYnY2MGFsSTRhWV9wcHVYZ08yMGF1TExqOGl5Mnk5Qk1YbEU5d3lR?oc=5",
-   "time_src": ""
+   "time_src": "page"
   },
   {
    "published_at": "2026-11-03 16:49",
@@ -1420,16 +1420,16 @@
    "time_src": "page"
   },
   {
-   "published_at": "2026-07-13 16:00",
-   "title": "이틀 만에 또... 경주월드 '드라켄', 수직낙하 직전 '멈춤' [앵커리포트]",
-   "press": "YTN",
-   "url": "https://www.ytn.co.kr/_ln/0103_202607131421063034",
+   "published_at": "2026-07-13 17:16",
+   "title": "“며칠 전에 다녀왔는데” 하늘에 있던 놀이기구가 ‘쿵’…이틀 만에 또 사고 난 경주월드",
+   "press": "서울경제",
+   "url": "https://www.sedaily.com/article/20067171",
    "source": "google",
    "collected_at": "2026-12-18 16:44",
    "match": "title",
-   "hits": "7",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41MU5Ib0ZUaXdXcm9PcS0tR05pMVU3UXVvcVh1eUxFX2xJYmJyMkRKaUhlWlZrZExZaWRwUWU2Rm8zZzBHdmRtUmVZWFM5WnZOMzg3QWkzLTZfQXE2Zmc?oc=5",
-   "time_src": ""
+   "hits": "17",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWRzJlN3haeGc2ZW5lREVFbDFwX2JjZEFzNnA0bVVJOENkbkNuNDNSRlRmbGo3bm1jT1RySFhVOW54Sk1UWnZmOXktNlNxN1dOM3fSAVNBVV95cUxPamhEVlY1WTYtV2tLYldNWkZjOUN2QTlvR0lTZ2JKY3lfSzhKU1pFSnZWOU12QnFsQVZtN3pSWThDNlk1MmxwQ01pWGJrZHlmcUtuOA?oc=5",
+   "time_src": "page"
   },
   {
    "published_at": "2026-07-13 16:00",
@@ -1445,54 +1445,6 @@
   },
   {
    "published_at": "2026-07-13 16:00",
-   "title": "이틀 만에 또 놀이기구 사고 경주월드 16일까지 임시 휴장",
-   "press": "동아일보",
-   "url": "https://www.donga.com/news/Society/article/all/20260713/134285560/1",
-   "source": "google",
-   "collected_at": "2026-12-18 17:07",
-   "match": "title",
-   "hits": "7",
-   "gnews_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Wa2Qxa0dOeGwzZUFVTGFDbEktTjJHSHZ2SGhwSEJLUk5KaU1Yc1FVUEhtaWdVUURvRlZKWEtmXzJfSnRVb3IteDdHYThvUjFQTGpiZFFxNnNYbHRFOElkSnJWeGpfVmJCdmYyNVVPX1dPSzdxd1HSAWZBVV95cUxOQ0pqTXJrclc4Z2xpcWw3ajlBVVhyc2NaeV9TbXFONlE0WHdmTElLOGh2bUE5MTM2OWsxQXozT1V5aFpZU3R2QWJ3MzFPd3JHOUQ2eWczTmFWUEVuNGFUOWRZeGVLOUE?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-13 16:00",
-   "title": "대관람차 사고 난 경주월드서 롤러코스터 멈춰",
-   "press": "SBS 뉴스",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008653983",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "8",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Pb3pIa3FaYVdSMDRLMFl3ZG1ZY0FvUWZqNEVCTHB1cWVzcG5XLWdvWnFVd0NDcGJCa2xjZjZKRlZLcFRLS0Z1UVc1XzF5c2FIN2hlOXQzdk9NLTlnYVNwYkt1bmdMYVY2MlE?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-13 16:00",
-   "title": "관람차 추락에 롤러코스터 멈춤…경주월드 16일까지 휴장",
-   "press": "아주경제",
-   "url": "https://www.ajunews.com/view/20260713144137760",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "8",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvUjBRdFNOZUR6c0haSktDdElwLWhCbzQ5V0dtdk0tNElrYVIwWVMtYkgzaEdpNjRpQ3BsOHNJRHFBLXhBUmJORmlXZzFjc19iV1pqYnhsRmdzZ9IBWEFVX3lxTFBwUTNIN1RFU3VsSjlYTDRIZ1VSOVBDNllPNmhzS0dSWjc0Nkl3dlFMVGhLODhaSWNmejZfS1JZMHNnVjhQVTdCY3pNckpnZkphWkhxVl9IT08?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-13 16:00",
-   "title": "관람차 추락에 롤러코스터 고립…경주월드 결국 '올스톱'",
-   "press": "머니투데이",
-   "url": "https://www.mt.co.kr/society/2026/07/13/2026071309315023787",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "9",
-   "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Dc1lqVXBadVdFWlozZFRMb29XUGtua1dxSDBneWt6U1VpR1ViaXZqT1h1NzdHNXlEb1ZPRWF5TEkxNHFrbkNfUmpTazhQN1dtQ19YQjBEQlBmZXhWcEdpRi1mZzJNTm5CZVVF0gFwQVVfeXFMTVIxTDcwd2tITUY2NkdSdDNXZmRoQktNYmFzcXBaTG14ZVdJZ0gzV0FaOGZnQXllRVNpbC05dVVib1VDcngzS3R4QWpqOUxfdFdoaFFzcmdEbFVzclQ4UGVHdTVUNVQwdnpFeDRsYVNxVw?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-13 16:00",
    "title": "관람차 추락에 롤러코스터 고립…경주월드 결국 '올스톱'",
    "press": "네이트",
    "url": "https://news.nate.com/view/20260713n11019",
@@ -1501,7 +1453,7 @@
    "match": "title",
    "hits": "12",
    "gnews_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tOWg1ZzRvRXYzWGJyOEJlNDNYRXJhT2pIbkxEWFVsblhkWXBCLWlDb3pDQndxQ3o2VlJWQkhBRzc4U2tNQS1KYVBMdXBkQk54dXpR?oc=5",
-   "time_src": ""
+   "time_src": "feed"
   },
   {
    "published_at": "2026-07-13 16:00",
@@ -1525,10 +1477,34 @@
    "match": "title",
    "hits": "8",
    "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UZ3RzUW1WS2JRbWdxR0ZqNlloQ2lGbFhsTm1qREJmeEVPb3FIYXJpRXNucHB2Wm9fXzRqTHpKQ1QyVnBfLXhjMnRFS2h0VXZa?oc=5",
-   "time_src": ""
+   "time_src": "feed"
   },
   {
-   "published_at": "2026-07-13 16:00",
+   "published_at": "2026-07-13 14:52",
+   "title": "관람차 추락에 롤러코스터 멈춤…경주월드 16일까지 휴장",
+   "press": "아주경제",
+   "url": "https://www.ajunews.com/view/20260713144137760",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "8",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvUjBRdFNOZUR6c0haSktDdElwLWhCbzQ5V0dtdk0tNElrYVIwWVMtYkgzaEdpNjRpQ3BsOHNJRHFBLXhBUmJORmlXZzFjc19iV1pqYnhsRmdzZ9IBWEFVX3lxTFBwUTNIN1RFU3VsSjlYTDRIZ1VSOVBDNllPNmhzS0dSWjc0Nkl3dlFMVGhLODhaSWNmejZfS1JZMHNnVjhQVTdCY3pNckpnZkphWkhxVl9IT08?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-13 14:21",
+   "title": "이틀 만에 또... 경주월드 '드라켄', 수직낙하 직전 '멈춤' [앵커리포트]",
+   "press": "YTN",
+   "url": "https://www.ytn.co.kr/_ln/0103_202607131421063034",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "7",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41MU5Ib0ZUaXdXcm9PcS0tR05pMVU3UXVvcVh1eUxFX2xJYmJyMkRKaUhlWlZrZExZaWRwUWU2Rm8zZzBHdmRtUmVZWFM5WnZOMzg3QWkzLTZfQXE2Zmc?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-13 13:10",
    "title": "경주월드, 잇단 놀이기구 이상에 전면 휴장…시설 전반 정밀점검",
    "press": "서울일보",
    "url": "https://www.seoulilbo.co.kr/news/articleView.html?idxno=21146",
@@ -1537,43 +1513,7 @@
    "match": "title",
    "hits": "13",
    "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fdFBzZ0hjdDEwaEFmR2steEp6ZnF0Z0FoRVpDc29qWWpjTFEyRzlLVWozYkx4YmI0OVNhc3VDakNDZzBBSkstOExldHFza21ldHFnUjVTU3FHTEk5elRJRFk1UlBBbkFRaFJzUzZn?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-13 16:00",
-   "title": "경주월드 잇단 사고에… 닷새간 전면 휴장",
-   "press": "세계일보",
-   "url": "https://www.segye.com/newsView/20260712512460",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "9",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWZ3hxbTdoeE80STNkaUsyejNOcWtNWlVVSWFHaEFzRVh4cERKd1pQamlKeGZ2VmVNVEZZMGVyN0lhU2J0N0ZVMEIyUjJsUUN6bHVqczE3QWjSAVRBVV95cUxPZzVOZVNpLUt1bVhhQTRHY09NU0c1OG1NbDJNY3F0ODR4Rkc2bGhVVlp6S2JKLUtKS1ZCR0FORlZvNzZVcDZmVUdiR2VVOWlMQi1PVW8?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-13 16:00",
-   "title": "“며칠 전에 다녀왔는데” 하늘에 있던 놀이기구가 ‘쿵’…이틀 만에 또 사고 난 경주월드",
-   "press": "서울경제",
-   "url": "https://www.sedaily.com/article/20067171",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "17",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWRzJlN3haeGc2ZW5lREVFbDFwX2JjZEFzNnA0bVVJOENkbkNuNDNSRlRmbGo3bm1jT1RySFhVOW54Sk1UWnZmOXktNlNxN1dOM3fSAVNBVV95cUxPamhEVlY1WTYtV2tLYldNWkZjOUN2QTlvR0lTZ2JKY3lfSzhKU1pFSnZWOU12QnFsQVZtN3pSWThDNlk1MmxwQ01pWGJrZHlmcUtuOA?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-13 16:00",
-   "title": "[영상] 롤러코스터 일시 정지... 경주월드 드라켄, 사고 현장 포착",
-   "press": "아주경제",
-   "url": "https://www.ajunews.com/view/20260713092615060",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "8",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRYU8yRlF4N081Mm1VazlCU1czWVFPanhkd3VheVFlZXFXMWZXTVotLVRuUzhvaWxhWDRxTzRYWDZWZ1BLOEw1Y3ViQ2JfTHYyZmJKcHVlaG5zQdIBWEFVX3lxTE9UdllweVJ6cmNBMmRUdlJzclRWNVRYbi1odUJ4LWNQYVY1OENGODJFWjZJWUdHNnJZR1p0Xy1sNTdNWm53RWU0Skx0OWdoV0JPS0xpakYyMDg?oc=5",
-   "time_src": ""
+   "time_src": "page"
   },
   {
    "published_at": "2026-07-13 10:54",
@@ -1588,139 +1528,67 @@
    "time_src": "page"
   },
   {
-   "published_at": "2026-07-12 16:00",
-   "title": "사고 잇따른 경주월드, 정밀안전 점검 닷새 임시휴장",
-   "press": "아시아경제",
-   "url": "https://www.asiae.co.kr/article/2026071215123929158",
+   "published_at": "2026-07-13 10:51",
+   "title": "관람차 추락에 롤러코스터 고립…경주월드 결국 '올스톱'",
+   "press": "머니투데이",
+   "url": "https://www.mt.co.kr/society/2026/07/13/2026071309315023787",
    "source": "google",
    "collected_at": "2026-12-18 16:44",
    "match": "title",
    "hits": "9",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13MVE1VVAzTXM0bVFVZExudVVHY2V1NDdHdlU2MllJWGE4OExSbE5XWE1INWxBdDNoS1l0RG9yd3dsNFU3djRxeEkxd2lqakc5VkM4ZnB4U3dsckRUMGN1Ug?oc=5",
-   "time_src": ""
+   "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Dc1lqVXBadVdFWlozZFRMb29XUGtua1dxSDBneWt6U1VpR1ViaXZqT1h1NzdHNXlEb1ZPRWF5TEkxNHFrbkNfUmpTazhQN1dtQ19YQjBEQlBmZXhWcEdpRi1mZzJNTm5CZVVF0gFwQVVfeXFMTVIxTDcwd2tITUY2NkdSdDNXZmRoQktNYmFzcXBaTG14ZVdJZ0gzV0FaOGZnQXllRVNpbC05dVVib1VDcngzS3R4QWpqOUxfdFdoaFFzcmdEbFVzclQ4UGVHdTVUNVQwdnpFeDRsYVNxVw?oc=5",
+   "time_src": "page"
   },
   {
-   "published_at": "2026-07-12 16:00",
-   "title": "사고 잇따른 경주월드, 시설 정밀안전 점검차 닷새 임시휴장",
-   "press": "연합뉴스",
-   "url": "https://www.yna.co.kr/view/AKR20260712003800053",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "15",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lZGkzUENXNklGSGptTktGdnJmNTl4b2dMMk1lTTk3OFBJWE1CSHBKZEZLY3lsVE1NdXZlSTJhZHpiNnFJalgwMkJ5d2lMekctOHhPRHJHbTNiNzDSAWBBVV95cUxNN2h1YmVPSko4dFRESXMwSWtfRzBvSVowZWpwQ1FLOFREcldWMFBTZlJYblRJTlM5Umk0TjZxT1VqeUg3TVEwYVhCZ1hLN25yMlFLS0ZGcjNkOVZmX2V3cnI?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-12 16:00",
-   "title": "또 멈춰선 경주월드 ‘드라켄’",
-   "press": "서울Pn",
-   "url": "https://go.seoul.co.kr/news/newsView.php?id=20260713019006",
-   "source": "google",
-   "collected_at": "2026-12-19 10:25",
-   "match": "title",
-   "hits": "5",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVaUF2N2tBYVVTQ1ZpbVR0ZF9IaFFkb1pZRUcwTVh3dExBdVF2QUJJT1htS0p4YldzUXVxX3k2bHI1cjAydmtKenZsUXBGNFZ2TGxmaEIzVmFMWVExb1dpcW0wTkFEbmJSaHc?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-12 16:00",
-   "title": "또 멈춰선 경주월드 '드라켄'",
-   "press": "연합뉴스",
-   "url": "https://www.yna.co.kr/view/PYH20260712021300053",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "4",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zUWc4bG5LX3c5T0NzUGhqTFZ4dnZLUGE0V1dGX0l2TTN6TGJKMW5YUVNhVzdobDZIUWRKTzNnMVEyNkRkejdzTUQyMXZ4Ny1rRVI1ZVJ2X2NaMjjSAWBBVV95cUxOMndRbzI0WTJoVTBlTUx1Snh0cWlSeWVzZGhGTXFzbWhrbGptNzM4aVRYWUZnOE9KZm1JQWVMVlptZjBPR1FwaUlRcFJtMVVja1BINW5YcHdWNWpNakdoZ20?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-12 16:00",
-   "title": "또 떨어진 놀이기구…경주월드 안전관리 도마",
-   "press": "트래블아이",
-   "url": "https://traveli.net/traveli/news-14420",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "11",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15MXVueGV3MTlxQ3dzQWFvNW5WZnRYaFhTZ1Q4c2lieUZkcVlyOG5FalRVM0JJSVNOWlRqSUg0YTlWVWlXREgzc0l5enVWWEk?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-12 16:00",
-   "title": "대관람차에 드라켄까지… 이틀 연속`아찔` 경주월드 결국 임시휴장",
-   "press": "경상투데이",
-   "url": "https://www.gyeongsangtoday.com/news/view.php?idx=268737",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "1",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XcHVQRFg0dzdEa3JHaVRkNXo1ZXl0d3FnRm14MzI5bGF3Z2lnNGQ3RDQtWS13WmdqM0hfaWhyTC14d1ZnanIxMS1sazcwM0VzbWV5ZEFHMHdyZHE3SW1vQ1NGM0l5RFU?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-12 16:00",
-   "title": "놀이기구 사고 잇따른 경주월드, 12일부터 닷새간 임시 휴장",
-   "press": "뉴시스",
-   "url": "https://www.newsis.com/view/NISX20260712_0003705523",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "6",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fVWU2V2VtbVk3YU9LdjNXOUc5cm1FVUFLeWpqUHZ6cU5GLWhJcEtIWE1JS3dTTURUNDNLaGZrM3dFME56YnNacVdIMU92Uk1Ma05MeWhYczNOcHU4NVBnNdIBeEFVX3lxTE13ckpGYnZaclE1TURlcXA1V0VZQ0hwbFVBTW1TSGhQT3lnbmdsNE1kVFUxUE12Z1UtT1YxSENRNk1lcnlCaUpBb2N4V0FGbGFrOVk0Nm1OcVNJak93U3RudHdGenYzWEZra0dsSGV5SXkwZ00tQTZkRw?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-12 16:00",
-   "title": "급강하 직전 멈춘 경주월드 롤러코스터 '드라켄'...관람차 추락 이틀 만에 또 사고",
-   "press": "한국일보",
-   "url": "https://www.hankookilbo.com/video/player/V20260712213659041000",
-   "source": "google",
-   "collected_at": "2026-12-19 10:25",
-   "match": "title",
-   "hits": "3",
-   "gnews_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RMDluRHBTRXpkMDRPOXBwSWJHWUh5VUJrZHdpMUNDNW5nTjJybExOc0VBRnh5M1BiQjU1eVRnVmh1NEtYY2NjWUxIeWgzZC1pT2dvV2h0ODdEQU0xTFdKYTF5Yzd6T01kb1RPeXNFVQ?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-12 16:00",
-   "title": "관람차 추락에 롤러코스터 멈춤 사고··· 경주월드, 닷새간 임시 휴장",
-   "press": "대경일보",
-   "url": "https://www.dkilbo.com/news/articleView.html?idxno=548310",
+   "published_at": "2026-07-13 09:38",
+   "title": "[영상] 롤러코스터 일시 정지... 경주월드 드라켄, 사고 현장 포착",
+   "press": "아주경제",
+   "url": "https://www.ajunews.com/view/20260713092615060",
    "source": "google",
    "collected_at": "2026-12-18 16:44",
    "match": "title",
    "hits": "8",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mbXVhMlNKSGFQUExtX1ljdUpZbkRRd00weXpZWjNrcEVsRGh0S3UzTEVNYlNUREdPWFpacjhHV3ZJd3E0dFI3dDFPeTJHWTdJU1pORnRkVU1HTlVQN2o2eTZ3OWd2UmhQ?oc=5",
-   "time_src": ""
+   "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRYU8yRlF4N081Mm1VazlCU1czWVFPanhkd3VheVFlZXFXMWZXTVotLVRuUzhvaWxhWDRxTzRYWDZWZ1BLOEw1Y3ViQ2JfTHYyZmJKcHVlaG5zQdIBWEFVX3lxTE9UdllweVJ6cmNBMmRUdlJzclRWNVRYbi1odUJ4LWNQYVY1OENGODJFWjZJWUdHNnJZR1p0Xy1sNTdNWm53RWU0Skx0OWdoV0JPS0xpakYyMDg?oc=5",
+   "time_src": "page"
   },
   {
-   "published_at": "2026-07-12 16:00",
-   "title": "관람차 추락 이틀 만에 롤러코스터 멈춰… 경주월드 닷새간 휴장",
-   "press": "한국일보",
-   "url": "https://www.hankookilbo.com/news/article/A2026071209530000426",
+   "published_at": "2026-07-13 09:29",
+   "title": "이틀 만에 또 놀이기구 사고 경주월드 16일까지 임시 휴장",
+   "press": "동아일보",
+   "url": "https://www.donga.com/news/Society/article/all/20260713/134285560/1",
+   "source": "google",
+   "collected_at": "2026-12-18 17:07",
+   "match": "title",
+   "hits": "7",
+   "gnews_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Wa2Qxa0dOeGwzZUFVTGFDbEktTjJHSHZ2SGhwSEJLUk5KaU1Yc1FVUEhtaWdVUURvRlZKWEtmXzJfSnRVb3IteDdHYThvUjFQTGpiZFFxNnNYbHRFOElkSnJWeGpfVmJCdmYyNVVPX1dPSzdxd1HSAWZBVV95cUxOQ0pqTXJrclc4Z2xpcWw3ajlBVVhyc2NaeV9TbXFONlE0WHdmTElLOGh2bUE5MTM2OWsxQXozT1V5aFpZU3R2QWJ3MzFPd3JHOUQ2eWczTmFWUEVuNGFUOWRZeGVLOUE?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-13 06:00",
+   "title": "경주월드 잇단 사고에… 닷새간 전면 휴장",
+   "press": "세계일보",
+   "url": "https://www.segye.com/newsView/20260712512460",
    "source": "google",
    "collected_at": "2026-12-18 16:44",
    "match": "title",
-   "hits": "11",
-   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGUk85ZHhmRi1iTV9HSmI0eHVGc215MGlTT01sQ1RPWDZtTks0TmpEbU1BYUI4TlhxX0NEMWc4U3BscDRxRDJSYWljb1RYUTVKVTVPRFhxbTc1X212SV9XQzF4ckt2a29RblU5RmhB0gFzQVVfeXFMUExtYmhyc3lJUVJfTVhlNEJOT2RVNjZldDdKblp4ZVVfS2YteDVwdTlUMTNSd0NkOVp0Zll5UjdIVGlMOXZ3b1NESXEyd0hmUWlHTldJckc3RDNFak1FNzRJeENSTFJUX2VHT3ptT01YbUthTQ?oc=5",
-   "time_src": ""
+   "hits": "9",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWZ3hxbTdoeE80STNkaUsyejNOcWtNWlVVSWFHaEFzRVh4cERKd1pQamlKeGZ2VmVNVEZZMGVyN0lhU2J0N0ZVMEIyUjJsUUN6bHVqczE3QWjSAVRBVV95cUxPZzVOZVNpLUt1bVhhQTRHY09NU0c1OG1NbDJNY3F0ODR4Rkc2bGhVVlp6S2JKLUtKS1ZCR0FORlZvNzZVcDZmVUdiR2VVOWlMQi1PVW8?oc=5",
+   "time_src": "page"
   },
   {
-   "published_at": "2026-07-12 16:00",
-   "title": "관람차 추락 이어 롤코 정지…경주월드 결국 임시휴장",
-   "press": "중앙일보",
-   "url": "https://www.joongang.co.kr/article/25444377",
+   "published_at": "2026-07-13 05:43",
+   "title": "대관람차 사고 난 경주월드서 롤러코스터 멈춰",
+   "press": "SBS 뉴스",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008653983",
    "source": "google",
    "collected_at": "2026-12-18 16:44",
    "match": "title",
-   "hits": "12",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtX3Q1ZEgxbkhxc3lDcUpsVnF3T3pLaFI3Ykw2RXZzRVhLbWptNlBKcWRiN2VaUmZUR2daRjNsODJTUThRTkVLZWMxSEx6TF9LdDVnRjJB?oc=5",
-   "time_src": ""
+   "hits": "8",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Pb3pIa3FaYVdSMDRLMFl3ZG1ZY0FvUWZqNEVCTHB1cWVzcG5XLWdvWnFVd0NDcGJCa2xjZjZKRlZLcFRLS0Z1UVc1XzF5c2FIN2hlOXQzdk9NLTlnYVNwYkt1bmdMYVY2MlE?oc=5",
+   "time_src": "page"
   },
   {
-   "published_at": "2026-07-12 16:00",
+   "published_at": "2026-07-13 00:12",
    "title": "관람차 추락 이어 롤러코스터 정지…경주월드 임시휴장",
    "press": "중앙일보",
    "url": "https://www.joongang.co.kr/article/25444483",
@@ -1729,34 +1597,22 @@
    "match": "title",
    "hits": "9",
    "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ldmVqNjFHTzdYV25UdHhkWGdKMDhlc1plOVFBd1RBVEhBd1U5Uk5kTXlvbENzanJteTUxRzl0ZUVxSnBLMkRyekE4WGd3anpkYmFVbm9B?oc=5",
-   "time_src": ""
+   "time_src": "page"
   },
   {
-   "published_at": "2026-07-12 16:00",
-   "title": "관람차 객차 떨어진 지 이틀 만에 또…경주월드 ‘드라켄’ 급정지",
-   "press": "OBC 뉴스",
-   "url": "https://www.theonetv.kr/news/articleView.html?idxno=248854",
+   "published_at": "2026-07-12 23:41",
+   "title": "또 멈춰선 경주월드 ‘드라켄’",
+   "press": "서울Pn",
+   "url": "https://go.seoul.co.kr/news/newsView.php?id=20260713019006",
    "source": "google",
-   "collected_at": "2026-12-18 16:44",
+   "collected_at": "2026-12-19 10:25",
    "match": "title",
-   "hits": "10",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zT2FzcU95R3c2UGVGN09Wc2xBZ0tQRG5DQnc3bHJzdjdsUmY2N296WlVaS251Ti12aGExZzVsTWItTzc3dEpWLTBwVTB5V2Eyc3pLNzJUY2lDeHpwRkF2V0ZiZzFTcVBGSkE?oc=5",
-   "time_src": ""
+   "hits": "5",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVaUF2N2tBYVVTQ1ZpbVR0ZF9IaFFkb1pZRUcwTVh3dExBdVF2QUJJT1htS0p4YldzUXVxX3k2bHI1cjAydmtKenZsUXBGNFZ2TGxmaEIzVmFMWVExb1dpcW0wTkFEbmJSaHc?oc=5",
+   "time_src": "page"
   },
   {
-   "published_at": "2026-07-12 16:00",
-   "title": "경주월드, 이틀 만에 또 사고…롤러코스터 급강하 직전 멈춰",
-   "press": "중앙일보",
-   "url": "https://www.joongang.co.kr/article/25444318",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "7",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNVEJZclFPZ1N4QlJYYlJrVTZESGlaVEdCUU1lWmloQTRYMmNiMFNCWWZqNE5OMlN4Mm9KeEtueC0wQW12MHFmUjhrVm51cTJDWE9DejJR?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-12 16:00",
+   "published_at": "2026-07-12 23:09",
    "title": "경주월드, 시설 정밀안전 점검차 닷새 임시휴장",
    "press": "헤럴드경제",
    "url": "https://biz.heraldcorp.com/article/10806174",
@@ -1765,46 +1621,10 @@
    "match": "title",
    "hits": "7",
    "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HUHBBNXhDUWFTUEpTQUZlSkVteVlRbU5QVFpuZzVDWU1WSEpOdTFyYU1oWUpXaVg0dFFLMEJXMEpuTjV4NTdyMnZPOWtScGNqWk9zVmd3?oc=5",
-   "time_src": ""
+   "time_src": "page"
   },
   {
-   "published_at": "2026-07-12 16:00",
-   "title": "경주월드, 대관람차 추락 이어 롤러코스터 ‘드라켄’ 멈춤 사고... “닷새 임시 휴장”",
-   "press": "인사이트",
-   "url": "https://www.insight.co.kr/news/562622",
-   "source": "google",
-   "collected_at": "2026-12-19 10:25",
-   "match": "title",
-   "hits": "16",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ET3AzRlZ3aVRONy0xbEhXUlM2dmlOS21Pd1RFMU13em5OYmM3MHdMT2d2WHdEQlNxX1A3N2xiME10ZWZXNkdrSkJuOS1kQQ?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-12 16:00",
-   "title": "경주월드, 놀이기구 잇단 사고에 5일간 임시 휴장",
-   "press": "경주신문",
-   "url": "https://www.gjnews.com/news/view.php?idx=85436",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "7",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGNkxpaDl1S05IakRyb28xSjBJTXJ5S3V3d09zeVFVVGk1b1NENzdzdU5PWEViaC1fanRHY2Q2VWJaQ3dzcXBZcnpuM0l0dWpjN0xmWjNnMmhXQQ?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-12 16:00",
-   "title": "경주월드 사흘 새 두 번이나…관람차 추락 이어 롤러코스터 중단 사고",
-   "press": "국제뉴스",
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3633028",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "9",
-   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92c2VFNVp2bmI3OUN0Y1FLS2VmNHNTWVEzWlNONWZZejNKMXpFby1NM1pDMExMN2ZZT0JFWWlfYUdXX2ZFR2VLS0RIUE5QMFlqcEdMUkJ4emNFaE5aNHNDVkpDNlRiVXp5eTFoYnBn?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-12 16:00",
+   "published_at": "2026-07-12 23:07",
    "title": "경주월드 불안감 커져... 관람차 추락 이어 '드라켄' 급정지, 사고 연이어",
    "press": "경북신문",
    "url": "https://www.kbsm.net/news/view.php?idx=526439",
@@ -1813,31 +1633,43 @@
    "match": "title",
    "hits": "10",
    "gnews_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYNmtMYWNXa3dDaHdSRG9VdUc4dWRGNl9OdlFKamhhRC1rdk1VVGp2WlB3WVotUXhDVG95WFdXakVIZERHcjk5dDI2d1k1VWJTMnk4aXhMNDc?oc=5",
-   "time_src": ""
+   "time_src": "page"
   },
   {
-   "published_at": "2026-07-12 16:00",
-   "title": "객차 추락에, 롤러코스터 정지…경주월드, 시설 정밀 점검으로 닷새 임시휴장",
-   "press": "Chosunbiz",
-   "url": "https://biz.chosun.com/topics/topics_social/2026/07/12/CPTSDE3XEFH35C5KZSI5G3WRGE/",
+   "published_at": "2026-07-12 21:36",
+   "title": "급강하 직전 멈춘 경주월드 롤러코스터 '드라켄'...관람차 추락 이틀 만에 또 사고",
+   "press": "한국일보",
+   "url": "https://www.hankookilbo.com/video/player/V20260712213659041000",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "3",
+   "gnews_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RMDluRHBTRXpkMDRPOXBwSWJHWUh5VUJrZHdpMUNDNW5nTjJybExOc0VBRnh5M1BiQjU1eVRnVmh1NEtYY2NjWUxIeWgzZC1pT2dvV2h0ODdEQU0xTFdKYTF5Yzd6T01kb1RPeXNFVQ?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-12 19:59",
+   "title": "\"관람차 추락 이틀 만에 또 멈춘 롤러코스터\"…경주월드, 무슨 일이 있었나",
+   "press": "뉴스피릿",
+   "url": "https://www.newsspirit.kr/news/articleView.html?idxno=31309",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "14",
+   "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CR2JYcFhvZkttNkZxX1IzUHg2ZG9ESmlNY1JybjJ0VXk1TkhTMlVlc3N3R2szanJ6cHN2TTlMeFU3Q0hQN1hkNVVfMm9mcWRRR3Z1Q1JIYlZwVDdUb0FVdWFVd2l1NHI4aVdz?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-12 16:58",
+   "title": "'또 멈췄다' 경주월드 놀이기구…구조적 안전 점검 시급",
+   "press": "경북도민일보",
+   "url": "https://www.hidomin.com/news/articleView.html?idxno=712929",
    "source": "google",
    "collected_at": "2026-12-18 16:44",
    "match": "title",
    "hits": "8",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOXA2WU9lOUppMlR1cHV5TE1xeTE2dWs5SjFHY05XQUFSM2c2M1RkVVFCOXVDLURFUkFISkN1aW15US1lYjhKYzFmQmp0Y2lPcXFOcjh3UUhmVEI3MFRDeVBfRGZIOG9SZC1hdjlISmk1bHVvNjJtMVJ0ZGFfMzVTYXNLcTFNS3VSWWfSAZ4BQVVfeXFMTk9GV1lCQUlTUDVweXctVEFBbmIxbUFXOG9fUmZaM1dMWS1ya29FMG5mNWVxaHJ4RFhESUNweC0wd1FLSFNOeWpLd0VhN2l2S1kyb2Q1TUZlMDlWUTVQalpkSkRYLURudWdyZnEtUHU5cW1BMHZocXMyT0V0TlAyVUVpU2RIQUtZT1hfMnMtVkpFYVNhcEpVOTgzSVJIekE?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-12 16:00",
-   "title": "객차 추락·롤러코스터 정지 잇단 사고…경주월드, 닷새간 문닫는다",
-   "press": "경북도민일보",
-   "url": "https://www.hidomin.com/news/articleView.html?idxno=712816",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "12",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jT1NpbXlpUUl4cjVxZFBSeUtWc3JWczhYdHc2cEdMeGI2a0RUaGNyWnY2YUtsVTlmb19WRU4zczhybTMzZVdMbTBsSWlBTmZma2hlcFRFSW9jaDVXWmdFNUtMeUxUTVU2TFE?oc=5",
-   "time_src": ""
+   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6a2d3dnF2RGYzbDRHQ3VQWTVJNlNuUDhsdVJGendCWlBOUkdKdkVmZXpRZmpOaGNMelI1SGF3SmpydmdkeHc3aHhEX0YtckhiMWxHcHhYODhPcEZVVWRGMml2Q0tMNjlVVmc?oc=5",
+   "time_src": "page"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -1849,31 +1681,7 @@
    "match": "title",
    "hits": "10",
    "gnews_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMUmthcl9kU2dkWlFobjRpZTJ4bkJ5OEJjbHQyZVhSckZBUkdBRS05QXFXM2diZkR1RHhzQ1VyS0JaZ21CSnBKRkh0bUVsMVBCSGthWkpoYzBYbUlhczBDb3pqR1pjMF9BWk95R0NWZnFicGdfQjFRSzh4TDc?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-12 16:00",
-   "title": "[경주월드 사고-1] 놀이기구 사고 반복…안전에 빨간불",
-   "press": "대구일보",
-   "url": "https://www.idaegu.com/news/articleView.html?idxno=664263",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "11",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIOU5wd01VNnBQZkpnUXJvdU5SMGEtMVpnVXJkNWZadXJXTHRxWTFRQTdLblM4cFpNVTFQeUcwWW5MX2hQbGJKRWhqSm1qZEFwSERXYW5VWl9xSmVSUER0LUVUVmw5bTNQ?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-12 16:00",
-   "title": "'또 멈췄다' 경주월드 놀이기구…구조적 안전 점검 시급",
-   "press": "경북도민일보",
-   "url": "https://www.hidomin.com/news/articleView.html?idxno=712929",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "8",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6a2d3dnF2RGYzbDRHQ3VQWTVJNlNuUDhsdVJGendCWlBOUkdKdkVmZXpRZmpOaGNMelI1SGF3SmpydmdkeHc3aHhEX0YtckhiMWxHcHhYODhPcEZVVWRGMml2Q0tMNjlVVmc?oc=5",
-   "time_src": ""
+   "time_src": "feed"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -1885,31 +1693,139 @@
    "match": "title",
    "hits": "11",
    "gnews_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBYTXJKS2cteklSN0FRNElTNlpvRFRfSnIyeWp0REFQc2s4RUtyZEFBYmh5R2QtczMwcXZHUXNjTU4xOFBUcUROMDRNbjB0MmVjQm1n?oc=5",
-   "time_src": ""
+   "time_src": "feed"
   },
   {
-   "published_at": "2026-07-12 16:00",
-   "title": "'경주월드 이틀 만에 또' 이번엔 롤러코스터 '드라켄' 멈춰 섰다…탑승객 24명 대피",
-   "press": "데일리안",
-   "url": "https://www.dailian.co.kr/news/view/1666079/%EA%B2%BD%EC%A3%BC%EC%9B%94%EB%93%9C-%EC%9D%B4%ED%8B%80-%EB%A7%8C%EC%97%90-%EB%98%90-%EC%9D%B4%EB%B2%88%EC%97%94-%EB%A1%A4%EB%9F%AC%EC%BD%94-2026",
+   "published_at": "2026-07-12 15:33",
+   "title": "대관람차에 드라켄까지… 이틀 연속`아찔` 경주월드 결국 임시휴장",
+   "press": "경상투데이",
+   "url": "https://www.gyeongsangtoday.com/news/view.php?idx=268737",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "1",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XcHVQRFg0dzdEa3JHaVRkNXo1ZXl0d3FnRm14MzI5bGF3Z2lnNGQ3RDQtWS13WmdqM0hfaWhyTC14d1ZnanIxMS1sazcwM0VzbWV5ZEFHMHdyZHE3SW1vQ1NGM0l5RFU?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-12 15:16",
+   "title": "사고 잇따른 경주월드, 정밀안전 점검 닷새 임시휴장",
+   "press": "아시아경제",
+   "url": "https://www.asiae.co.kr/article/2026071215123929158",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "9",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13MVE1VVAzTXM0bVFVZExudVVHY2V1NDdHdlU2MllJWGE4OExSbE5XWE1INWxBdDNoS1l0RG9yd3dsNFU3djRxeEkxd2lqakc5VkM4ZnB4U3dsckRUMGN1Ug?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-12 14:59",
+   "title": "경주월드, 놀이기구 잇단 사고에 5일간 임시 휴장",
+   "press": "경주신문",
+   "url": "https://www.gjnews.com/news/view.php?idx=85436",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "7",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGNkxpaDl1S05IakRyb28xSjBJTXJ5S3V3d09zeVFVVGk1b1NENzdzdU5PWEViaC1fanRHY2Q2VWJaQ3dzcXBZcnpuM0l0dWpjN0xmWjNnMmhXQQ?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-12 14:42",
+   "title": "[경주월드 사고-1] 놀이기구 사고 반복…안전에 빨간불",
+   "press": "대구일보",
+   "url": "https://www.idaegu.com/news/articleView.html?idxno=664263",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "11",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIOU5wd01VNnBQZkpnUXJvdU5SMGEtMVpnVXJkNWZadXJXTHRxWTFRQTdLblM4cFpNVTFQeUcwWW5MX2hQbGJKRWhqSm1qZEFwSERXYW5VWl9xSmVSUER0LUVUVmw5bTNQ?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-12 13:35",
+   "title": "관람차 추락 이어 롤코 정지…경주월드 결국 임시휴장",
+   "press": "중앙일보",
+   "url": "https://www.joongang.co.kr/article/25444377",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "12",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtX3Q1ZEgxbkhxc3lDcUpsVnF3T3pLaFI3Ykw2RXZzRVhLbWptNlBKcWRiN2VaUmZUR2daRjNsODJTUThRTkVLZWMxSEx6TF9LdDVnRjJB?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-12 11:32",
+   "title": "관람차 추락에 롤러코스터 멈춤 사고··· 경주월드, 닷새간 임시 휴장",
+   "press": "대경일보",
+   "url": "https://www.dkilbo.com/news/articleView.html?idxno=548310",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "8",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mbXVhMlNKSGFQUExtX1ljdUpZbkRRd00weXpZWjNrcEVsRGh0S3UzTEVNYlNUREdPWFpacjhHV3ZJd3E0dFI3dDFPeTJHWTdJU1pORnRkVU1HTlVQN2o2eTZ3OWd2UmhQ?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-12 10:40",
+   "title": "관람차 추락 이틀 만에 롤러코스터 멈춰… 경주월드 닷새간 휴장",
+   "press": "한국일보",
+   "url": "https://www.hankookilbo.com/news/article/A2026071209530000426",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "11",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGUk85ZHhmRi1iTV9HSmI0eHVGc215MGlTT01sQ1RPWDZtTks0TmpEbU1BYUI4TlhxX0NEMWc4U3BscDRxRDJSYWljb1RYUTVKVTVPRFhxbTc1X212SV9XQzF4ckt2a29RblU5RmhB0gFzQVVfeXFMUExtYmhyc3lJUVJfTVhlNEJOT2RVNjZldDdKblp4ZVVfS2YteDVwdTlUMTNSd0NkOVp0Zll5UjdIVGlMOXZ3b1NESXEyd0hmUWlHTldJckc3RDNFak1FNzRJeENSTFJUX2VHT3ptT01YbUthTQ?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-12 10:23",
+   "title": "객차 추락·롤러코스터 정지 잇단 사고…경주월드, 닷새간 문닫는다",
+   "press": "경북도민일보",
+   "url": "https://www.hidomin.com/news/articleView.html?idxno=712816",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "12",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jT1NpbXlpUUl4cjVxZFBSeUtWc3JWczhYdHc2cEdMeGI2a0RUaGNyWnY2YUtsVTlmb19WRU4zczhybTMzZVdMbTBsSWlBTmZma2hlcFRFSW9jaDVXWmdFNUtMeUxUTVU2TFE?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-12 10:17",
+   "title": "경주월드, 대관람차 추락 이어 롤러코스터 ‘드라켄’ 멈춤 사고... “닷새 임시 휴장”",
+   "press": "인사이트",
+   "url": "https://www.insight.co.kr/news/562622",
    "source": "google",
    "collected_at": "2026-12-19 10:25",
    "match": "title",
    "hits": "16",
-   "gnews_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQTkFnV2hEam5PbHVleWxIV2V2Qlhtc0NRczQxTkdDT0JMNzgtNTlKUGRnMEhsaThvZkxOTzF5Y2Q2Q19kdDI2XzNvZUkwQWJKQm5vcmY0ZEJibXNQMG5qNzFCS1IxQ0pwRlhCdElNWmZEb0xvd0YzYXhVa1pZWHlmbktxM2Jyc0Fwall1eDYzallyZkFrQUNBZUZ1SEgxTWc5dk5ra3dWMlV5NjhRXy1MYUlZajYwUHVJWENXRTgyaEVWYUtwZ29Zc2swMW1MNkp1R2pxZUgtMzJxcU9GVWd5bWxENW1ROGpmZmZyeFhoRmJub0dvclNQRjlITlZaRG92by1nN1p2WDRuSHJkMXl5WmVNb0dyc0po?oc=5",
-   "time_src": ""
+   "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ET3AzRlZ3aVRONy0xbEhXUlM2dmlOS21Pd1RFMU13em5OYmM3MHdMT2d2WHdEQlNxX1A3N2xiME10ZWZXNkdrSkJuOS1kQQ?oc=5",
+   "time_src": "page"
   },
   {
-   "published_at": "2026-07-12 16:00",
-   "title": "\"관람차 추락 이틀 만에 또 멈춘 롤러코스터\"…경주월드, 무슨 일이 있었나",
-   "press": "뉴스피릿",
-   "url": "https://www.newsspirit.kr/news/articleView.html?idxno=31309",
+   "published_at": "2026-07-12 10:00",
+   "title": "또 멈춰선 경주월드 '드라켄'",
+   "press": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/PYH20260712021300053",
    "source": "google",
    "collected_at": "2026-12-18 16:44",
    "match": "title",
-   "hits": "14",
-   "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CR2JYcFhvZkttNkZxX1IzUHg2ZG9ESmlNY1JybjJ0VXk1TkhTMlVlc3N3R2szanJ6cHN2TTlMeFU3Q0hQN1hkNVVfMm9mcWRRR3Z1Q1JIYlZwVDdUb0FVdWFVd2l1NHI4aVdz?oc=5",
-   "time_src": ""
+   "hits": "4",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zUWc4bG5LX3c5T0NzUGhqTFZ4dnZLUGE0V1dGX0l2TTN6TGJKMW5YUVNhVzdobDZIUWRKTzNnMVEyNkRkejdzTUQyMXZ4Ny1rRVI1ZVJ2X2NaMjjSAWBBVV95cUxOMndRbzI0WTJoVTBlTUx1Snh0cWlSeWVzZGhGTXFzbWhrbGptNzM4aVRYWUZnOE9KZm1JQWVMVlptZjBPR1FwaUlRcFJtMVVja1BINW5YcHdWNWpNakdoZ20?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-12 09:58",
+   "title": "경주월드 롤러코스터 운행 중 정지",
+   "press": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20260711_0003705385",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "5",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mR0ZwNUFxV0dFR2NVTWkwRHVwcHR3WFRBb29RdmVaaTVheEZDbEVacll2NlVrN2hENTRyeGt4RWxENWpVeWxFZkEwLTdvVVl4WFVwZnZRS2s4U2ZSNlh5MtIBeEFVX3lxTE84UmhMWkFoTV9ueFo0bnQ2dUZmdFZGLUU5VkdYLXVIU0plTV9TcjNocnE4cWZNaHlfbEpWaVJjMy1SX1FpYXR2b04wcG15c2l5NHhFM3o0ZG90WEhOdjNHdWhyNUItYlpNLUJtX1pnVnBzZ0dSODdLTg?oc=5",
+   "time_src": "page"
   },
   {
    "published_at": "2026-07-12 09:56",
@@ -1924,31 +1840,91 @@
    "time_src": "page"
   },
   {
-   "published_at": "2026-07-11 16:00",
-   "title": "이틀 전 대관람차 추락사고 난 경주월드, 롤러코스터 멈춰",
-   "press": "디지털타임스",
-   "url": "https://www.dt.co.kr/article/12072325",
-   "source": "google",
-   "collected_at": "2026-12-19 10:25",
-   "match": "title",
-   "hits": "9",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5XZzVsYkhoc0R4OWZFbnpyZVI0NTc3Wm9nelRiblpHTnlHRXRfNkQ3UGJtZy1naTZkLThkVm9jWXpXSEo3R3NmRl9pRXM2QQ?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-11 16:00",
-   "title": "이틀 전 대관람차 사고 난 경주월드서 롤러코스터 멈춰",
-   "press": "연합뉴스",
-   "url": "https://www.yna.co.kr/view/AKR20260711051300053",
+   "published_at": "2026-07-12 09:54",
+   "title": "또 떨어진 놀이기구…경주월드 안전관리 도마",
+   "press": "트래블아이",
+   "url": "https://traveli.net/traveli/news-14420",
    "source": "google",
    "collected_at": "2026-12-18 16:44",
    "match": "title",
-   "hits": "7",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XOUJ5cHVRLXRta3ZES1FlLURCM281dlp4T01kV1Z6RG44Ym5Cbm1zSG5sMWhaNFZnemhOdUZZd3ByZU5GUjdoZm9BVms3VzcxeVdzR2RMTmZFbU3SAWBBVV95cUxNTVJFTjVpS29CRkZSanVyRzhxNkpteTN1c0t0eUs5WE5fVTBtbmxYTFBFWnRTS3AxanBfMmJqU1NhenVMcXVNZENidXZkQWItNm52aEMwVkNndFNrT3BPV1U?oc=5",
-   "time_src": ""
+   "hits": "11",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15MXVueGV3MTlxQ3dzQWFvNW5WZnRYaFhTZ1Q4c2lieUZkcVlyOG5FalRVM0JJSVNOWlRqSUg0YTlWVWlXREgzc0l5enVWWEk?oc=5",
+   "time_src": "page"
   },
   {
-   "published_at": "2026-07-11 16:00",
+   "published_at": "2026-07-12 09:17",
+   "title": "놀이기구 사고 잇따른 경주월드, 12일부터 닷새간 임시 휴장",
+   "press": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20260712_0003705523",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "6",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fVWU2V2VtbVk3YU9LdjNXOUc5cm1FVUFLeWpqUHZ6cU5GLWhJcEtIWE1JS3dTTURUNDNLaGZrM3dFME56YnNacVdIMU92Uk1Ma05MeWhYczNOcHU4NVBnNdIBeEFVX3lxTE13ckpGYnZaclE1TURlcXA1V0VZQ0hwbFVBTW1TSGhQT3lnbmdsNE1kVFUxUE12Z1UtT1YxSENRNk1lcnlCaUpBb2N4V0FGbGFrOVk0Nm1OcVNJak93U3RudHdGenYzWEZra0dsSGV5SXkwZ00tQTZkRw?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-12 07:14",
+   "title": "객차 추락에, 롤러코스터 정지…경주월드, 시설 정밀 점검으로 닷새 임시휴장",
+   "press": "Chosunbiz",
+   "url": "https://biz.chosun.com/topics/topics_social/2026/07/12/CPTSDE3XEFH35C5KZSI5G3WRGE/",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "8",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOXA2WU9lOUppMlR1cHV5TE1xeTE2dWs5SjFHY05XQUFSM2c2M1RkVVFCOXVDLURFUkFISkN1aW15US1lYjhKYzFmQmp0Y2lPcXFOcjh3UUhmVEI3MFRDeVBfRGZIOG9SZC1hdjlISmk1bHVvNjJtMVJ0ZGFfMzVTYXNLcTFNS3VSWWfSAZ4BQVVfeXFMTk9GV1lCQUlTUDVweXctVEFBbmIxbUFXOG9fUmZaM1dMWS1ya29FMG5mNWVxaHJ4RFhESUNweC0wd1FLSFNOeWpLd0VhN2l2S1kyb2Q1TUZlMDlWUTVQalpkSkRYLURudWdyZnEtUHU5cW1BMHZocXMyT0V0TlAyVUVpU2RIQUtZT1hfMnMtVkpFYVNhcEpVOTgzSVJIekE?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-12 06:37",
+   "title": "사고 잇따른 경주월드, 시설 정밀안전 점검차 닷새 임시휴장",
+   "press": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20260712003800053",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "15",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lZGkzUENXNklGSGptTktGdnJmNTl4b2dMMk1lTTk3OFBJWE1CSHBKZEZLY3lsVE1NdXZlSTJhZHpiNnFJalgwMkJ5d2lMekctOHhPRHJHbTNiNzDSAWBBVV95cUxNN2h1YmVPSko4dFRESXMwSWtfRzBvSVowZWpwQ1FLOFREcldWMFBTZlJYblRJTlM5Umk0TjZxT1VqeUg3TVEwYVhCZ1hLN25yMlFLS0ZGcjNkOVZmX2V3cnI?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-12 03:19",
+   "title": "관람차 객차 떨어진 지 이틀 만에 또…경주월드 ‘드라켄’ 급정지",
+   "press": "OBC 뉴스",
+   "url": "https://www.theonetv.kr/news/articleView.html?idxno=248854",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "10",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zT2FzcU95R3c2UGVGN09Wc2xBZ0tQRG5DQnc3bHJzdjdsUmY2N296WlVaS251Ti12aGExZzVsTWItTzc3dEpWLTBwVTB5V2Eyc3pLNzJUY2lDeHpwRkF2V0ZiZzFTcVBGSkE?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-12 00:20",
+   "title": "'경주월드 이틀 만에 또' 이번엔 롤러코스터 '드라켄' 멈춰 섰다…탑승객 24명 대피",
+   "press": "데일리안",
+   "url": "https://www.dailian.co.kr/news/view/1666079/%EA%B2%BD%EC%A3%BC%EC%9B%94%EB%93%9C-%EC%9D%B4%ED%8B%80-%EB%A7%8C%EC%97%90-%EB%98%90-%EC%9D%B4%EB%B2%88%EC%97%94-%EB%A1%A4%EB%9F%AC%EC%BD%94-2026",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "16",
+   "gnews_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQTkFnV2hEam5PbHVleWxIV2V2Qlhtc0NRczQxTkdDT0JMNzgtNTlKUGRnMEhsaThvZkxOTzF5Y2Q2Q19kdDI2XzNvZUkwQWJKQm5vcmY0ZEJibXNQMG5qNzFCS1IxQ0pwRlhCdElNWmZEb0xvd0YzYXhVa1pZWHlmbktxM2Jyc0Fwall1eDYzallyZkFrQUNBZUZ1SEgxTWc5dk5ra3dWMlV5NjhRXy1MYUlZajYwUHVJWENXRTgyaEVWYUtwZ29Zc2swMW1MNkp1R2pxZUgtMzJxcU9GVWd5bWxENW1ROGpmZmZyeFhoRmJub0dvclNQRjlITlZaRG92by1nN1p2WDRuSHJkMXl5WmVNb0dyc0po?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-12 00:16",
+   "title": "경주월드 사흘 새 두 번이나…관람차 추락 이어 롤러코스터 중단 사고",
+   "press": "국제뉴스",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3633028",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "9",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92c2VFNVp2bmI3OUN0Y1FLS2VmNHNTWVEzWlNONWZZejNKMXpFby1NM1pDMExMN2ZZT0JFWWlfYUdXX2ZFR2VLS0RIUE5QMFlqcEdMUkJ4emNFaE5aNHNDVkpDNlRiVXp5eTFoYnBn?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-11 23:37",
    "title": "이틀 전 대관람차 사고 난 경주월드, 이번엔 롤러코스터 멈췄다",
    "press": "한국일보",
    "url": "https://www.hankookilbo.com/news/article/A2026071123300001362",
@@ -1957,10 +1933,58 @@
    "match": "title",
    "hits": "8",
    "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPWV9YTFlTQl9aa2FhRzZ2U0hMeTdGSEFFUnVGLUJkTjRWcVVjbGNMQnFWTzJtNk9VR2xsWDVBbjYzV3V1X2hoaUxTS0s2a0RzUjFIdG42UjRsX0xYUHZFYlBmU2pZOGJOSWR0N1B30gFzQVVfeXFMTXRGSmRQc2gzVjM3MGhoaEJJSmlUVnVxRGQyQ2RBR2NseHB1cTZqQ2Fpakd3RXNrMU0xVTlUaUQ4SGp3TGg5N19UYndzMXNIMEhFM3hIMjYzd2ltdnFVUHl1Q1FwMzdGc2VURkd5U2F0RWFNbw?oc=5",
-   "time_src": ""
+   "time_src": "page"
   },
   {
-   "published_at": "2026-07-11 16:00",
+   "published_at": "2026-07-11 23:34",
+   "title": "경주월드, 이틀 만에 또 사고…롤러코스터 급강하 직전 멈춰",
+   "press": "중앙일보",
+   "url": "https://www.joongang.co.kr/article/25444318",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "7",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNVEJZclFPZ1N4QlJYYlJrVTZESGlaVEdCUU1lWmloQTRYMmNiMFNCWWZqNE5OMlN4Mm9KeEtueC0wQW12MHFmUjhrVm51cTJDWE9DejJR?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-11 23:13",
+   "title": "[속보]“무서워서 놀이기구 타겠나”경주월드서 또 안전 사고",
+   "press": "문화일보",
+   "url": "https://www.munhwa.com/article/11601975",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "6",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlMzk4NVFkMHhieEJDdmJzbUtyQzNLNWdEUWEtQURRNzhyd3NiQWxZSVhfcTdCOEVIS045dERaTnZXS1lOaVVWUzVLRlNrcldM?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-11 23:04",
+   "title": "이틀 전 대관람차 추락사고 난 경주월드, 롤러코스터 멈춰",
+   "press": "디지털타임스",
+   "url": "https://www.dt.co.kr/article/12072325",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "9",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5XZzVsYkhoc0R4OWZFbnpyZVI0NTc3Wm9nelRiblpHTnlHRXRfNkQ3UGJtZy1naTZkLThkVm9jWXpXSEo3R3NmRl9pRXM2QQ?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-11 22:15",
+   "title": "이틀 전 대관람차 사고 난 경주월드서 롤러코스터 멈춰",
+   "press": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20260711051300053",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "7",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XOUJ5cHVRLXRta3ZES1FlLURCM281dlp4T01kV1Z6RG44Ym5Cbm1zSG5sMWhaNFZnemhOdUZZd3ByZU5GUjdoZm9BVms3VzcxeVdzR2RMTmZFbU3SAWBBVV95cUxNTVJFTjVpS29CRkZSanVyRzhxNkpteTN1c0t0eUs5WE5fVTBtbmxYTFBFWnRTS3AxanBfMmJqU1NhenVMcXVNZENidXZkQWItNm52aEMwVkNndFNrT3BPV1U?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-11 20:05",
    "title": "이틀 만에 또…관람차 추락 이어 드라켄 급정거",
    "press": "아주경제",
    "url": "https://www.ajunews.com/view/20260711195135098",
@@ -1969,7 +1993,19 @@
    "match": "body",
    "hits": "5",
    "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZRHl4YWQ5blU4ZHBxQTJOaGJhaGRpRUFKRjRDR0pwbmhjb0txdEcydUlPM1c3UWVOM2VDQVF0Q3pwcW44dks5SkZwYmdYeXZnS1gzejJzLXRZUdIBWEFVX3lxTE1zMGlPVUdtNkx1X2Q2R2FoVEZaX1FndDFHOWlzTWppWk1vdkVyWGJsNk41Nl9GRlV2cnh5bU9uemtwXzVxZ3JfV1loVnFoUWxhanltZzdzdi0?oc=5",
-   "time_src": ""
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-11 17:28",
+   "title": "관람차 추락 이어 '드라켄' 급정지…경주월드, 이틀 만에 또 사고",
+   "press": "노컷뉴스",
+   "url": "https://www.nocutnews.co.kr/news/6546716",
+   "source": "google",
+   "collected_at": "2026-12-19 05:27",
+   "match": "title",
+   "hits": "16",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FWnhWT25LaTZqSUhLTWpTYXR3OGEtNjBVc2hKNVZYbS1pLVB6dkJnbTRZU0QyNG9ZcGMwQWlxcHJoVzN1b0p6cGJkVkdRemxsckE?oc=5",
+   "time_src": "page"
   },
   {
    "published_at": "2026-07-11 16:00",
@@ -1981,67 +2017,7 @@
    "match": "title",
    "hits": "8",
    "gnews_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yTEVaLVFRZ0pqZVBpakhjOVhRb0VscFkwT0JHcXowbngzRV9DbzZwWDlrS0NZYm5wVjZyQ09IeDltTFg4Z1VOdW5WYzVZMVBGMnl4aGc5SDBRWkw0NXB1dEJZVGpqMzFQd3VjSkhKYVduXzNPMzc0N2hGYw?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-11 16:00",
-   "title": "또 관람차 객차 추락한 경주월드 안전 논란… \"행정 처분은 어려워\"",
-   "press": "한국일보",
-   "url": "https://www.hankookilbo.com/news/article/A2026071014180000140",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "11",
-   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZRHZoaDZ5bHNXTVdja2E1eEx6RllqazlwTUx3TDFUZmVxWHRscnhUS01NWUI5ZGUwQldoX1pmdUdEc2hYa3Q5anNraDB5M0QzZkhySjktY2tKSmpZdkstYnQ0czhhaE13Vzh2RVZ30gFzQVVfeXFMTXozd0F3MDdXUDY0Q0Z3OWlEYUtZczdGSjdsXzJacUk2UEpVdktzSlJwRk5SdTRDd3FFVHhkU21ZMnUwTWJDangyVnQ2dFJCWU1laExTazVfeTNTY0o2WkRZNG9HcDMyOTZZS1N1ckRxY1JoRQ?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-11 16:00",
-   "title": "관람차 추락 이어 '드라켄' 급정지…경주월드, 이틀 만에 또 사고",
-   "press": "노컷뉴스",
-   "url": "https://www.nocutnews.co.kr/news/6546716",
-   "source": "google",
-   "collected_at": "2026-12-19 05:27",
-   "match": "title",
-   "hits": "16",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FWnhWT25LaTZqSUhLTWpTYXR3OGEtNjBVc2hKNVZYbS1pLVB6dkJnbTRZU0QyNG9ZcGMwQWlxcHJoVzN1b0p6cGJkVkdRemxsckE?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-11 16:00",
-   "title": "공포의 경주월드, 관람차 툭 떨어졌는데…처벌도 제재도 못 한다고?",
-   "press": "매일경제",
-   "url": "https://www.mk.co.kr/news/society/12095939",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "9",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55eDhUbzA3bFU2S3YtTldCQnV0WU8xdFlZYzkxLXVYU3Bjcy1yTkYzVnhibGZLSllBQ0taajd6SXN6dnRBeUY3WjVCekFpNWtwTEZQVg?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-11 16:00",
-   "title": "경주월드서 사고 반복되지만 “사람 안 다쳐 처벌 못 한다”",
-   "press": "세계일보",
-   "url": "https://www.segye.com/newsView/20260711500522",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "11",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94YXN5amtFbHhTNHBvZVFrSGEycW0tcnpjeVFZazROMmdNVUFkeHhhZ040MEdHbnhZdWJCempzQ1hucmlZM1VZUlhzNXBvQWFqaWJZNG1EU0fSAVRBVV95cUxPN0FWNzR3TFJITXA4eU9QMldZWE1RUW90eTNOYTVxQU4xZGlNVFlNaHMwOGF2V3hUSFNyRUVnSUVGOE1STFh3UlJ3endfN1R0NXZOOVM?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-11 16:00",
-   "title": "경주월드 롤러코스터 운행 중 정지",
-   "press": "뉴시스",
-   "url": "https://www.newsis.com/view/NISX20260711_0003705385",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "5",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mR0ZwNUFxV0dFR2NVTWkwRHVwcHR3WFRBb29RdmVaaTVheEZDbEVacll2NlVrN2hENTRyeGt4RWxENWpVeWxFZkEwLTdvVVl4WFVwZnZRS2s4U2ZSNlh5MtIBeEFVX3lxTE84UmhMWkFoTV9ueFo0bnQ2dUZmdFZGLUU5VkdYLXVIU0plTV9TcjNocnE4cWZNaHlfbEpWaVJjMy1SX1FpYXR2b04wcG15c2l5NHhFM3o0ZG90WEhOdjNHdWhyNUItYlpNLUJtX1pnVnBzZ0dSODdLTg?oc=5",
-   "time_src": ""
+   "time_src": "feed"
   },
   {
    "published_at": "2026-07-11 16:00",
@@ -2065,42 +2041,6 @@
    "match": "title",
    "hits": "7",
    "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lZmJpMTNHb3RrZHk2U2Itb1VWRFhMdFQtMnVxOXQybTRFNUY2UjNpekU2Y2hwTkxKX3JHZ0xBamRPWE9kdk8takQxaVFQcHdwVDNiZ0dWZjhmc00?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-11 16:00",
-   "title": "경주월드 대관람차 추락… 2년마다 반복되는 아찔한 사고에도 제재는 '0건', 왜?",
-   "press": "창업일보",
-   "url": "https://www.news33.net/news/articleView.html?idxno=116920",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "13",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RWXFRcDYzSWR2SHV1YkVGdFhnd3Q2aDdyWGxFMzhqT1pEU1ZDc2dSOGJEY2RuQmlLd3NvQ3FYWjdyWlo1YzVKajJuNmhmUjYwX2pkM3V6ZWZRcUQwakFoYlBfZWRpWDFU?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-11 16:00",
-   "title": "경주월드 대관람차 추락, 처음 아니다? 벌써 3번째 사고",
-   "press": "국제뉴스",
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3632912",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "6",
-   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ybV9BS21PVU55dXBMRENkZkcwREpqMmZlNnBhd2YteUM5aEstUjFfMldJSXM4RjZ5Vk1yWnNjcjV3LXNtdERGUy1NdHJKcDdRR0tHTGFoSWM2bHN6Ynp5bWhSMURoTnd0MXlTWExR?oc=5",
-   "time_src": ""
-  },
-  {
-   "published_at": "2026-07-11 16:00",
-   "title": "[속보]“무서워서 놀이기구 타겠나”경주월드서 또 안전 사고",
-   "press": "문화일보",
-   "url": "https://www.munhwa.com/article/11601975",
-   "source": "google",
-   "collected_at": "2026-12-18 16:44",
-   "match": "title",
-   "hits": "6",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBlMzk4NVFkMHhieEJDdmJzbUtyQzNLNWdEUWEtQURRNzhyd3NiQWxZSVhfcTdCOEVIS045dERaTnZXS1lOaVVWUzVLRlNrcldM?oc=5",
    "time_src": ""
   },
   {
@@ -2150,6 +2090,66 @@
    "hits": "8",
    "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiNkVtLWxYZGtMN1V6TDlOZVp5Wnktb2JSb1JyWnZXM2tJOFJTNURsa1hyd0h6b1JFeXZoaER0TERoM3pNWHhQWTRDdUZoYk1SMWpLcFVvNUdKYlhDLWhGR0VSRGxEUG5DMUVF0gFwQVVfeXFMTUtZQS1qdmw2QnBQbm94U0lCNUNnRFhYdjF1bklUN0g1V0NhZTZnQVhMMG52MnF4bDBleW1iazlSOVBHNGl4dnRkU3FnUjJkTDRwOW56SmlZVEdUWjBhOHJzU1ZUbVZCZE1kT05IU0JyXw?oc=5",
    "time_src": ""
+  },
+  {
+   "published_at": "2026-07-11 11:06",
+   "title": "경주월드 대관람차 추락, 처음 아니다? 벌써 3번째 사고",
+   "press": "국제뉴스",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3632912",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "6",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ybV9BS21PVU55dXBMRENkZkcwREpqMmZlNnBhd2YteUM5aEstUjFfMldJSXM4RjZ5Vk1yWnNjcjV3LXNtdERGUy1NdHJKcDdRR0tHTGFoSWM2bHN6Ynp5bWhSMURoTnd0MXlTWExR?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-11 08:37",
+   "title": "경주월드 대관람차 추락… 2년마다 반복되는 아찔한 사고에도 제재는 '0건', 왜?",
+   "press": "창업일보",
+   "url": "https://www.news33.net/news/articleView.html?idxno=116920",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "13",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RWXFRcDYzSWR2SHV1YkVGdFhnd3Q2aDdyWGxFMzhqT1pEU1ZDc2dSOGJEY2RuQmlLd3NvQ3FYWjdyWlo1YzVKajJuNmhmUjYwX2pkM3V6ZWZRcUQwakFoYlBfZWRpWDFU?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-11 06:45",
+   "title": "공포의 경주월드, 관람차 툭 떨어졌는데…처벌도 제재도 못 한다고?",
+   "press": "매일경제",
+   "url": "https://www.mk.co.kr/news/society/12095939",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "9",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55eDhUbzA3bFU2S3YtTldCQnV0WU8xdFlZYzkxLXVYU3Bjcy1yTkYzVnhibGZLSllBQ0taajd6SXN6dnRBeUY3WjVCekFpNWtwTEZQVg?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-11 06:00",
+   "title": "경주월드서 사고 반복되지만 “사람 안 다쳐 처벌 못 한다”",
+   "press": "세계일보",
+   "url": "https://www.segye.com/newsView/20260711500522",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "11",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94YXN5amtFbHhTNHBvZVFrSGEycW0tcnpjeVFZazROMmdNVUFkeHhhZ040MEdHbnhZdWJCempzQ1hucmlZM1VZUlhzNXBvQWFqaWJZNG1EU0fSAVRBVV95cUxPN0FWNzR3TFJITXA4eU9QMldZWE1RUW90eTNOYTVxQU4xZGlNVFlNaHMwOGF2V3hUSFNyRUVnSUVGOE1STFh3UlJ3endfN1R0NXZOOVM?oc=5",
+   "time_src": "page"
+  },
+  {
+   "published_at": "2026-07-11 04:30",
+   "title": "또 관람차 객차 추락한 경주월드 안전 논란… \"행정 처분은 어려워\"",
+   "press": "한국일보",
+   "url": "https://www.hankookilbo.com/news/article/A2026071014180000140",
+   "source": "google",
+   "collected_at": "2026-12-18 16:44",
+   "match": "title",
+   "hits": "11",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZRHZoaDZ5bHNXTVdja2E1eEx6RllqazlwTUx3TDFUZmVxWHRscnhUS01NWUI5ZGUwQldoX1pmdUdEc2hYa3Q5anNraDB5M0QzZkhySjktY2tKSmpZdkstYnQ0czhhaE13Vzh2RVZ30gFzQVVfeXFMTXozd0F3MDdXUDY0Q0Z3OWlEYUtZczdGSjdsXzJacUk2UEpVdktzSlJwRk5SdTRDd3FFVHhkU21ZMnUwTWJDangyVnQ2dFJCWU1laExTazVfeTNTY0o2WkRZNG9HcDMyOTZZS1N1ckRxY1JoRQ?oc=5",
+   "time_src": "page"
   },
   {
    "published_at": "2026-07-10 16:00",
