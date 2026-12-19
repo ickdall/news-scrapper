@@ -1,18 +1,27 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-19 15:41",
- "total": 403,
+ "updated_at": "2026-12-19 16:15",
+ "total": 404,
+ "topics": [
+  "사고·안전",
+  "기부·사회공헌",
+  "단체 나들이·체험",
+  "새 시설·이벤트·할인",
+  "연예·화제",
+  "관광·업계 동향",
+  "기타"
+ ],
  "last_run": {
-  "at": "2026-12-19 15:41",
+  "at": "2026-12-19 16:15",
   "google": 100,
   "naver": 3,
-  "time_fixed": 48,
-  "added": 0,
+  "time_fixed": 53,
+  "added": 1,
   "excluded": 0,
   "no_keyword": 0,
   "pending": 4,
-  "body_checks": 4,
-  "url_resolved": "0/0"
+  "body_checks": 5,
+  "url_resolved": "1/1"
  },
  "items": [
   {
@@ -2824,6 +2833,19 @@
    "topic": "사고·안전"
   },
   {
+   "published_at": "2026-07-09 18:57",
+   "title": "경주월드 대형 관람차 ‘타임라이더’ 빈 객차 추락…승객 5명 병원 진료 후 귀가",
+   "press": "강원일보",
+   "url": "https://www.kwnews.co.kr/article/20260709501768",
+   "source": "google",
+   "collected_at": "2026-12-19 16:15",
+   "match": "title",
+   "hits": "5",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IamtTaTlRMzB0S2s2NFpWRl91dktEOTVxVzhETjRySFdTNklQV0c5WFVlcC1Jc0ZkSHVEVTVxTHFqbHUxc3hGRWN0SFhhdWJPWmtaUmxQeDQ4aGM?oc=5",
+   "time_src": "page",
+   "topic": "사고·안전"
+  },
+  {
    "published_at": "2026-07-09 18:56",
    "title": "경주월드서 빈 관람차 추락...5명 병원서 치료",
    "press": "조선일보",
@@ -3734,20 +3756,7 @@
    "topic": "새 시설·이벤트·할인"
   },
   {
-   "published_at": "2025-12-29 17:00",
-   "title": "클룩, 한국 지방 관광 상품 100% 증가…외래객 수요 확대 영향",
-   "press": "전자신문",
-   "url": "https://www.etnews.com/20251229000076",
-   "source": "google",
-   "collected_at": "2026-12-19 10:33",
-   "match": "body",
-   "hits": "1",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90R1V1OUs3b05sYUZubVc5NExxWDk1Mlh4RHN4cGhIMG1zc0t2TE9QNXpqdTBIMTk0Z05JOHc2TXg0ZmJmeHk0LTZUdG80Zw?oc=5",
-   "time_src": "",
-   "topic": "새 시설·이벤트·할인"
-  },
-  {
-   "published_at": "2025-12-29 17:00",
+   "published_at": "2025-12-29 14:44",
    "title": "클룩, 올해 지방 여행 상품 수 전년 대비 100%↑...인기 지역은?",
    "press": "지디넷코리아",
    "url": "https://zdnet.co.kr/view/?no=20251229144405",
@@ -3756,24 +3765,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YU1NDSFVyYWdmOXZYUHl2dmh3eWVhQWJFYXh2MnVHRHJ5QXdNck14Ry0yd0JkSl9zTk0tejByMmlnMzNKaGxjeXdxWlVqQ2RVNUZoZnVn?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "새 시설·이벤트·할인"
   },
   {
-   "published_at": "2025-12-29 17:00",
-   "title": "외래 관광객 지방 여행 관심 확대…클룩, 상품 수 100% 증가",
-   "press": "이데일리",
-   "url": "https://www.edaily.co.kr/News/Read?newsId=02437046642403440&mediaCodeNo=257",
-   "source": "google",
-   "collected_at": "2026-12-19 10:33",
-   "match": "body",
-   "hits": "1",
-   "gnews_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWUs1N0pCdl9hbkkwRUZiQWNOcklYT1ZFOVc4d1lIZ19rUG9sMXRJaWFpaXlkTWVPZjd3aUJHZGZ1RUc2YTdscF9hYjhiU3RNWndwcmhnQW01bEpMeFRhcnpVVThON0Nzb2RTSEdYdFRtWXF6cDQ5MURPenNwc0htUA?oc=5",
-   "time_src": "",
-   "topic": "새 시설·이벤트·할인"
-  },
-  {
-   "published_at": "2025-12-29 17:00",
+   "published_at": "2025-12-29 14:43",
    "title": "올해 외국인 관광객, 지역관광 특징 보여",
    "press": "숙박매거진",
    "url": "https://www.sukbakmagazine.com/news/articleView.html?idxno=67064",
@@ -3782,11 +3778,37 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UYkp6c2VxNkJwWE5xcVhiSzM3dnNBc2ZYR2Q4VzEzS3pjM085WlFjMmJvYUNnNmY3cFlmaGJvZ3hwYlJtdU1kZ2FOR2RxSHI5Nk9sTE5XcUdKY3MySl9WR0dxYUFkQzRCMHFmVGN5cXYyUQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-12-29 17:00",
+   "published_at": "2025-12-29 10:09",
+   "title": "클룩, 한국 지방 관광 상품 100% 증가…외래객 수요 확대 영향",
+   "press": "전자신문",
+   "url": "https://www.etnews.com/20251229000076",
+   "source": "google",
+   "collected_at": "2026-12-19 10:33",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90R1V1OUs3b05sYUZubVc5NExxWDk1Mlh4RHN4cGhIMG1zc0t2TE9QNXpqdTBIMTk0Z05JOHc2TXg0ZmJmeHk0LTZUdG80Zw?oc=5",
+   "time_src": "page",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2025-12-29 09:08",
+   "title": "외래 관광객 지방 여행 관심 확대…클룩, 상품 수 100% 증가",
+   "press": "이데일리",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=02437046642403440&mediaCodeNo=257",
+   "source": "google",
+   "collected_at": "2026-12-19 10:33",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWUs1N0pCdl9hbkkwRUZiQWNOcklYT1ZFOVc4d1lIZ19rUG9sMXRJaWFpaXlkTWVPZjd3aUJHZGZ1RUc2YTdscF9hYjhiU3RNWndwcmhnQW01bEpMeFRhcnpVVThON0Nzb2RTSEdYdFRtWXF6cDQ5MURPenNwc0htUA?oc=5",
+   "time_src": "page",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2025-12-29 09:02",
    "title": "방한 외국인 관심 쏠린 '이곳'…지역관광 상품도 100% 늘었다",
    "press": "한국경제",
    "url": "https://www.hankyung.com/article/202512299126g",
@@ -3795,11 +3817,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRWUdfOU80X0ZKR0p4UlhVdjkxM2FOdVdzd2FUX1o3ZFpoc3Ric0NqZFdNTFlJZ2hBdkxnOWRWVWJhQlowSGg3eTU2ZE9rcnZ1cFZNOGdZekIzUQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "새 시설·이벤트·할인"
   },
   {
-   "published_at": "2025-12-28 17:00",
+   "published_at": "2025-12-28 14:55",
    "title": "위기의 놀이터-2〉‘시한부’ 패밀리랜드 vs ‘일상 공원’ 대전 오월드",
    "press": "전남일보|진일보",
    "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000017608",
@@ -3808,11 +3830,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tOWstS1JqRVZhRU8tWkl5TS1NNFZ6Tzk0eERBM0dFN2UzT0Y1NjA2Qkk4TldaNndMalRfMzYtNUJtSlR1VThMOFNDSzc1cTlYZFZpaTRUZUhrbkpocldHYTlELVpucFNkTktNcWx4cw?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "기타"
   },
   {
-   "published_at": "2025-12-27 17:00",
+   "published_at": "2025-12-28 12:02",
    "title": "“세계적 규모 롤러코스터, 나무 전망대”…확 바뀌는 대전 레저·휴식 인프라",
    "press": "중앙일보",
    "url": "https://www.joongang.co.kr/article/25393245",
@@ -3821,11 +3843,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uZ21SelQzRHc5MFhHOGtsNDJCQ093Q1MzVjVYbHJBTWxDNmIxWGhGUHV4UU1vYjlrSmY4SlczRWNENnNxSC1RcW9DU01CWHFLOTZiWHpB?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-12-27 17:00",
+   "published_at": "2025-12-27 19:27",
    "title": "\"꽃보다 빛나는 요정 비주얼\"… 이성경, 경주월드 포착된 '러블리'한 근황",
    "press": "frame-less.co.kr",
    "url": "https://www.frame-less.co.kr/news/articleView.html?idxno=1896",
@@ -3834,24 +3856,11 @@
    "match": "title",
    "hits": "3",
    "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YUXllbGE0LWQ1Wlpub3lqelpzZ3Z6dS1sVVY2cjdrZWRpdjlKWGtTLXFTWElweTlQZU9ZbXA4ME1ta0lPeDVsbG1kNzIyV0NzbGVPMDZOWEVFRTNvejh5MzVHUnJrNmF5dWNNbUln?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "연예·화제"
   },
   {
-   "published_at": "2025-12-18 17:00",
-   "title": "MZ세대가 바꾼 경주 관광지도…황리단길·경주월드 중심에 섰다",
-   "press": "데일리대구경북뉴스",
-   "url": "https://www.dailydgnews.com/news/article.html?no=237712",
-   "source": "google",
-   "collected_at": "2026-12-19 10:25",
-   "match": "title",
-   "hits": "3",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81VndzY0otSW9uYjU3Vjl0SUc5aU8yRGdpUDRCdHBGdHFSd19kYkhlQTVTNzJMeGZ4QWZUcWhUZ1FES0pHQnBuYXRGMWI0bGRPRmxFSUxvSDFQOW8wS0RWcUhXT0FfZw?oc=5",
-   "time_src": "",
-   "topic": "관광·업계 동향"
-  },
-  {
-   "published_at": "2025-12-18 17:00",
+   "published_at": "2025-12-18 21:22",
    "title": "MZ세대 발길 잡은 ‘황리단길·경주월드’",
    "press": "대구신문",
    "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=533384",
@@ -3860,7 +3869,7 @@
    "match": "title",
    "hits": "4",
    "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93U0NZMDZfZzRxRjEwcURJbGFPUUlaS29YR0Uwa2h5UHZQUk1lRktfZnBIX2pLelBVZjNvSzFFeklRZHFvUU9FYVBYbXFpc2pVUy1ERGJ4X0JaekZjeHFmWTI3c0Jya1hsUjdR?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
@@ -3877,7 +3886,20 @@
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-12-17 17:00",
+   "published_at": "2025-12-18 10:34",
+   "title": "MZ세대가 바꾼 경주 관광지도…황리단길·경주월드 중심에 섰다",
+   "press": "데일리대구경북뉴스",
+   "url": "https://www.dailydgnews.com/news/article.html?no=237712",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "3",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81VndzY0otSW9uYjU3Vjl0SUc5aU8yRGdpUDRCdHBGdHFSd19kYkhlQTVTNzJMeGZ4QWZUcWhUZ1FES0pHQnBuYXRGMWI0bGRPRmxFSUxvSDFQOW8wS0RWcUhXT0FfZw?oc=5",
+   "time_src": "page",
+   "topic": "관광·업계 동향"
+  },
+  {
+   "published_at": "2025-12-17 09:52",
    "title": "액티비티로 즐기는 짜릿한 경주",
    "press": "아파트관리신문",
    "url": "https://www.aptn.co.kr/news/articleView.html?idxno=110779",
@@ -3886,7 +3908,7 @@
    "match": "body",
    "hits": "5",
    "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPYU1aSzNubkItRVJYUzdGaEtNbU8wT2lGU2pSNXpWeDdSajBHY2p4bHpWVnFUUGZ5UXpPLVktNFMwMHlzUE43ZGlaWGR0dlJlZFp0QVpQNkExR0xoTnNfWWMtVmFyV2hW0gFsQVVfeXFMT05Xd3JNeHUta2pVQkotSnJJeGk5SmNuVC1KMXVtcko2dG5vZTh4ZFV2cjFzRkx2NjNpSVprMXozb0pOblFBYXdReEZGNWttRUdlNUhKcXMyY2ljMEU1R3dVRXllckR3RUcwcVFV?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
@@ -3899,11 +3921,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KTHJVNWpKVGlBaU9zdlFQdlMteUtOUWZiWFoyS3NXRHBMTmRGN3R0OGgweEdRZHIyT3VmQVBkbE5jbTdUOVpSRm1vY3gxNl94dUNfbUd5RXhJWHN0Mkx1dExmTll6RU9JNXfSAW5BVV95cUxQREhnQ2ljOFdERjJNTy1iaEpDRmE0REsxRTdTalE3Z2NvWlZfc09FVlAtUFpvUG5jMHdwQk03ZnpteTV4UXhqeEF5Y0Izd2Q1ZGNEY0NOYV85S19naWRJMDNRbEEzUXZSNi15b0dXQQ?oc=5",
-   "time_src": "",
+   "time_src": "feed",
    "topic": "기타"
   },
   {
-   "published_at": "2025-12-03 17:00",
+   "published_at": "2025-12-03 10:11",
    "title": "[인터뷰] 롯데월드 혜성특급·에버랜드 T익스프레스…30여개 놀이기구 납품, 임창선 대표 “사람들에게 최대한의 즐거움과 기쁨 제공하고파”",
    "press": "브랜드뉴스",
    "url": "https://www.ibrandnews.com/news/articleView.html?idxno=11277",
@@ -3912,11 +3934,11 @@
    "match": "body",
    "hits": "5",
    "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NZ0VxbGkteVVSVE00QkdhYjB5cjRObUkzVXVYOVhrU0gyRWpWWGljb251eU01bG9tLVM5d1c4eVV4SjZMOGNCNC1TUFNjWXZTbVNIbVNhZV9zRjdvaHBFLThKOTRfVG9iMlFkWQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-12-03 17:00",
+   "published_at": "2025-12-02 18:00",
    "title": "[걸어서 힐링속으로-경북을 걷다] 92. 경주 보문호 둘레길",
    "press": "경북일보",
    "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4058361",
@@ -3925,11 +3947,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92SThySXkyX1o5V1h5U3F1SXE2a2ZZOHNQVmd2aVZvNG9YTXVQbU84dUJkTElaOUlYbjhoZFA0eGV6d3kxWERZZmlTbUNNcW93TFQySDBteXlxQmI0ZDVpSEJ5NVZtWXI5dm9ERHFlOA?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-11-25 17:00",
+   "published_at": "2025-11-25 17:48",
    "title": "[왱] 왜 시멘트회사가 경주월드를 갖고 있을까? (영상)",
    "press": "국민일보",
    "url": "https://www.kmib.co.kr/article/20251125500502",
@@ -3938,11 +3960,11 @@
    "match": "title",
    "hits": "5",
    "gnews_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGWER3bTlqZFNDbGlkWTEzTDRZREF2VjZ6cUhUX2hHcWsydmgwZkZKQUd3ZE9qQzNBamJocXdrTkpabkJyTWQyQnNsblBDSmNIbExPUE9mRGM?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "연예·화제"
   },
   {
-   "published_at": "2025-11-24 17:00",
+   "published_at": "2025-11-24 11:46",
    "title": "[경주 24시] 경주 보문관광단지, APEC 이후 평일에도 ‘북적’…관광 수요 급증",
    "press": "시사저널",
    "url": "https://www.sisajournal.com/news/articleView.html?idxno=354011",
@@ -3951,24 +3973,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4OUlvNVdpY2hodVctWVF0Y3BTTl9FRU41WWRjMnY0LXk3eGl4VlA4YUZBQ09aRjVIMElNM1gwYkhhZHVmMU81bWY4T05VdTJjLWpCeDNyMlk5WmNRN3dmb2FseHBsdFpTdWNwb1hVNNIBc0FVX3lxTE9TdkRNUEZoTmFXVWx4Q0FlMlNITk9ZTEFPN1hQMy1VaXBKRDFCOTc0QzI4MHNqWnFWRzJHRm1nNzNvSnc4OWM5N2FQTHJzUXFsT09IZG5KZy1pejU1YU14WXBENmhWQkY1c0pWWFhOODhzWkE?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-11-23 17:00",
-   "title": "APEC 효과로 ‘경주 붐’ 확산… 보문관광단지 평일에도 관광객 북적",
-   "press": "매일일보",
-   "url": "https://www.m-i.kr/news/articleView.html?idxno=1306370",
-   "source": "google",
-   "collected_at": "2026-12-19 10:33",
-   "match": "body",
-   "hits": "1",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzZWlsSldwVnNyV1dmQ3dPSDA4Wmh2VHZJSnhjdzZMc3Y0NDBqeEQyRXhiaFdpd3oxdDJRTFE1VGE4SmZUUUlZamI4QXRvalNKMGJ1eWFfdUk0ZzNnbEE0bTFNajQ?oc=5",
-   "time_src": "",
-   "topic": "관광·업계 동향"
-  },
-  {
-   "published_at": "2025-11-23 17:00",
+   "published_at": "2025-11-23 17:44",
    "title": "APEC 특수에 보문관광단지 ‘활기’…경주 관광 수요 급증",
    "press": "경북일보",
    "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4057498",
@@ -3977,11 +3986,24 @@
    "match": "body",
    "hits": "2",
    "gnews_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hcFoxQkRab21IajNpb09MeHlGcDRJMDJEMFdOVDZySGZZNmoxckRvellzajRVZURBRzlBckhtclBLbzRuVFlYbm5BN2RqcVdvcV9nb2RLaTRwR0Jhbmh0dU5YMV81TzBYWS05ZlZzUQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-11-19 17:00",
+   "published_at": "2025-11-23 17:08",
+   "title": "APEC 효과로 ‘경주 붐’ 확산… 보문관광단지 평일에도 관광객 북적",
+   "press": "매일일보",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=1306370",
+   "source": "google",
+   "collected_at": "2026-12-19 10:33",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzZWlsSldwVnNyV1dmQ3dPSDA4Wmh2VHZJSnhjdzZMc3Y0NDBqeEQyRXhiaFdpd3oxdDJRTFE1VGE4SmZUUUlZamI4QXRvalNKMGJ1eWFfdUk0ZzNnbEE0bTFNajQ?oc=5",
+   "time_src": "page",
+   "topic": "관광·업계 동향"
+  },
+  {
+   "published_at": "2025-11-19 17:15",
    "title": "불국사 1위…20대 '경주월드' 40대 '박물관'",
    "press": "LG헬로비전",
    "url": "http://news.lghellovision.net/news/articleView.html?idxno=526475",
@@ -3990,24 +4012,11 @@
    "match": "title",
    "hits": "4",
    "gnews_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0a3Y4bFZORDA4Y3NJRlNBbWxaZVZjT2U0TUFrUEJxNzk3c0g0eGxIUnZkeGppM0g3NW5tVExuMEs4UGxLZ3lXSUM3UXF0eGF2V21mLTFyZWtGczFXcFdHQTJPbUZSVWJNUkR4ZWg3cGs0QdIBdkFVX3lxTE1XdXNqU1VqSFd4UlM1RWEwa3QtMExETVpmSnVScVdPVHFOYVBabHdBN0VYTEJNeXBJS0dtMGpsdmFPT2Z5bERXc0twLWhNVG9tQ1hReERjVG5BNTlNbVI3V3V4TlN1SFNIOXBDeWVqXzQ3dXJ0LXc?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-11-18 17:00",
-   "title": "경주를 찾는 이유 연령대별 차이 뚜렷…2030은 체험, 40대 이상은 문화·역사 탐방 중심",
-   "press": "매일신문",
-   "url": "https://www.imaeil.com/page/view/2025111812102552064",
-   "source": "google",
-   "collected_at": "2026-12-19 10:33",
-   "match": "body",
-   "hits": "5",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00WE11eGJaVFo3WW9EcjNnRE9jNEluZUwySy1KQmNVWnVZUm9MQVhuYURVQlkxTENGcU1scDZqT1VueTN2aHRvaVRaWkVDV3JhX2tWTXotSTQteXpLYkVrYjRn?oc=5",
-   "time_src": "",
-   "topic": "단체 나들이·체험"
-  },
-  {
-   "published_at": "2025-11-18 17:00",
+   "published_at": "2025-11-18 15:50",
    "title": "“경주 찾는 이유 달라졌다”… 2030은 체험, 40대 이상은 문화·역사 집중",
    "press": "영남경제",
    "url": "http://www.ynenews.kr/news/articleView.html?idxno=71256",
@@ -4016,11 +4025,24 @@
    "match": "body",
    "hits": "5",
    "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OOVZoWHVxVXJlUktVaUVOLVk1QlIzTXRvdU5vdUJ6b1E2R1ZCOWJQQkxsMmNoZERkNXYyOXRlT1BBWjBOMS1QNEkyOFFTX09oVmNQMEJCMTBXbXdfY3pqalRfSHIzZw?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "단체 나들이·체험"
   },
   {
-   "published_at": "2025-11-16 17:00",
+   "published_at": "2025-11-18 15:40",
+   "title": "경주를 찾는 이유 연령대별 차이 뚜렷…2030은 체험, 40대 이상은 문화·역사 탐방 중심",
+   "press": "매일신문",
+   "url": "https://www.imaeil.com/page/view/2025111812102552064",
+   "source": "google",
+   "collected_at": "2026-12-19 10:33",
+   "match": "body",
+   "hits": "5",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00WE11eGJaVFo3WW9EcjNnRE9jNEluZUwySy1KQmNVWnVZUm9MQVhuYURVQlkxTENGcU1scDZqT1VueTN2aHRvaVRaWkVDV3JhX2tWTXotSTQteXpLYkVrYjRn?oc=5",
+   "time_src": "page",
+   "topic": "단체 나들이·체험"
+  },
+  {
+   "published_at": "2025-11-16 07:00",
    "title": "경주월드 무서운 놀이기구 추천 “심장이 쿵! 극한 스릴 라이드 TOP 4”",
    "press": "여행픽",
    "url": "https://www.thetrippick.com/news/articleView.html?idxno=1689",
@@ -4029,11 +4051,11 @@
    "match": "title",
    "hits": "11",
    "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yUlJSLWNkdWFJT295dzB2YkZ4TFVId0dxa1hHeXZLcGtNX2dMbDMyeV80bVc3eVZyb2VSa3RzWlJ0U2JrQ3lhMzJzdl9IdkdaelIxR1UxQWN1bGNEVEJWSXFlc0pGTGhIRnN0aA?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-11-14 17:00",
+   "published_at": "2025-11-14 08:00",
    "title": "수능 끝나고 가기 좋은 11월 국내 여행지 추천, MZ세대의 힐링 여행은?",
    "press": "여행픽",
    "url": "https://www.thetrippick.com/news/articleView.html?idxno=1852",
@@ -4042,11 +4064,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hWVRRX0dLd3N2Rm9HT0xvNVd2UW5yQnp2STIxTGNydW9aVnczbi1hYXlrTUc2OEtxYlB4UDItRnIwRFBlSXZyS1FqRkFSSlBsOFRIS2tCczBBV3M3QmJVa2NveTBHazFxZl95Vw?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-11-14 17:00",
+   "published_at": "2025-11-14 06:30",
    "title": "[주말&] 미술관만 돌아도 하루가 훌쩍…`경주 아트투어` 함께 떠날까요",
    "press": "매일신문",
    "url": "https://www.imaeil.com/page/view/2025111210482086088",
@@ -4055,11 +4077,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvN1pBVUtTM1IwR2UzazBnRmdtSVVkVU9wWkR6Z0U0UFNxa3dKQmw4RU9TYUJNM3RiRnFSZFFOOTJBdHFtcWl4YnRBekw4UkZZc1d5cjdfUkdMZGJIclJKWnJB?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-11-13 17:00",
+   "published_at": "2025-11-13 16:10",
    "title": "수험생은 반값…'2026 수능 수험표' 할인 이벤트 총정리 [그래픽 스토리]",
    "press": "이투데이",
    "url": "https://www.etoday.co.kr/news/view/2525338",
@@ -4068,11 +4090,11 @@
    "match": "body",
    "hits": "2",
    "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HYlFpVjVOaUVmLWhQLTJnY0pJczF2VUZIcEdsOUdIdGRIUXc3am9lOE1RcmM5eXRPZnA5VlJjVTRrR2xrMUVlS2R4RXRKNHd5SXpVTw?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "새 시설·이벤트·할인"
   },
   {
-   "published_at": "2025-11-13 17:00",
+   "published_at": "2025-11-13 15:20",
    "title": "“수험표 챙겨 할인 받으세요”…백화점·테마파크, 수험생 고객모시기 본격화",
    "press": "대구일보",
    "url": "https://www.idaegu.com/news/articleView.html?idxno=652092",
@@ -4081,11 +4103,11 @@
    "match": "body",
    "hits": "3",
    "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TM093NV9OMDRsdUlrR1JDdnJ0MWhPeWFTNnFSczY2VlgycW1ZUC0xZk1vZkY4Wi0yYWNhOFFnZFEwcGhZRVFPYk01Z0NSdzR3cHdTOUlObTVCOWREV0RaVUF2U1psaURs?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "새 시설·이벤트·할인"
   },
   {
-   "published_at": "2025-11-09 17:00",
+   "published_at": "2025-11-09 13:36",
    "title": "“투어스 도훈이 내 눈앞에”…269만원짜리 갤럭시 XR 써보니 [체험기]",
    "press": "매일경제",
    "url": "https://www.mk.co.kr/news/business/11463263",
@@ -4094,11 +4116,11 @@
    "match": "body",
    "hits": "2",
    "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XMEFpejNNZU45QmQ4dFZhQzlkcWRTN1o1TlU4RGxDUk9fa08xSDBtcHM4QnlqZTROM1ZUOEktNTlxMnZaZnNaUDR5aEZkWVVFLVpOM0N3?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "단체 나들이·체험"
   },
   {
-   "published_at": "2025-11-08 17:00",
+   "published_at": "2025-11-08 07:00",
    "title": "[이번주뭘살까] 백화점 새 브랜드·팝업 잇따라…마트는 대규모 할인전",
    "press": "연합뉴스",
    "url": "https://www.yna.co.kr/view/AKR20251107053400030",
@@ -4107,11 +4129,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpZkJacldBZjJPTTRfWkpzaVZNQnBZWXQzR0RGUUg5dHRvd3VxYmZseDBRN3MydklsQkJpNU1KX1Z0UjlQbkVIcW82Y3htdUtYc2JQUHdCbVdOWTDSAWBBVV95cUxQcEF2X2tUNTVFOFJhVWdOMTB4eGlIUWozV0pIQ0Q3U0FYOVZTSUdIOW9mRnhEaXVodmpaTVQySnBaV1dDT1FKTVhpN3VRREVXWG9kS0E5SFdEV3RveU1Lbms?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "새 시설·이벤트·할인"
   },
   {
-   "published_at": "2025-11-05 17:00",
+   "published_at": "2025-11-05 11:13",
    "title": "[APEC 이후 경주가 달라진다] 2. 경주보문관광단지",
    "press": "대구일보",
    "url": "https://www.idaegu.com/news/articleView.html?idxno=651588",
@@ -4120,11 +4142,11 @@
    "match": "body",
    "hits": "3",
    "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBQWZtaW5BVnZVN2MzVDlPbHBPVVFpOTVMd0JUSUhUeEtZTmFQYmFKM3BEQlI5enFhVWRyLUdidGtpbzZENEJVMmVpZ2NNZkZENHlNbXNWckU1ZktRRFFVUHI3S1ZxVENL?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-11-04 17:00",
+   "published_at": "2025-11-04 10:58",
    "title": "“세계 최초의 한류는 신라” 경북일보 기자의 APEC 취재 후기",
    "press": "미디어오늘",
    "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=329866",
@@ -4133,11 +4155,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hM0VPSi1SMEE1SV9Nc0Y4aUh0MmtweDJjZnpxWnRyQWlRYjFhRG9mZXByNEdpNU5JNmI4aDhrbERfZDhFVFdPNnlsZDk5ek1qaWVXYTR6dXFVOEJDTGI1V1Jnd1U1NktYcTNQbGNBZnU?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-11-02 16:00",
+   "published_at": "2025-11-02 09:07",
    "title": "APEC으로 확 달라진 경주 보문단지, 재도약 꿈꾼다",
    "press": "연합뉴스",
    "url": "https://www.yna.co.kr/view/AKR20251101041200053",
@@ -4146,24 +4168,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82WF9wc3REV3R5czdKYWZIc2tWVEJFQnNDSm01UklBUDlsNjR0MHgxc01Vdi1kby13TlIwRmUwb3J4T1E2alhfa3VwRmNGT0pjYktoNkxCOTVMdHPSAWBBVV95cUxOUnhwVV9XU1ZVYm1wLUg4MmN1d1F0OHFMT1FEbXVwNkwzdlpCNGMtdGtJcXI1aVVCWjFMT3M1b1ZHcnVBMFlmR3NkRlpOS3ZTYzA3cC1fSmU3V0NKOXE2d0Y?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-10-31 16:00",
-   "title": "트럼프 묵은 힐튼 객실 가보니…'백악관 상황실'도 차려졌다",
-   "press": "연합뉴스",
-   "url": "https://www.yna.co.kr/view/AKR20251031080300053",
-   "source": "google",
-   "collected_at": "2026-12-19 10:33",
-   "match": "body",
-   "hits": "1",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1ZXJhMmdTNXhCSGVqRkMyOU5BWXVzMHhRdXZ6LTRQZXlvWnlpazVzWkFPMXdhTXNLT1h6T0sza2ctZDJIWFlUWXU4NDhPc2NZVHhrQTZ2STRGS3PSAWBBVV95cUxQQ09WXzM4LVFwX3U0SzhNVW5UR1c3MkRkbDdONnNqcDVNX1dEMHFhYi13V1RudjhhMWxQLWJmaUMzUXB4UXZyc21rc1Y5WnNqMUFMVElBOF9fdGlPdHpzQjM?oc=5",
-   "time_src": "",
-   "topic": "기타"
-  },
-  {
-   "published_at": "2025-10-31 16:00",
+   "published_at": "2025-10-31 12:22",
    "title": "세계인 사로잡은 경주, 3색 매력",
    "press": "톱클래스",
    "url": "http://topclass.chosun.com/news/articleView.html?idxno=35473",
@@ -4172,11 +4181,24 @@
    "match": "body",
    "hits": "2",
    "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xRHN4dmlwTnd1eTBfTmxzQWdUN0JTQ1dsOXNPZmE3Ums4aThwZ3IwdWRQT2ZqSlNmZ29UTlhHME1hcHNtWi1XQ3BmV1kyUm0tUTlxN3N0bFRlUXpSaXhuZ2RJN21Gd1RNbWE5S9IBcEFVX3lxTE1PWFNGY1BCSHE2QXJxS1hTNnNYQ3lMbWFKS2o2bXNXZzFzaTVHcHdqQnZUX2tOTUpiSjdfN2FiZ0VKYTZQeTdvTmlGdzlyRG5Hek9jRVNCdEtVdkx2a001UUZ5aUdfZkJfcU9fUlZJbjA?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-10-30 16:00",
+   "published_at": "2025-10-31 12:09",
+   "title": "트럼프 묵은 힐튼 객실 가보니…'백악관 상황실'도 차려졌다",
+   "press": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20251031080300053",
+   "source": "google",
+   "collected_at": "2026-12-19 10:33",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1ZXJhMmdTNXhCSGVqRkMyOU5BWXVzMHhRdXZ6LTRQZXlvWnlpazVzWkFPMXdhTXNLT1h6T0sza2ctZDJIWFlUWXU4NDhPc2NZVHhrQTZ2STRGS3PSAWBBVV95cUxQQ09WXzM4LVFwX3U0SzhNVW5UR1c3MkRkbDdONnNqcDVNX1dEMHFhYi13V1RudjhhMWxQLWJmaUMzUXB4UXZyc21rc1Y5WnNqMUFMVElBOF9fdGlPdHpzQjM?oc=5",
+   "time_src": "page",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2025-10-30 20:09",
    "title": "삼엄한 보문단지 하늘에 '두두두'… 美대통령 전용헬기 '마린원' 떴다",
    "press": "머니투데이",
    "url": "https://www.mt.co.kr/politics/2025/10/30/2025102920050194490",
@@ -4185,37 +4207,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tNkhtcVNrcUx4bGhKOFo5ZlZIV1JrN0o5Wk05RmVxNGlTOC1WZFlKanlZSWg1Y3RfMTFNMUdRaWNvV1ctazJ2a3EwNGFCRDJKUjZEdjU2R3lDdWpfcW00M0k0Z1NPR2VqTlFyVdIBckFVX3lxTE9VNlRKOGQ3emFRR1lZZERDeTRfRWxEdVZfUWdrVkZlZUZHVS1PMkdqOVdnRFA3QVlwREhwaEhsa1VwUExwYnhGa2VqQ3lrRE92NWhnalhDYWJkNHlTaWplNWk3bzNRaGZZWUpxVWlXcHlPUQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-10-30 16:00",
-   "title": "가을 나들이 명소 푸드 서비스 강화… “국립중앙박물관 카페 디저트 신메뉴 출시”",
-   "press": "CJ 뉴스룸",
-   "url": "https://cjnews.cj.net/%EA%B0%80%EC%9D%84-%EB%82%98%EB%93%A4%EC%9D%B4-%EB%AA%85%EC%86%8C-%ED%91%B8%EB%93%9C-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%95%ED%99%94-%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC/",
-   "source": "google",
-   "collected_at": "2026-12-19 10:33",
-   "match": "body",
-   "hits": "7",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPSTFCU19OUHRDRndPMEdZa2xWSmQzZ0pKVjUxR3dCbmpZQ3BXLUhpUjJyY05PbzNPXzUyNFZuUm5jYk9HUnFMYVZ1R05TaTlGWUpXZ1hKaFJ3MVRJMUhlS09VYWR0NTZObU1HdXBMdlFNYWNydENBa0NtZUdad3FjNjl0eFYzX2hYWlJTc0hQVGxVSlJpSDNUUjZmbWlLTXRTeWktZWp1cGl6MUJpMk82M1h4aGtnNGswOVdWUFUwd3dfUk0zVXg2S05tTDZoczJIcTZYeWk2RDBvOVBvbGZsTzZuc2I2eVFTdjNCbnVJMUZ6TWJPQVFaLUMwRFdrd1dGUEdJdy1MMUZxcldQMTdmMWRCUU1CQ0dQaTFUTUJNeDRkZko1U3VRV2xGUG1MdXhfWDJj?oc=5",
-   "time_src": "",
-   "topic": "단체 나들이·체험"
-  },
-  {
-   "published_at": "2025-10-30 16:00",
-   "title": "‘APEC 효과’ 외국인 관광객, 부산∙경주 고속버스 예약 185% 증가",
-   "press": "경향신문",
-   "url": "https://www.khan.co.kr/article/202510301104001",
-   "source": "google",
-   "collected_at": "2026-12-19 10:33",
-   "match": "body",
-   "hits": "1",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85bDlYSEZfYlZZMC1DeGptV2JlNjE5dTJ5TGs2Z25jeEt5RHdkNHdFVnUxOXA2V0hPbUpkd2RwOHItOEJWcEhiNENsa19rWnZsRGRPUFAwZURBZw?oc=5",
-   "time_src": "",
-   "topic": "관광·업계 동향"
-  },
-  {
-   "published_at": "2025-10-30 16:00",
+   "published_at": "2025-10-30 11:28",
    "title": "\"관광객이 사라졌어요\" 경주 시내 텅텅…매출 반토막 '비명' [APEC 2025]",
    "press": "한국경제",
    "url": "https://www.hankyung.com/article/202510302485i",
@@ -4224,24 +4220,37 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxMVZaOXBta0ZXWGZwZEJaT0NyamhPNzdReTkxRjBaVjg1NGR1MDNNRnU2d1JWQWlYeXBvZzNNQl9MdzV2OFdqNUlpZGxIejJDbDlERWtVRUVLUQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-10-28 16:00",
-   "title": "한국관광공사, 시간․자연․체험을 담은 경주의 ‘3색(色) 매력’ 추천",
-   "press": "퍼블릭뉴스통신",
-   "url": "http://www.ttlnews.com/news/articleView.html?idxno=3042514",
+   "published_at": "2025-10-30 11:04",
+   "title": "‘APEC 효과’ 외국인 관광객, 부산∙경주 고속버스 예약 185% 증가",
+   "press": "경향신문",
+   "url": "https://www.khan.co.kr/article/202510301104001",
+   "source": "google",
+   "collected_at": "2026-12-19 10:33",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85bDlYSEZfYlZZMC1DeGptV2JlNjE5dTJ5TGs2Z25jeEt5RHdkNHdFVnUxOXA2V0hPbUpkd2RwOHItOEJWcEhiNENsa19rWnZsRGRPUFAwZURBZw?oc=5",
+   "time_src": "page",
+   "topic": "관광·업계 동향"
+  },
+  {
+   "published_at": "2025-10-30 10:55",
+   "title": "가을 나들이 명소 푸드 서비스 강화… “국립중앙박물관 카페 디저트 신메뉴 출시”",
+   "press": "CJ 뉴스룸",
+   "url": "https://cjnews.cj.net/%EA%B0%80%EC%9D%84-%EB%82%98%EB%93%A4%EC%9D%B4-%EB%AA%85%EC%86%8C-%ED%91%B8%EB%93%9C-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%95%ED%99%94-%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC/",
    "source": "google",
    "collected_at": "2026-12-19 10:33",
    "match": "body",
    "hits": "7",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZUy01VnZ0VUlBLUEyVk02TWVHTkk5TEtvYUhsX3ROWFZaOTVSeVVRdnVJNXlXOXVhemlQNDAyOHBnd0JBNGFQVUd0QnEwQ0ZJZ3RNWTF5a2ZrbkhobnZfeXVjTFRmVWlQamc?oc=5",
-   "time_src": "",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPSTFCU19OUHRDRndPMEdZa2xWSmQzZ0pKVjUxR3dCbmpZQ3BXLUhpUjJyY05PbzNPXzUyNFZuUm5jYk9HUnFMYVZ1R05TaTlGWUpXZ1hKaFJ3MVRJMUhlS09VYWR0NTZObU1HdXBMdlFNYWNydENBa0NtZUdad3FjNjl0eFYzX2hYWlJTc0hQVGxVSlJpSDNUUjZmbWlLTXRTeWktZWp1cGl6MUJpMk82M1h4aGtnNGswOVdWUFUwd3dfUk0zVXg2S05tTDZoczJIcTZYeWk2RDBvOVBvbGZsTzZuc2I2eVFTdjNCbnVJMUZ6TWJPQVFaLUMwRFdrd1dGUEdJdy1MMUZxcldQMTdmMWRCUU1CQ0dQaTFUTUJNeDRkZko1U3VRV2xGUG1MdXhfWDJj?oc=5",
+   "time_src": "page",
    "topic": "단체 나들이·체험"
   },
   {
-   "published_at": "2025-10-28 16:00",
+   "published_at": "2025-10-28 14:32",
    "title": "[현장에서·경주 APEC] ‘경주는 지금 첨단 교통 시대’… 운전대 없는 자율주행 셔틀버스 직접 타보니",
    "press": "대구일보",
    "url": "https://www.idaegu.com/news/articleView.html?idxno=651052",
@@ -4250,11 +4259,24 @@
    "match": "body",
    "hits": "3",
    "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrZC1BcGdFSVE1ZWlpNjhPeHp0Mk1KZDRPajhTeWZLcUNUaDNoVWpONDg2N1Zrc25nQnVzeVFETjJENmZYUWxGaXZyb1VXNkVNenRqUVdWSDhvREI0VWJGc0QzTzdKYktk?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-10-28 16:00",
+   "published_at": "2025-10-28 11:31",
+   "title": "한국관광공사, 시간․자연․체험을 담은 경주의 ‘3색(色) 매력’ 추천",
+   "press": "퍼블릭뉴스통신",
+   "url": "http://www.ttlnews.com/news/articleView.html?idxno=3042514",
+   "source": "google",
+   "collected_at": "2026-12-19 10:33",
+   "match": "body",
+   "hits": "7",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZUy01VnZ0VUlBLUEyVk02TWVHTkk5TEtvYUhsX3ROWFZaOTVSeVVRdnVJNXlXOXVhemlQNDAyOHBnd0JBNGFQVUd0QnEwQ0ZJZ3RNWTF5a2ZrbkhobnZfeXVjTFRmVWlQamc?oc=5",
+   "time_src": "page",
+   "topic": "단체 나들이·체험"
+  },
+  {
+   "published_at": "2025-10-28 09:17",
    "title": "[경주APEC] 천년의 시간을 간직한 도시…3색 매력을 맛볼 여행지는",
    "press": "연합뉴스",
    "url": "https://www.yna.co.kr/view/AKR20251028035000030",
@@ -4263,11 +4285,11 @@
    "match": "body",
    "hits": "3",
    "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50bHhMX1A4a3liMnhfQXZWLXlTYlU1YVlmMzlWTGlucjcyaXdKLUo1VkhGZktqOGlFUzhRQ3B2a2NFN0U1MVBhSkNCZDdpcGJHZDROSTZOYW5GQXfSAWBBVV95cUxNX3NJVVlHVEdVeV9LOExXNEJvaTRsXzRrZ2ZBcjYyQWxUSjlYVk45TFlpVVppSVdzQXFCb1FYWFFRbnFCZ3VJQm9LREFJVUNheXRMS0VMb3dHOHhqTWhjaXE?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-10-23 16:00",
+   "published_at": "2025-10-23 09:00",
    "title": "요즘 MZ들은 여기로 간다! 놓치면 후회할 ‘경주 여행 핵심 코스 4곳’",
    "press": "여행픽",
    "url": "https://www.thetrippick.com/news/articleView.html?idxno=1590",
@@ -4276,37 +4298,11 @@
    "match": "body",
    "hits": "5",
    "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lWGhmWnd2RTFVdWlhSHFxU1ROdm5Zc201bnRyTXpGUnZZcl9mdWRVM3BSc3ZIdDZvcDZmYTRsR0tfNzlqY0Y1cFFWcVVnOWVEaVRublB3a3RnclhBQmNhbDJqZkNwa0Q0bGMtdg?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-10-22 16:00",
-   "title": "한국형 자율주행 셔틀, 경주서 APEC 손님 맞이한다",
-   "press": "매일신문",
-   "url": "https://www.imaeil.com/page/view/2025102208484939886",
-   "source": "google",
-   "collected_at": "2026-12-19 10:33",
-   "match": "body",
-   "hits": "3",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1odG1xTkh6QmhvQ1g3ZXNJY2VhN0ZMbHoyRDZWUTFmMXVNM2dfclZXRjZ4YkV3RW1lc1VWR0FSTm5PZ1d1MzVFMEFGYWxSeEZidmh0c05BUmc3NTFlLUtKOWx3?oc=5",
-   "time_src": "",
-   "topic": "관광·업계 동향"
-  },
-  {
-   "published_at": "2025-10-22 16:00",
-   "title": "대전환 맞은 경주 보문관광단지",
-   "press": "글로벌경제신문",
-   "url": "https://www.getnews.co.kr/news/curationView.html?idxno=845413",
-   "source": "google",
-   "collected_at": "2026-12-19 10:33",
-   "match": "body",
-   "hits": "2",
-   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CQ2RDVUhoSmtOd0J0Uk5sM0k0X1RKem1YUERBMXg2NkJhMnNodThmVjFPRHFGRXZNcUIwUDFQa2dWa0JoQXVlZjBWRkxVbnJwRTVua1BZLVRJUXB3X1p5R1lFMFVtTUM1MGluTmVB?oc=5",
-   "time_src": "",
-   "topic": "관광·업계 동향"
-  },
-  {
-   "published_at": "2025-10-22 16:00",
+   "published_at": "2025-10-22 15:32",
    "title": "APEC 경주 보문단지 누비는 ‘자율주행 순환버스’ 타보니",
    "press": "한겨레",
    "url": "https://www.hani.co.kr/arti/area/yeongnam/1224805.html",
@@ -4315,11 +4311,37 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVaHJDckJ5UmJfb2pLbXpOWUFsbWxFYmY4ejRSN3p4S21NaThkRi1Rc09WV1hneTdmV1g2QjRFS1Nqa2JVQmMzeGxOUkZpRFlrcC1tQTQ2SGJfR1Y2N1JtRFZOVlM?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-10-21 16:00",
+   "published_at": "2025-10-22 11:00",
+   "title": "한국형 자율주행 셔틀, 경주서 APEC 손님 맞이한다",
+   "press": "매일신문",
+   "url": "https://www.imaeil.com/page/view/2025102208484939886",
+   "source": "google",
+   "collected_at": "2026-12-19 10:33",
+   "match": "body",
+   "hits": "3",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1odG1xTkh6QmhvQ1g3ZXNJY2VhN0ZMbHoyRDZWUTFmMXVNM2dfclZXRjZ4YkV3RW1lc1VWR0FSTm5PZ1d1MzVFMEFGYWxSeEZidmh0c05BUmc3NTFlLUtKOWx3?oc=5",
+   "time_src": "page",
+   "topic": "관광·업계 동향"
+  },
+  {
+   "published_at": "2025-10-22 06:20",
+   "title": "대전환 맞은 경주 보문관광단지",
+   "press": "글로벌경제신문",
+   "url": "https://www.getnews.co.kr/news/curationView.html?idxno=845413",
+   "source": "google",
+   "collected_at": "2026-12-19 10:33",
+   "match": "body",
+   "hits": "2",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CQ2RDVUhoSmtOd0J0Uk5sM0k0X1RKem1YUERBMXg2NkJhMnNodThmVjFPRHFGRXZNcUIwUDFQa2dWa0JoQXVlZjBWRkxVbnJwRTVua1BZLVRJUXB3X1p5R1lFMFVtTUM1MGluTmVB?oc=5",
+   "time_src": "page",
+   "topic": "관광·업계 동향"
+  },
+  {
+   "published_at": "2025-10-21 16:22",
    "title": "보문관광단지, APEC 계기로 ‘체험·야간·미디어 복합 관광지’ 변신…50주년 대전환",
    "press": "경북일보",
    "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4054584",
@@ -4328,37 +4350,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YTkl2LURrcE1zdVAtVnNXcHNQS1Qwd1hhdHhKcE5aSE5PODBCanhTdVYtQ1JkeUprYWR3aFFuU3hVS1JudWxmeTBOLTVHWGdUNUh2YWl6enJmNTFMdGNqbC1iQlAzcFh3WWc0MWtBaw?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "단체 나들이·체험"
   },
   {
-   "published_at": "2025-10-21 16:00",
-   "title": "경주 보문단지, APEC 정상회의 맞아 글로벌 관광단지 변신 본격화",
-   "press": "경북브리핑뉴스",
-   "url": "http://www.kbbn.co.kr/news/articleView.html?idxno=13322",
-   "source": "google",
-   "collected_at": "2026-12-19 10:33",
-   "match": "body",
-   "hits": "3",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKNUMxVDZyUmdyX2lUZVRGZ2lUT0RhTVQwbXZrdUw0OVlnX3ZpNEsyQ3MxejI4eno0Tnlic21XV0h5MzdFYVUtVDI2Y0pXWEgzS2tjMTMxQU55anFkTGNjYjdySEJWUdIBakFVX3lxTE1INGhkaUxCU2FzQTl0REtwVHd4VXVucmVHcGhCQVdVaUJvc180MHJRQ05KYTE2YTBMVnR3ZGFZbGtPR3hXMHJVdWp6Mlo2T1hJaU9udlh5cndxckRScElQcFM0ZXlmQno1ZlE?oc=5",
-   "time_src": "",
-   "topic": "관광·업계 동향"
-  },
-  {
-   "published_at": "2025-10-21 16:00",
-   "title": "경북문화관광공사, 보문관광단지에 신규 콘텐츠 도입 속도",
-   "press": "매일일보",
-   "url": "https://www.m-i.kr/news/articleView.html?idxno=1293486",
-   "source": "google",
-   "collected_at": "2026-12-19 10:33",
-   "match": "body",
-   "hits": "1",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMSlAydVZYVFMtdmVzQWh1X0FoeVp2Zm00U0RKUDRIYkdST0dMU3k1TnEwRGpiVWVRZ1d1OUNTcUlnSU1BZTRDZWVDUzR2NVFSMVVtcmd2VVRsZUMwTTRWZmV5VjU?oc=5",
-   "time_src": "",
-   "topic": "새 시설·이벤트·할인"
-  },
-  {
-   "published_at": "2025-10-20 16:00",
+   "published_at": "2025-10-21 14:36",
    "title": "\"손님맞이 준비끝\"…APEC 정상회의 개최 앞둔 경주는 지금",
    "press": "중앙일보",
    "url": "https://www.joongang.co.kr/article/25375479",
@@ -4367,11 +4363,37 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55VURfMmN5enZXY2drTXVTQ01TV2lNb251OTRlUnh3RDEzb213N2Rtc1o1NXFuUktPUnpZbmV6Qm9DaXdXR0thU1U5THAyemtwUVl3cV9R?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-10-16 16:00",
+   "published_at": "2025-10-21 12:56",
+   "title": "경북문화관광공사, 보문관광단지에 신규 콘텐츠 도입 속도",
+   "press": "매일일보",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=1293486",
+   "source": "google",
+   "collected_at": "2026-12-19 10:33",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMSlAydVZYVFMtdmVzQWh1X0FoeVp2Zm00U0RKUDRIYkdST0dMU3k1TnEwRGpiVWVRZ1d1OUNTcUlnSU1BZTRDZWVDUzR2NVFSMVVtcmd2VVRsZUMwTTRWZmV5VjU?oc=5",
+   "time_src": "page",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2025-10-21 10:21",
+   "title": "경주 보문단지, APEC 정상회의 맞아 글로벌 관광단지 변신 본격화",
+   "press": "경북브리핑뉴스",
+   "url": "http://www.kbbn.co.kr/news/articleView.html?idxno=13322",
+   "source": "google",
+   "collected_at": "2026-12-19 10:33",
+   "match": "body",
+   "hits": "3",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKNUMxVDZyUmdyX2lUZVRGZ2lUT0RhTVQwbXZrdUw0OVlnX3ZpNEsyQ3MxejI4eno0Tnlic21XV0h5MzdFYVUtVDI2Y0pXWEgzS2tjMTMxQU55anFkTGNjYjdySEJWUdIBakFVX3lxTE1INGhkaUxCU2FzQTl0REtwVHd4VXVucmVHcGhCQVdVaUJvc180MHJRQ05KYTE2YTBMVnR3ZGFZbGtPR3hXMHJVdWp6Mlo2T1hJaU9udlh5cndxckRScElQcFM0ZXlmQno1ZlE?oc=5",
+   "time_src": "page",
+   "topic": "관광·업계 동향"
+  },
+  {
+   "published_at": "2025-10-16 18:25",
    "title": "청주오송솔미초, 역사와 문화 속으로 떠난 특별한 수학여행",
    "press": "청주일보",
    "url": "https://www.cj-ilbo.com/news/articleView.html?idxno=1162225",
@@ -4380,11 +4402,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1neG0tYTVnWjJ6RERkREgwU2NQdDB1WXR2Rl9ISHJ5VUpJSmNSalFNTDVFeGRKVFNMamxwakg0R1NyRmdQOUFNN2J4b09PTDNPSGtfNE9PQ0tEQWloRzlZTVNFVzBzTm9aaTg0?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "단체 나들이·체험"
   },
   {
-   "published_at": "2025-10-14 16:00",
+   "published_at": "2025-10-14 11:42",
    "title": "제주서 360도 하늘그네 타다 중요부위 찔려 ‘피 철철’…바지 빨간색 변해",
    "press": "헤럴드경제",
    "url": "https://biz.heraldcorp.com/article/10593007",
@@ -4393,11 +4415,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMOGlMRTBOLW83YndjYlV4VkNPbTk0eWY5NEE2cHh0UnBJNm1TZ2JTM045NXpOSm5GcHM3elFzRWxJSm84TXc4aXpKandxSjVZVFhVa1lR?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "기타"
   },
   {
-   "published_at": "2025-10-13 16:00",
+   "published_at": "2025-10-13 07:01",
    "title": "[인터뷰] APEC 지킴이 오부명 경북경찰청장 \"품격 있는 K-치안 보여줄 것\"",
    "press": "연합뉴스",
    "url": "https://www.yna.co.kr/view/AKR20251001144400053",
@@ -4406,11 +4428,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TOGxJcGItRUlTa1R1V0o5Tnk5bUpFVkQ4S2lOUl9zMWgwampCOG9EbDVHMGN3Z05UTTFLdEsxbjhxcUlhUlVPUHhOay1rZHpOOGhMbU0zdTRFNGPSAWBBVV95cUxOVVpNYWdpUFptYy1BTU9nV2t2NFZfOERsc0l4enFIWWthbmJjRnFCellpRmcyUUVBMU1oU2s4UV9mRnN4ZmpUSmVkR0g4aGx1YnhGQ2NSTEd0eGRmeWc4T2E?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "사고·안전"
   },
   {
-   "published_at": "2025-10-12 16:00",
+   "published_at": "2025-10-12 06:00",
    "title": "경주 APEC, 제2의 새만금 잼버리 사태는 없다",
    "press": "주간조선",
    "url": "https://weekly.chosun.com/news/articleView.html?idxno=45148",
@@ -4419,11 +4441,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TV1kycWtmMXVVZHlBcDNZek4wcEwzZWJOMFQtV1dUc2kybEFaVGcwWFNHdzBtSGtzOGdYV2RIa2gtakd3eWhnVlhzRWZQcmNZQTU2NGFKbnpFTGJfajFySXRUa0JYZkMwamtv?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-10-11 16:00",
+   "published_at": "2025-10-11 16:33",
    "title": "추석 경주월드 방문후기",
    "press": "판다랭크",
    "url": "https://pandarank.net/contents/68ea085a77be0ef5c2a8de68",
@@ -4432,11 +4454,11 @@
    "match": "title",
    "hits": "13",
    "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lQlZBYXc5SlZRZUZWZVNxTU5ibFBTQ3V2RlVmaDNSWnRzemtSM2tZVHVXS0RJT2diMERERHgzelNfRDRlcTlSRUYwOThTellLWk9MNFRHREE0Uy01YURiaDR1bTMxQQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-09-19 16:00",
+   "published_at": "2025-09-19 08:24",
    "title": "“2만 원 즉시 할인” 진에어, 가을 국내선 특별 프로모션 실시",
    "press": "엠투데이",
    "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=536582",
@@ -4445,7 +4467,7 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NVlpfaDB3eFFkbVVNOV9LX0NqNzIyUjhBS1BhblBqdjhfRWh3MWY3eFF0NU9WeXEzeS1mR1NaaEY3WDVwZENXM2RWRGR2UW44M0hySWNqUFlBT204TmdJdFNoNHFHUzhzeWxXYlBBdw?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "새 시설·이벤트·할인"
   },
   {
