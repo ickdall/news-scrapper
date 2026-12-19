@@ -374,24 +374,28 @@ def _write_if_changed(path: Path, text: str) -> bool:
     return True
 
 
-def save(rows: list[dict], press_map: dict, stats: dict, pending: list[dict], rejected: dict) -> bool:
+def save(rows: list[dict], press_map: dict, stats: dict, pending: list[dict], rejected: dict,
+         topic_order: list[str] | None = None) -> bool:
     """바뀐 내용이 있을 때만 파일을 쓴다(변화 없으면 커밋도 생기지 않음). 바뀌었으면 True."""
     DATA_DIR.mkdir(exist_ok=True)
     rows.sort(key=lambda r: (r["published_at"], r["title"]), reverse=True)
     items = [{k: r.get(k, "") for k in FIELDS} for r in rows]
-    old_items = None
+    topic_order = topic_order or []
+    old_items = old_topics = None
     if JSON_PATH.exists():
         try:
-            old_items = json.loads(JSON_PATH.read_text(encoding="utf-8")).get("items")
+            old = json.loads(JSON_PATH.read_text(encoding="utf-8"))
+            old_items, old_topics = old.get("items"), old.get("topics")
         except ValueError:
             pass
     changed = False
-    if items != old_items:
+    if items != old_items or topic_order != old_topics:
         with CSV_PATH.open("w", encoding="utf-8-sig", newline="") as f:
             w = csv.DictWriter(f, fieldnames=FIELDS)
             w.writeheader()
             w.writerows(items)
         payload = {"keyword": KEYWORD, "updated_at": stats["at"], "total": len(rows),
+                   "topics": topic_order,  # 대시보드 색 순서(규칙 파일 순서, 기타는 마지막)
                    "last_run": stats, "items": items}
         JSON_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
         changed = True
@@ -722,7 +726,7 @@ def main() -> int:
                   "body_checks": v.checks, "url_resolved": f"{v.resolved}/{v.resolves}"})
     if errors:
         stats["errors"] = errors
-    changed = save(rows, press_map, stats, pending, rejected)
+    changed = save(rows, press_map, stats, pending, rejected, [t for t, _ in topics] + ["기타"])
     print("\n".join(log))
     print(f"✓ 새 기사 {added}건 저장, 본문에 없어 {v.rejected}건 제외, 확인 대기 {len(pending)}건, "
           f"제외 목록으로 {removed}건 삭제 (원문 주소 찾음 {v.resolved}/{v.resolves}건, "
