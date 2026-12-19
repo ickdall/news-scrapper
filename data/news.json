@@ -1,7 +1,7 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-19 16:15",
- "total": 404,
+ "updated_at": "2026-12-19 21:54",
+ "total": 405,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,18 +12,31 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-19 16:15",
+  "at": "2026-12-19 21:54",
   "google": 100,
-  "naver": 3,
-  "time_fixed": 53,
+  "naver": 35,
+  "time_fixed": 49,
   "added": 1,
   "excluded": 0,
-  "no_keyword": 0,
+  "no_keyword": 2,
   "pending": 4,
-  "body_checks": 5,
-  "url_resolved": "1/1"
+  "body_checks": 7,
+  "url_resolved": "0/0"
  },
  "items": [
+  {
+   "published_at": "2026-12-19 17:54",
+   "title": "[걸어서 만나는 우리동네 문화유산] 비담은 왜 명활성에 올랐을까",
+   "press": "영남일보",
+   "url": "https://www.yeongnam.com/web/view.php?key=20261219024517624",
+   "source": "naver",
+   "collected_at": "2026-12-19 21:54",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
   {
    "published_at": "2026-12-15 19:02",
    "title": "현대모비스, 다문화리틀야구단 '울산SWINGS'에 사업비 200만원 전달",
@@ -4471,7 +4484,7 @@
    "topic": "새 시설·이벤트·할인"
   },
   {
-   "published_at": "2025-09-12 16:00",
+   "published_at": "2025-09-12 16:06",
    "title": "'건강미' 유이, 휴식도 밖에서…\"경주월드 도장깨기 완료!\" [★해시태그]",
    "press": "엑스포츠뉴스",
    "url": "https://www.xportsnews.com/article/2052533",
@@ -4480,11 +4493,11 @@
    "match": "title",
    "hits": "8",
    "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54VGZjcHFFZkxhZ1pQUURVb2JGYm5zb0Y4Z2VzeDNWMlNNV3VtQ3RIWl80eF9qa25zWm53Y2tlRTlGMXIwOFBTTVl2X0Q4WjZENnFqdQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "연예·화제"
   },
   {
-   "published_at": "2025-09-08 16:00",
+   "published_at": "2025-09-08 17:52",
    "title": "제주시동백주간활동센터, 도외나들이 “동백테마기행 보GO 즐기GO” 진행",
    "press": "제주사회복지신문",
    "url": "https://www.jejubokjinews.com/news/articleView.html?idxno=13959",
@@ -4493,11 +4506,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ORWtZbHUzZVRTcVdFTVhvaFhLOWUyclkwY3dneVdNWEpHTzFxcV9QVno4ME83aklYVlpEVGk1ampzaUFWQmJsTk5wUXl5N0FkSmY3SW5tNFNvUU1oODhiUkpmREdYOVhlakR2QnpiQWo?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "단체 나들이·체험"
   },
   {
-   "published_at": "2025-09-04 16:00",
+   "published_at": "2025-09-04 08:00",
    "title": "[imazine] APEC이 기억할 경주, 한류의 원천 ③ 보문단지",
    "press": "연합뉴스",
    "url": "https://www.yna.co.kr/view/AKR20250806104200542",
@@ -4506,11 +4519,11 @@
    "match": "body",
    "hits": "3",
    "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wX2k3SGUwSGx4czVLb1I0UHdLSVRmbVBwd3JRYTFPa0M4YWpIMFJLNDNHbmw1Sjd6aG03bS1Bd1RXTWZyeHhjSWE0cG9EcjUtbHhtbnE1dUFvQXPSAWBBVV95cUxOOC1oNVkwQ05jbmt4Mk0zV2I3WVFNdTVmRnFsVGwySkNsS0hraDAxUmVKdk1OU3NGNFc3UG9SSk5INVdCenAwalc5MnlIQ0J5SFg4V3RRaUx3bmFTR093blQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-08-29 16:00",
+   "published_at": "2025-08-29 00:00",
    "title": "[TF초점] '워크맨' 이준, 입담·열정 합격점…\"잘 뽑았다\" 호평 일색",
    "press": "더팩트",
    "url": "https://news.tf.co.kr/read/entertain/2238430.htm",
@@ -4519,24 +4532,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzTFpPZ08xZ1ZKaGdYN3J1TEs4V1pNNl8tOXUwcGZYN2IzYWIyM0xPajhFc1NlVDNKamtLZDdSN0NKcjBBM25mdzY5MXZnVjNXci10Yk93RXFvUTdL0gFXQVVfeXFMT1piMkZTbG93Y0FaRjQ0b2pBZ0czY0tVcHpqa2FRNWVwOUFFYU9Qa3BoTjFqWWZhWWtHeHZUaXFQU3ljaWNVMXdDSjR0ZkJYVXhGLXZnM0hZ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "연예·화제"
   },
   {
-   "published_at": "2025-08-28 16:00",
-   "title": "유원시설업, 38년 만에 테마파크업으로",
-   "press": "아주경제",
-   "url": "https://www.ajunews.com/view/20250828144801754",
-   "source": "google",
-   "collected_at": "2026-12-19 10:33",
-   "match": "body",
-   "hits": "1",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1reWc3RExYY1pnZzZDX0I1ZzctTm5BY1BkLVkzdzlpX05jRnhGS0E0ZTRaTVBfMmJnV2ZpNjN1Zm1aS3Y4SWh5VzdZWjBqdjZNMHZLVEg0UG5HQdIBWEFVX3lxTE1abGRmQ3ZFdHlOVldCcnozamJfdXdQdzBHV1NZYndHYndacG1venYwVFd1MFVuUzFpV3JneW96cmxEdlNYWEZTQmstZ3ZhdnF4U25rRHJYaGo?oc=5",
-   "time_src": "",
-   "topic": "관광·업계 동향"
-  },
-  {
-   "published_at": "2025-08-28 16:00",
+   "published_at": "2025-08-28 16:17",
    "title": "“유원시설 가자” 뭔소리?...에버랜드·롯데월드 이제야 ‘테마파크’",
    "press": "헤럴드경제",
    "url": "https://biz.heraldcorp.com/article/10564057",
@@ -4545,7 +4545,20 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0ySE00LXFGNzl4aTRJUGRXdUJzT1ZKS2dGSXUtTk1tTjdNdHZfZElpdGFUZ0ZXTHo5T1ZkdG92ZkdZcUJqQS15NDF0dVgtRmhZWUJrektB?oc=5",
-   "time_src": "",
+   "time_src": "page",
+   "topic": "관광·업계 동향"
+  },
+  {
+   "published_at": "2025-08-28 14:53",
+   "title": "유원시설업, 38년 만에 테마파크업으로",
+   "press": "아주경제",
+   "url": "https://www.ajunews.com/view/20250828144801754",
+   "source": "google",
+   "collected_at": "2026-12-19 10:33",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1reWc3RExYY1pnZzZDX0I1ZzctTm5BY1BkLVkzdzlpX05jRnhGS0E0ZTRaTVBfMmJnV2ZpNjN1Zm1aS3Y4SWh5VzdZWjBqdjZNMHZLVEg0UG5HQdIBWEFVX3lxTE1abGRmQ3ZFdHlOVldCcnozamJfdXdQdzBHV1NZYndHYndacG1venYwVFd1MFVuUzFpV3JneW96cmxEdlNYWEZTQmstZ3ZhdnF4U25rRHJYaGo?oc=5",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
@@ -4575,7 +4588,7 @@
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-08-08 16:00",
+   "published_at": "2025-08-08 19:59",
    "title": "\"막상 가보니 너무 좋아요\"…레고랜드 확 달라졌다 '반전'",
    "press": "한국경제",
    "url": "https://www.hankyung.com/article/202508089977i",
@@ -4584,11 +4597,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12WVlJMUtfTVlzNW1rWnZlUDNWWUF5ZXRDZ2RaR0MyMWJFbDZyWGQ2UGlySXB0OVBqQTEtenF6NkhMNVNSMmlfdWw1LVc4dlVoNjBreVdVaGpiQQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "기타"
   },
   {
-   "published_at": "2025-08-05 16:00",
+   "published_at": "2025-08-06 12:00",
    "title": "요즘 Z세대는 롯데월드·에버랜드 말고 여기 간다? 경주 여행 필수 코스 ‘경주월드’의 모든 것 [위클리 히트 ❤️]",
    "press": "뉴닉",
    "url": "https://newneek.co/@gosum_beat/article/34607",
@@ -4597,11 +4610,11 @@
    "match": "title",
    "hits": "22",
    "gnews_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsU2pVbmNqT2lGQTl6NF90aG04N0JfU3FWOE5GVDV3bURtWFBQVTFkdmdWeG9mYU41QzFId3ZzVExKeHhweVF1M1RZTDlIcG1tdWZSZ1FINA?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-08-05 16:00",
+   "published_at": "2025-08-05 05:31",
    "title": "배우 이준, ‘워크맨 시즌3’ 첫 출근 완료! 재치만점 입담X폭발적 열정으로 MC 변신 성공!",
    "press": "스포츠경향",
    "url": "https://sports.khan.co.kr/article/202508050531003",
@@ -4610,24 +4623,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QZW9WbUpITnlaLTlHTWZCRTJnOHM3bmZqN1FsVW1BeldVLXQwRDJ1X1MwRkptOHpvTFBvdG0yZnFYQ3JvdllGandJRnhidmtmdUE0ZDZJNzdmbUVSZXfSAWNBVV95cUxPVFE4clFsRVotUExKM0RqTVIwLXFRRERRTk5GSGVrcHdwVUh3Q0NhT29Ud01sT2RHbXFhY1duWWtqNHNpOHVZQUc3dXRoOVJTdExCMzVndEdWYk1YSEhFanNTWTQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "새 시설·이벤트·할인"
   },
   {
-   "published_at": "2025-08-04 16:00",
-   "title": "이준, 첫 단독 MC 합격점…'워크맨3', 유쾌하게 출근",
-   "press": "디스패치",
-   "url": "https://www.dispatch.co.kr/2329035",
-   "source": "google",
-   "collected_at": "2026-12-19 10:33",
-   "match": "body",
-   "hits": "1",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBSbWVSallxWU9BSDJCT0dLX29kdUhLSVNTRW9CSE9WX0lJRVNreTJLNUhOdjNxUzVEOUVWVEFYVWRmTHJWNy16dVln?oc=5",
-   "time_src": "",
-   "topic": "연예·화제"
-  },
-  {
-   "published_at": "2025-08-04 16:00",
+   "published_at": "2025-08-04 11:12",
    "title": "‘워크맨’ 새 MC 이준, 첫방부터 난리났다…경주월드 알바 뛰다 ‘돌발 행동’ 폭소",
    "press": "조선일보",
    "url": "https://www.chosun.com/entertainments/celebrity/2025/08/04/737DDEXNBCGE3KKKHJQLLSSIXE/",
@@ -4636,11 +4636,24 @@
    "match": "title",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZzNwTWV5ZldjSG9FaXBhek1QWFhCMWdrOU11Q29DdE5TeWNLdmFzdHhiLVM1ZmduYmlueUJ4bHlGdmw4WHFDRWx2TmQ1dE9tNFZZSUI5djYzN3dacDFXalltU0h0QmQ3am1UNUEtUkhmdUFCVmVkZE5Edk5CV1JZVUViYW9xU296SzA4d1Bycw?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "연예·화제"
   },
   {
-   "published_at": "2025-08-04 16:00",
+   "published_at": "2025-08-04 10:40",
+   "title": "이준, 첫 단독 MC 합격점…'워크맨3', 유쾌하게 출근",
+   "press": "디스패치",
+   "url": "https://www.dispatch.co.kr/2329035",
+   "source": "google",
+   "collected_at": "2026-12-19 10:33",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBSbWVSallxWU9BSDJCT0dLX29kdUhLSVNTRW9CSE9WX0lJRVNreTJLNUhOdjNxUzVEOUVWVEFYVWRmTHJWNy16dVln?oc=5",
+   "time_src": "page",
+   "topic": "연예·화제"
+  },
+  {
+   "published_at": "2025-08-04 09:40",
    "title": "‘워크맨’ 2대 MC 이준, 첫 출근부터 열정 폭발",
    "press": "매일경제",
    "url": "https://www.mk.co.kr/news/broadcasting-service/11384447",
@@ -4649,11 +4662,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fTV9pbllvY1kzY3RJeC1TdGUtWGlPRFRneEgwVXlqSEtJcVR1ZHk2NDcyVmtSclF2M1RuTXV0R2ViYjVISnlNei1yb3VoWEtWRGxvTGFsNEVGdjJ0X2ZySjJYc2tHUQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "연예·화제"
   },
   {
-   "published_at": "2025-08-01 16:00",
+   "published_at": "2025-08-01 00:00",
    "title": "[TF초점] '예능 치트키' 이준, 장성규 뒤이어 '워크맨' 장악할까",
    "press": "더팩트",
    "url": "https://news.tf.co.kr/read/entertain/2229741.htm",
@@ -4662,11 +4675,11 @@
    "match": "body",
    "hits": "3",
    "gnews_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XTXhXUEsxbDdCWnRRSlBfVGp1YU5aU2ZaQmdJUDhUbEhReFFMSDJianNsLTloeFY4MFdEajlRc1JJN1p4Zjl3RVczZ3BwdzlLTVBaVnMyUElEejhZ0gFXQVVfeXFMTnRxbjV0NU9KQTNDT2sycnFXdVpmTG1wbEl0Z0NuSExodk1kcHppRDh4bEpaZjktVzY4SFlnSlZmSjkxZkV6TXJzMUVSWTdPa2NaQW9NM2tv?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "연예·화제"
   },
   {
-   "published_at": "2025-07-31 16:00",
+   "published_at": "2025-07-31 08:00",
    "title": "동남아 부럽지 않은 국내 풀빌라 리스트 ②",
    "press": "여성조선",
    "url": "https://woman.chosun.com/news/articleView.html?idxno=122268",
@@ -4675,7 +4688,33 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDRVVNWERMbEdPczNqZWM5Tjk1dU5WbzBzNkt2RGE1cG9fMS1VSUJPNkZMNXhKRGN1OFdzTjhpVm1DYU5HYkJPLWV4d2RHSTZPalNPMjRudGo1TEFPQVBQSmM5bzlMTnpxa0hr0gFuQVVfeXFMT2JTMzNDQWI3X2d0R2pQRVpneUE1ckVNTlEzd080MjQyQndDaGZkZnNQLS1Tb05OT1BzRFdXb0txNEdRMWtBT2dwdEFpd3Q1MGxYNS1UWWtjeW1iQ2ZHd2RXVWlrV0JmNkFlMkJ0N1E?oc=5",
-   "time_src": "",
+   "time_src": "page",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2025-07-30 17:21",
+   "title": "“여름에도 경주로”…자연·문화·레저 어우러진 ‘경주 힐링스팟 20선’ 공개",
+   "press": "스포츠동아",
+   "url": "https://sports.donga.com/region/article/all/20250730/132100294/1",
+   "source": "google",
+   "collected_at": "2026-12-19 10:33",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qSnFpRVQ2QXhMdmV0c21ZdjV6cXpGckV1Y0hIMEhvQlFhU3NQbVBKdkd4MFp0OG84WkZfN1phcnZQRGVrY3dUMnViTmxIYk5ZWFY1cGcwVjhMNXNWa1dzQ0kzZnhJbWlXUHZJeVlNaXhyQQ?oc=5",
+   "time_src": "page",
+   "topic": "관광·업계 동향"
+  },
+  {
+   "published_at": "2025-07-30 16:51",
+   "title": "[기획특집] “여름엔 경북 '경주'로 떠나자”",
+   "press": "신아일보",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=2092103",
+   "source": "google",
+   "collected_at": "2026-12-19 10:33",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CajIxWEx3aENsTS1EVEd4YTY0Tlo5aWpOa1ZhR0g3eGRuSkFiYzR5cmlTWEhzOGllUV9zQklsM2kwMnZMMF83Rm1VTTdWUnhNREhpdEJsYVc4NjhqcldhMVc5TVE1NmpYQUVsbVd2bFM?oc=5",
+   "time_src": "page",
    "topic": "기타"
   },
   {
@@ -4688,11 +4727,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aNThqcEtQaVNyNjVGQldYZ3FjNXJXMlNkdnNQaVBQRlE1a3V0QmduUmFhcVZVbGdheVp3VW9POXlJRnlaYW1PR3R2dHcyeGpJUm9jYlM4dFFYSG9Hd2NaQg?oc=5",
-   "time_src": "",
+   "time_src": "feed",
    "topic": "기타"
   },
   {
-   "published_at": "2025-07-30 16:00",
+   "published_at": "2025-07-30 11:10",
    "title": "경주 아이랑 가볼 만한 곳, 경주월드부터 어린이박물관까지 체험 가득",
    "press": "투어코리아",
    "url": "https://www.tournews21.com/news/articleView.html?idxno=110731",
@@ -4701,37 +4740,11 @@
    "match": "title",
    "hits": "3",
    "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wT1JXdDNwdEk0ZDM0WG1TYjRJbmo2Q3FRa3ZFNWpxZEM2bjJmSk9qdzVtc2xVS25MXzZvYko1ZTNpMFAyV1FxZEd1WWp6U3cxeTNDZUFYTnh3WklfSDkxX2t5d0c0TzhwT0dBVmhB?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "단체 나들이·체험"
   },
   {
-   "published_at": "2025-07-30 16:00",
-   "title": "“여름에도 경주로”…자연·문화·레저 어우러진 ‘경주 힐링스팟 20선’ 공개",
-   "press": "스포츠동아",
-   "url": "https://sports.donga.com/region/article/all/20250730/132100294/1",
-   "source": "google",
-   "collected_at": "2026-12-19 10:33",
-   "match": "body",
-   "hits": "1",
-   "gnews_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qSnFpRVQ2QXhMdmV0c21ZdjV6cXpGckV1Y0hIMEhvQlFhU3NQbVBKdkd4MFp0OG84WkZfN1phcnZQRGVrY3dUMnViTmxIYk5ZWFY1cGcwVjhMNXNWa1dzQ0kzZnhJbWlXUHZJeVlNaXhyQQ?oc=5",
-   "time_src": "",
-   "topic": "관광·업계 동향"
-  },
-  {
-   "published_at": "2025-07-30 16:00",
-   "title": "[기획특집] “여름엔 경북 '경주'로 떠나자”",
-   "press": "신아일보",
-   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=2092103",
-   "source": "google",
-   "collected_at": "2026-12-19 10:33",
-   "match": "body",
-   "hits": "1",
-   "gnews_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CajIxWEx3aENsTS1EVEd4YTY0Tlo5aWpOa1ZhR0g3eGRuSkFiYzR5cmlTWEhzOGllUV9zQklsM2kwMnZMMF83Rm1VTTdWUnhNREhpdEJsYVc4NjhqcldhMVc5TVE1NmpYQUVsbVd2bFM?oc=5",
-   "time_src": "",
-   "topic": "기타"
-  },
-  {
-   "published_at": "2025-07-18 16:00",
+   "published_at": "2025-07-18 06:00",
    "title": "여수 유월드, 7월 20일 롤글라이더 오픈…풍성한 혜택 마련",
    "press": "비건뉴스",
    "url": "https://www.vegannews.co.kr/news/article.html?no=207037",
@@ -4740,11 +4753,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDQ09PZXFIUWNZanpKMlpoaTNac0ZjMThYaUU1RllQUjBMdlZQQlFwczhoUTYxcFA2SVR5M0w4aGJiUExrdllJVnNueVRtd3oxamZmV0tLWkVvdGZLWU1xWVdzN1R2UQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "새 시설·이벤트·할인"
   },
   {
-   "published_at": "2025-07-07 16:00",
+   "published_at": "2025-07-07 09:55",
    "title": "여수 유월드, 최장거리 전동식 롤글라이더 오는 7월 개장",
    "press": "경상일보",
    "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1031323",
@@ -4753,11 +4766,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kUWlQN3NORjQ4WmJpYWdZOGU1UzVxbnlQdTN6ZDdaaXZvUTFpWEZPbENMTWV1ZTVHLVNFaEVSdG9FcFZpYzB1TlNwVl94eHZtZ1NCUU9COXR3a2dORkF1QUM5Q0dYWDVtNHhXQw?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "새 시설·이벤트·할인"
   },
   {
-   "published_at": "2025-06-30 16:00",
+   "published_at": "2025-06-30 10:00",
    "title": "여수 유월드, 전 세계 최장거리 전동식 롤글라이더 7월 개장",
    "press": "데일리시큐",
    "url": "https://www.dailysecu.com/news/articleView.html?idxno=167426",
@@ -4766,11 +4779,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BUzhYMDVDcTRVRlhDUm5nZEFGc2dGSDg1OWFqYnZKVnl3cURXa0JSanpXWllCOGxJRThfT0lrWkV5Q1UyQzNfenBBbzV4ZXZHUTljTWp1dFgwVzBlVWVzcHF4V2x0RUdBVTJlSA?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "새 시설·이벤트·할인"
   },
   {
-   "published_at": "2025-06-26 16:00",
+   "published_at": "2025-06-26 16:13",
    "title": "경주 놀거리 총정리 아이와 함께 즐기는 실내외 체험 명소",
    "press": "톱스타뉴스",
    "url": "https://www.topstarnews.net/news/articleView.html?idxno=15709996",
@@ -4779,11 +4792,11 @@
    "match": "body",
    "hits": "2",
    "gnews_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85bHM1b3Exa2JsRVI3eWZiTGVGcVhxVGs4WUZsTHp2LVEyOVlybjdLVkFLV0dNV0xoMkVoMXhEek9rVUZBQkZULTdEUXNtZnJxTnFkSUROVXpoWTFlMmVlRDhrZHk4Sm5MMHJ0R1lyWExMdw?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "단체 나들이·체험"
   },
   {
-   "published_at": "2025-06-23 16:00",
+   "published_at": "2025-06-23 14:36",
    "title": "울진군중증장애인자립지원센터, 경주월드 나들이",
    "press": "울진투데이",
    "url": "https://www.uljintoday.com/news/articleView.html?idxno=17416",
@@ -4792,11 +4805,11 @@
    "match": "title",
    "hits": "3",
    "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VLXlFZVQ1dUlBdzhpSzBxbExOTUJYdENBTWl5aVZ1b2tWc3lLcThXTFRYMUVvdVl3WVc5RmlvN2pGQUV4bEFqUnpCOGJ5akhsZXU2cG9XTmRtcVJNUW9UVzROS1QyZjRMZm5IWQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "단체 나들이·체험"
   },
   {
-   "published_at": "2025-06-16 16:00",
+   "published_at": "2025-06-16 12:51",
    "title": "영양교육지원청, `미래형 영재캠프`로 창의 두뇌 깨워",
    "press": "매일신문",
    "url": "https://www.imaeil.com/page/view/2025061612500527557",
@@ -4805,11 +4818,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UbmlSWk0wWWFmdXpfTzRKbGtULWliWWxzZF93MXc5cm54X2MzZF9Cdmw5UUZ6SWp3MjRDajZpbFJWN2VaTnF1Y01odjBIREtsamItakQ4NkVKVWZVYnROZkRR?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "단체 나들이·체험"
   },
   {
-   "published_at": "2025-06-05 16:00",
+   "published_at": "2025-06-05 13:24",
    "title": "‘보문개발 허(虛)와 실(實)’ 기사가 주는 교훈은?",
    "press": "경주신문",
    "url": "https://www.gjnews.com/news/view.php?idx=82988",
@@ -4818,11 +4831,11 @@
    "match": "body",
    "hits": "3",
    "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nNVNWRGM1ZWZQdnAxSHUzUGVYRlUxbjEweDNmQ2szcGNBU2RoVDRQQ3NEaDBWWFN6NjdlUHBRLTdjTEFLa1hKOGdZZUluZWNPYlBzQm9iN3l0QQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-05-23 16:00",
+   "published_at": "2025-05-23 09:34",
    "title": "한국관광공사, VK 얼라이언스 특집 프로모션 전개",
    "press": "비즈월드",
    "url": "https://www.bizwnews.com/news/articleView.html?idxno=103580",
@@ -4831,11 +4844,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtejhQQmRnLVBROS1jaVRXakYwSFE1N1FvVGVndW9NMUhkVUtiSE5CSkpRay1seW9LSHBoVU9zWWNvMno3eGFDbWF6RFlzNjdCYjAxN1FuR1duTkkteHV0NjJuaGpmQ0lCNWlj?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "새 시설·이벤트·할인"
   },
   {
-   "published_at": "2025-05-22 16:00",
+   "published_at": "2025-05-22 15:12",
    "title": "지난해 불국사, 대릉원 입장객 수 200만명 돌파",
    "press": "경주신문",
    "url": "https://www.gjnews.com/news/view.php?idx=82883",
@@ -4844,11 +4857,11 @@
    "match": "body",
    "hits": "2",
    "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3cXM1MlNXTlQxT0NrelV1UTdJcExwT3hqNUxPTU9qUnpiNHF6Si1IR3pybXA0b0RGdkQ3X3U5b3NSaUN0eW04WUdCYjcyWWVQNWpDaVlzb2VWQQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "기타"
   },
   {
-   "published_at": "2025-05-16 16:00",
+   "published_at": "2025-05-16 16:10",
    "title": "오픈 전부터 난리난 경주월드의 ‘비밀 병기’... 드라켄만큼 짜릿한 ‘타임 라이더’ 6월 오픈",
    "press": "인사이트",
    "url": "https://www.insight.co.kr/news/503352",
@@ -4857,11 +4870,11 @@
    "match": "title",
    "hits": "9",
    "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQQ2tORVVicklWNVYybWRYZXRJMGR4MHdMVU85cUhuNzBaOGs1QjhzY0xiOEVoZHBWSmhkSFRLT3hGOUVkSDc2UHNjd0Z3UQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "새 시설·이벤트·할인"
   },
   {
-   "published_at": "2025-05-14 16:00",
+   "published_at": "2025-05-14 11:18",
    "title": "경주월드 가볼만한 곳 어린이부터 어른까지 인기",
    "press": "투어코리아",
    "url": "https://www.tournews21.com/news/articleView.html?idxno=101480",
@@ -4870,11 +4883,11 @@
    "match": "title",
    "hits": "10",
    "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kWlpudVZDcDE2ejBsWEtTUUNfZFMzdDBScE04S1VpTjlHWkV5NDNoMTBpU2ZoOHJOZUJpaVhqVDJLcHdESWxFaVUxYl9jVDJaWGd1UDlSSnk1TlN5Rnd0d0FWLWFJTlBDQ2xkbWJ3?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "단체 나들이·체험"
   },
   {
-   "published_at": "2025-05-14 16:00",
+   "published_at": "2025-05-14 07:10",
    "title": "[거버넌스워치] 딱 4억으로 510억 ‘꿀 빤’ 아세아 3세들…중심엔 이훈범 회장",
    "press": "비즈워치",
    "url": "https://news.bizwatch.co.kr/article/governance/2025/05/10/0002",
@@ -4883,11 +4896,11 @@
    "match": "body",
    "hits": "4",
    "gnews_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wVEJBRHpGSlBUZzNUYkhhRkFBRm9PakdsTUdxSXBXYVU5aGotakhDX25nQlRzNmd5M21INHQ4NzVWclc4X0ZteHdaMGVzUEtnZ25xTmR0TWUyVlZOcTc0TWxtWjVSV2V0S1VuZWJrZw?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "기타"
   },
   {
-   "published_at": "2025-05-13 16:00",
+   "published_at": "2025-05-13 07:10",
    "title": "[거버넌스워치] 아세아 3대 세습용 아세아타워의 비밀…‘짜고 친 고스톱’",
    "press": "비즈워치",
    "url": "https://news.bizwatch.co.kr/article/governance/2025/05/10/0001",
@@ -4896,11 +4909,11 @@
    "match": "body",
    "hits": "11",
    "gnews_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMZUdweWJTcUZfVzFZeXJvcmo2MzJYdHotOEdlUW9LQVJoa1A4X1RLRDdzVkctTkUta2hjS0ZidVpEUG1USHFFVjdBQlZ3QzFIV2d6RW9fQjZEN1g4YUVKSU9HTHU3U3k2MElVOXNhOA?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "기타"
   },
   {
-   "published_at": "2025-05-12 16:00",
+   "published_at": "2025-05-12 15:53",
    "title": "경주월드 갔다면, 이 근처도 꼭 들러보세요",
    "press": "투어코리아",
    "url": "https://www.tournews21.com/news/articleView.html?idxno=101177",
@@ -4909,11 +4922,11 @@
    "match": "title",
    "hits": "7",
    "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54eEQwZUo3SUlXTHEyUGZCeE5qR3pfSnNqNDlwc3ctN2xlc1hmUnFmdnFRenUxWGM1ZEktbVB5b2t5ZXh1S2luX1Y1XzFhdEFCNFF3MWIwRW56a0Q5SnBWYzlqQ1JoSDZrYXdGVmp3?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-05-07 16:00",
+   "published_at": "2025-05-07 09:10",
    "title": "한국투자증권, 시간대별 미국주식 투자 패턴 분석 발표 外",
    "press": "리얼캐스트",
    "url": "https://www.rcast.co.kr/news/articleView.html?idxno=27774",
@@ -4922,7 +4935,7 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Z0NOYmdHTFJIRUQtZ3RBSldBV3dGcEt6WkthUS1hSkNQT28xRzlsYUNZT0JkUTVfQWk1UlNYYW4xRkZlXzhFTkdMRHdxM3kzbWo5a281Y2FJVzNDdkoydHZoZmRqVXFh?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "기타"
   },
   {
@@ -4935,11 +4948,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RSjJrRm5pT1NQUTU3Mm1LNmNwQWsyN2NBcDRCNkNCN2cwZ19KWTJteVhLWWQ2TTBuNWJMQmE0YVdkOXlHR0xPT1FpWEp6dDZENXRfUjFjYTVJOWJxN1pRcHUxNWFaQnRXbzVrNFU1YXVxYjQ?oc=5",
-   "time_src": "",
+   "time_src": "feed",
    "topic": "기타"
   },
   {
-   "published_at": "2025-05-02 16:00",
+   "published_at": "2025-05-02 11:15",
    "title": "경주월드 인기 어트랙션과 즐길 거리 정리",
    "press": "폴리뉴스 Polinews",
    "url": "https://www.polinews.co.kr/news/articleView.html?idxno=692144",
@@ -4948,7 +4961,7 @@
    "match": "title",
    "hits": "5",
    "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95ZmhDcEhYbkoxVkZuYXJxX1JqRkR5QmhscFZNV3lUdmVSZmdic1pKU0FoTzBZUGpublZfcnBBeVRmMXo4ZzJmbF9MMl83SF9MRE5qeGxYTjZQcGxSeHVGVV9LbG1xVWVrU3Zta3pB?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "새 시설·이벤트·할인"
   },
   {
@@ -4961,11 +4974,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWloY1JZcXh3bG5pSUpPaXk2XzRnalVabnlrYlprenNCYThDRlU3SVFxdDNnVkEzNjU5ZElZeVNFbUEtemRGXzMxXzBkZFdzM2NSd1pxMG5hR3c4QzZIR2dqQWtUQjM3Q2hvWkxUSWNiQ0RnMjFnN2E1cVpEaE9ORHBCUEwtT3pmR3d2dHJn?oc=5",
-   "time_src": "",
+   "time_src": "feed",
    "topic": "새 시설·이벤트·할인"
   },
   {
-   "published_at": "2025-04-16 16:00",
+   "published_at": "2025-04-16 08:00",
    "title": "“내가 탔던 게 500억이 넘는다고?”…우리가 몰랐던 초고가 놀이기구, 여기 다 있네 [여프라이즈]",
    "press": "매일경제",
    "url": "https://www.mk.co.kr/news/society/11290425",
@@ -4974,7 +4987,7 @@
    "match": "body",
    "hits": "2",
    "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxYUVxcDI3Z1ZfQkJFNTl5OHpIeDRVMGtPb1diN1loajBmRlpOZlBNVW1ZT2VQcUhPNnlELVAwbHV6MDZIQTNYRl9CcDlLYVUxVFBsdw?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
@@ -4987,11 +5000,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3TmlmZ2hMcjBBaXFFWnZicFMzV01MQTFuVDVxeHdtV1QxZEpjN1dCVW5qLU5xYkhBaUc0NzhReG1xRXNRNmlxTEw1bHlLVUptWnV6WWliUU4?oc=5",
-   "time_src": "",
+   "time_src": "feed",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-04-11 16:00",
+   "published_at": "2025-04-11 16:02",
    "title": "경주월드, 스릴과 추억이 함께하는 가족 테마파크",
    "press": "톱스타뉴스",
    "url": "https://www.topstarnews.net/news/articleView.html?idxno=15636145",
@@ -5000,11 +5013,11 @@
    "match": "title",
    "hits": "7",
    "gnews_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55czY2Q0p5NzVXU2JucmEta0xWTmd2VDc1SnVyemtrbm9famJaRWNVLWdYUUZEUFNDbVllRlhuR0gtQkNSU0Z2cTFra0xMZmx4X293LTBUMDJZSEVsZTRxamY3WS01a0Z2NTZEUUJGdUNmdw?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-04-01 16:00",
+   "published_at": "2025-04-01 19:12",
    "title": "경주월드 근처 가볼만한 곳, 왜 이곳들이 인기일까?",
    "press": "투어코리아",
    "url": "https://www.tournews21.com/news/articleView.html?idxno=96946",
@@ -5013,11 +5026,11 @@
    "match": "title",
    "hits": "6",
    "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CNXl2MEpxU19LVGdQQWtSWDVxamFjbXduMkRlMm9faTJzM0ozcFg0NFhmQzdOX0tLeGc5TFFKWDF3T0s5TUhIR0tBYi1vN0cyZ3lHeVJ2S0Z6T2xXUHVXakcwQlJkQURreGxLaw?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-03-28 16:00",
+   "published_at": "2025-03-28 11:55",
    "title": "경주, 왜 수학여행 명소일까? 불국사부터 국화빵까지",
    "press": "투어코리아",
    "url": "https://www.tournews21.com/news/articleView.html?idxno=96423",
@@ -5026,11 +5039,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtM1RuZERqZU5hWHJnQ3JSbjBxRFBtNEVlUk9NYTE5MFZENU5WN2laa19COUhRNWo4bVhnV0RjdmkwbGVlY3ZnNllHakczOUotRXJRMmNoNEJ3WkNRdDB2Wk9CUlROLVROTmtqWQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "단체 나들이·체험"
   },
   {
-   "published_at": "2025-03-20 16:00",
+   "published_at": "2025-03-20 13:30",
    "title": "[거대한 뿌리, 구미] 구미에서 놀자",
    "press": "매일신문",
    "url": "https://www.imaeil.com/page/view/2025031913434649728",
@@ -5039,11 +5052,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1la3B5dWFUbVBFOFVwcU9GdEFfczZ2RHpmWXJRSXN0dXZDX211TzBOYVRZMkwzdHhZSm5zS1FocWFmd0ZWdElXc0MtenFLNGRPVGxtSU9QSVVrc2UwdU9qRjlB?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "기타"
   },
   {
-   "published_at": "2025-03-19 16:00",
+   "published_at": "2025-03-19 15:57",
    "title": "경주 아이와 가볼만한곳, 동물원과 테마파크 추천 명소는?",
    "press": "투어코리아",
    "url": "https://www.tournews21.com/news/articleView.html?idxno=94878",
@@ -5052,11 +5065,11 @@
    "match": "body",
    "hits": "2",
    "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43TWF1dTVjaXd6QndjU2VvRFB1LTdvcUZqaTdNYXZMRXFydFVNNUpIRlduVTkxcFRhVGxEMWc0QmFwbjJRSUM5T0s3WGhScG03X2lscUJobkljRVYyVFJxdUd4RU9FQmxTM3dBRQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-03-17 16:00",
+   "published_at": "2025-03-17 15:47",
    "title": "경주에 대한민국 관광역사 조명, 국립관광역사관 들어선다",
    "press": "대구일보",
    "url": "https://www.idaegu.com/news/articleView.html?idxno=631697",
@@ -5065,11 +5078,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1NUpjV3FGMVduTFB3VjJqMGJabnAyeTJKSFdJeTBoZktVMnV5RWFpbWlUQ3BQZGVKMGZYLWpOdkFfakJmZW5qXzBZTVViRDZLM0pkNTZ6U3Y5N3dtczY3MkhNTWE4Z0o4?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-03-15 16:00",
+   "published_at": "2025-03-16 06:00",
    "title": "경주월드 '드라켄밸리' 팬덤 있다···디즈니랜드 성공서 찾은 비결 [비크닉 영상]",
    "press": "중앙일보",
    "url": "https://www.joongang.co.kr/article/25320877",
@@ -5078,11 +5091,11 @@
    "match": "title",
    "hits": "3",
    "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81VmNoUDlyczY1NUUzbFExbFZsa2dOclhnc2pEbWhUTE14a2tXeFhJeW55cGVsWFpBbTFFRWFieWVxODRUbEFCZUpmc1BUV2ZtNm96TXln?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "연예·화제"
   },
   {
-   "published_at": "2025-03-12 16:00",
+   "published_at": "2025-03-12 18:57",
    "title": "경주월드 주변 즐길거리, 루지부터 자연 속 힐링까지",
    "press": "투어코리아",
    "url": "https://www.tournews21.com/news/articleView.html?idxno=93843",
@@ -5091,11 +5104,11 @@
    "match": "title",
    "hits": "5",
    "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBONmJ6S1ZhUGJIMldQQm0zUU1DVnRYZzBYal9mSHNURTdQMGxsODJkeTRPeXNwWjZCaXpqRHJfS0FqeXc5dl8xSlV3bVJDV0JqTkM0UGRxckQzSjVRUE9pMnRmYm5rWmpYNjgzVw?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "기타"
   },
   {
-   "published_at": "2025-03-11 16:00",
+   "published_at": "2025-03-11 10:19",
    "title": "대전오월드, 국내 최고 수준 테마파크로 변모",
    "press": "굿모닝충청",
    "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=416628",
@@ -5104,11 +5117,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NdzQ5c1dURmtBZFJmNzZwX1IybXhGc252MWljbnQtVmQwTGpnMk5YeU1jS1dEeVdKRlFIR283M1htQ28tT3AxUy1IWjAxdUg2bk1XOHhMY1JJLWhBQmNvSTg2ajBNREktRXBWVk13T2RoUQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-02-26 17:00",
+   "published_at": "2025-02-26 16:41",
    "title": "애경스페셜티, 포항 지역 아동들과 경주 나들이로 사회공헌활동 박차",
    "press": "경북일보",
    "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4032781",
@@ -5117,7 +5130,7 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBteEE1aGJJWWhFUGM1TzBNdDZvbEM3ZjhPWGZZX092c1Q1dVZxOWpHUjlXUWdIY1ZubjFDRE9wYXQtTnEwX1QtZUp6bUhWTGtkWHF3aWVtTUxNY2JrWkdNWnNjRnhodkNTYUpkZVg4QQ?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "기부·사회공헌"
   },
   {
@@ -5130,11 +5143,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpeS1DSzZqN1JKR2lIN3Bkb05VcVMzbmtSalI1Ymd0UGtIM0dxQl9KT1hSbUl3U2kxX1Rpdnc0Y1kwZDNmSlZFall0ZFA4UjRiY1dtSVY2MWk0Zw?oc=5",
-   "time_src": "",
+   "time_src": "feed",
    "topic": "기타"
   },
   {
-   "published_at": "2025-02-21 17:00",
+   "published_at": "2025-02-21 15:35",
    "title": "더케이호텔경주, 경주 여행을 완성하는 최적의 숙소인 이유는?",
    "press": "투어코리아",
    "url": "https://www.tournews21.com/news/articleView.html?idxno=92027",
@@ -5143,11 +5156,11 @@
    "match": "body",
    "hits": "1",
    "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JSmZjWmhNa293YjQzZlhkTEtJcXZwUkprZDA2andhVjZMM1NOLUs0UDdqOGNudWRMUjFYdjBZbXZSWDBDSDdhZ1Zrd0I1M2lRUW1LQ1IzWlJieHd5VDA2WWJBZkZMQUx1Qzd2Yg?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "관광·업계 동향"
   },
   {
-   "published_at": "2025-02-01 17:00",
+   "published_at": "2025-02-01 17:59",
    "title": "'사람인 줄 알았다'...경주 놀이공원서 '리얼돌'과 데이트한 男",
    "press": "주간조선",
    "url": "https://weekly.chosun.com/news/articleView.html?idxno=39714",
@@ -5156,11 +5169,11 @@
    "match": "body",
    "hits": "4",
    "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iUk45V2hKa2hUOEVnWGlxc0NsQTNaLURCMlRQSzgxRXJ0Mkt3dHRyNDJZOWNnblFoNHgyMGRQWWM5d1ZBRkR3YlIxWWhHb2NQTTZod1E3VkNzT2ZkYVVCdlhmMV92QU8tTEE0?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "연예·화제"
   },
   {
-   "published_at": "2025-01-31 17:00",
+   "published_at": "2025-01-31 22:30",
    "title": "리얼돌과 놀이공원 데이트 한 남성...“일본 아닌 우리나라”",
    "press": "뉴스와",
    "url": "https://www.news-wa.com/article/life/issues/2025/01/31/20250131500021",
@@ -5169,33 +5182,7 @@
    "match": "body",
    "hits": "4",
    "gnews_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlODg5MDAwYmFJdUh1dlBac3hWU2dZY1pOc3FEY2VsV0hMS29Sb1NlMkZTeGNNYWZRREZHeUZJN2NlX185akxZWUxTMDhiMThPMnB3SWlCZFU2VTdXdmNTeVlLVE93c0tFOTl0UkFiaE9PcWVxUlUzYg?oc=5",
-   "time_src": "",
-   "topic": "연예·화제"
-  },
-  {
-   "published_at": "2025-01-31 17:00",
-   "title": "경주월드서 ‘리얼돌’과 데이트한 남성... 만족스러운 후기 남겼다",
-   "press": "인사이트",
-   "url": "https://www.insight.co.kr/news/490627",
-   "source": "google",
-   "collected_at": "2026-12-19 10:25",
-   "match": "title",
-   "hits": "5",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uSDVJQVRET2hLcU9BWnVDcDk1TjcxU3ZLMExtRTNpZTBJVEQ3TzZpMkZvODY1S2pYWHFkVzZ0U3IxcS1iSm85NEE5bnI2dw?oc=5",
-   "time_src": "",
-   "topic": "연예·화제"
-  },
-  {
-   "published_at": "2025-01-31 17:00",
-   "title": "“사람인줄 깜짝” 리얼돌 들고 놀이공원 간 민폐男 ‘논란’",
-   "press": "헤럴드경제",
-   "url": "https://biz.heraldcorp.com/article/10409178",
-   "source": "google",
-   "collected_at": "2026-12-19 10:33",
-   "match": "body",
-   "hits": "3",
-   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VTlJXSS1qNHZKbWpBYnB1TWZ1UWxNaHJndVNWU3M3LTMxSkE5aWZhOVJfdmkyTGhOMGs1VlJEMTJSaTVQbTJEVU1ObzFlT1FOeUtoYTR3?oc=5",
-   "time_src": "",
+   "time_src": "page",
    "topic": "연예·화제"
   },
   {
@@ -5222,6 +5209,32 @@
    "hits": "3",
    "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mdE13LURBUTBtNmFTRmNlZ1JSUnVFZGlBX3U0aGRKdThzN09qQ3VkLWhiXzM0WjlZcjRqdS13ZzZPRkZwUEd2UHl5eHRreVJzaW9yampHeUtzeU5fYVlUMdIBeEFVX3lxTE4weHZoMXVvVmNxeUVtUkozYW4xNVhwYkRGMkp5ZHBhQkRRN1A2VkRYU01vZTJURzIweDMzeDVkLWRRTkd6dzFid1ZZY0h3VFNlUVdYOEx0cnpiaDZlOV9fZFZoUmtOZEZWWXhudVpZSXJZM2hidnNDRA?oc=5",
    "time_src": "",
+   "topic": "연예·화제"
+  },
+  {
+   "published_at": "2025-01-31 11:07",
+   "title": "“사람인줄 깜짝” 리얼돌 들고 놀이공원 간 민폐男 ‘논란’",
+   "press": "헤럴드경제",
+   "url": "https://biz.heraldcorp.com/article/10409178",
+   "source": "google",
+   "collected_at": "2026-12-19 10:33",
+   "match": "body",
+   "hits": "3",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VTlJXSS1qNHZKbWpBYnB1TWZ1UWxNaHJndVNWU3M3LTMxSkE5aWZhOVJfdmkyTGhOMGs1VlJEMTJSaTVQbTJEVU1ObzFlT1FOeUtoYTR3?oc=5",
+   "time_src": "page",
+   "topic": "연예·화제"
+  },
+  {
+   "published_at": "2025-01-31 09:44",
+   "title": "경주월드서 ‘리얼돌’과 데이트한 남성... 만족스러운 후기 남겼다",
+   "press": "인사이트",
+   "url": "https://www.insight.co.kr/news/490627",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "5",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uSDVJQVRET2hLcU9BWnVDcDk1TjcxU3ZLMExtRTNpZTBJVEQ3TzZpMkZvODY1S2pYWHFkVzZ0U3IxcS1iSm85NEE5bnI2dw?oc=5",
+   "time_src": "page",
    "topic": "연예·화제"
   },
   {
