@@ -30,12 +30,13 @@ CSV_PATH = DATA_DIR / "news.csv"
 JSON_PATH = DATA_DIR / "news.json"
 PRESS_MAP_PATH = DATA_DIR / "press_map.json"
 EXCLUDE_PATH = DATA_DIR / "exclude.csv"
+TOPICS_PATH = DATA_DIR / "topics.csv"
 PENDING_PATH = DATA_DIR / "pending.json"    # 원문 페이지가 안 열려 본문 확인을 기다리는 기사
 REJECTED_PATH = DATA_DIR / "rejected.json"  # 본문에 키워드가 없어 걸러진 기사(다시 확인하지 않음)
 PENDING_DAYS = 3  # 이 기간 동안 본문을 끝내 확인하지 못하면 버림
 
 KST = timezone(timedelta(hours=9))
-FIELDS = ["published_at", "title", "press", "url", "source", "collected_at", "match", "hits", "gnews_url", "time_src"]
+FIELDS = ["published_at", "title", "press", "url", "source", "collected_at", "match", "hits", "gnews_url", "time_src", "topic"]
 MIN_BODY_HITS = 1  # 제목에 없을 때: 본문에 최소 이만큼 나와야 저장
 # 한 번 실행에서 본문을 확인할 / Google 링크를 원문 주소로 바꿀 최대 기사 수 (남은 건 다음 실행에서)
 MAX_BODY_CHECKS = int(os.environ.get("MAX_BODY_CHECKS") or 150)
@@ -321,6 +322,29 @@ def load_excludes() -> list[tuple[str, str]]:
         elif kind or value:
             print(f"! exclude.csv 규칙을 이해하지 못함: {kind},{value}", file=sys.stderr)
     return rules
+
+
+def load_topics() -> list[tuple[str, list[str]]]:
+    """data/topics.csv 의 (주제, [키워드…]) 목록. 위에 있는 주제가 우선."""
+    if not TOPICS_PATH.exists():
+        return []
+    with TOPICS_PATH.open(encoding="utf-8-sig", newline="") as f:
+        lines = [l for l in f if l.strip() and not l.lstrip().startswith("#")]
+    out = []
+    for r in csv.DictReader(lines):
+        topic = (r.get("topic") or "").strip()
+        kws = [k.strip() for k in (r.get("keywords") or "").split("|") if k.strip()]
+        if topic and kws:
+            out.append((topic, kws))
+    return out
+
+
+def classify(title: str, topics: list[tuple[str, list[str]]]) -> str:
+    t = (title or "").replace(" ", "").lower()
+    for topic, kws in topics:
+        if any(k.replace(" ", "").lower() in t for k in kws):
+            return topic
+    return "기타"
 
 
 def is_excluded(row: dict, rules: list[tuple[str, str]]) -> bool:
@@ -691,6 +715,9 @@ def main() -> int:
         rejected = dict(list(rejected.items())[-5000:])
 
     time_fixed = fix_times(rows, v)
+    topics = load_topics()
+    for r in rows:  # 규칙이 바뀌면 바로 반영되도록 매번 전체를 다시 분류
+        r["topic"] = classify(r.get("title", ""), topics)
     stats.update({"time_fixed": time_fixed, "added": added, "excluded": removed, "no_keyword": v.rejected, "pending": len(pending),
                   "body_checks": v.checks, "url_resolved": f"{v.resolved}/{v.resolves}"})
     if errors:

@@ -14,7 +14,7 @@ on:
     # 제외 목록이나 기사 데이터를 직접 고쳐 저장하면 바로 다시 반영
     # (수집 봇의 커밋은 GITHUB_TOKEN 으로 올라가 이 트리거를 다시 부르지 않음)
     branches: [master]
-    paths: [data/exclude.csv, data/news.csv]
+    paths: [data/exclude.csv, data/news.csv, data/topics.csv]
 
 permissions:
   contents: write
