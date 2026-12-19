@@ -1,17 +1,18 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-19 08:51",
- "total": 137,
+ "updated_at": "2026-12-19 10:25",
+ "total": 181,
  "last_run": {
-  "at": "2026-12-19 08:51",
+  "at": "2026-12-19 10:25",
   "google": 99,
+  "google_backfill": 233,
   "naver": 3,
-  "added": 3,
+  "added": 44,
   "excluded": 0,
   "no_keyword": 0,
-  "pending": 0,
-  "body_checks": 3,
-  "url_resolved": "3/3"
+  "pending": 5,
+  "body_checks": 48,
+  "url_resolved": "48/49"
  },
  "items": [
   {
@@ -433,6 +434,17 @@
    "gnews_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcnk2cVJ5UlMyOUtBX0o0ekpMdzNiRUt2Zll2dXNkWUh5akRscFF2dC12QW83ZURSeW5jZ0R1VE1fZWpJd2w3RWJrSnNRTGFJWUtwbERkbTJqaXBtamVYSnJ5R3pWMWpicXFZVmFkTWNUb3Y5ckE4QkpjNnJfWElKNQ?oc=5"
   },
   {
+   "published_at": "2026-08-04 16:00",
+   "title": "경주월드·울산 HD FC, 여름 제휴 프로모션 진행",
+   "press": "경상일보",
+   "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1063627",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "6",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZNWdLRmdkMnNQaXN6S1ZSeHdWRHhUcG83MnY2a3VpSVNqRW9ubkJ2eEFqX2RqSHBFY1htcl9IS3VLNGFhMExmSk5yQy1JNTh1VjhuNTNKT29JdjNBclBjWXBaTjVWRjFiTkVGcA?oc=5"
+  },
+  {
    "published_at": "2026-08-02 16:00",
    "title": "수도권 여행객 겨냥...애드맥스, 경주월드·캘리포니아비치 결합 여행상품 확대",
    "press": "비욘드포스트",
@@ -442,6 +454,17 @@
    "match": "title",
    "hits": "8",
    "gnews_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsWUxpY2trUXdrMi1IUkZzVmtKWUJzRnpqbElqRVAxc3cwakctV0kzTVcycUxWbzZNWmJzNWYtNGpBa3E5Smc2NXU3RS1UZS00bkFJSHBfbEh3cjQtc3J6OGNZd3RKSDBlV0Fad2lpUzg4NnN0cXlvd1lyUVg?oc=5"
+  },
+  {
+   "published_at": "2026-08-01 16:00",
+   "title": "\"KTX 타고 경주월드 간다”...수도권 여행객 사로잡은 여름 경주 열풍",
+   "press": "뉴스컬처",
+   "url": "https://www.nc.press/news/articleView.html?idxno=622359",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "8",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HbkExTWdOZDNXVEtKSGNfY1VWTzA5anZGdDRJZEc2LXctS3RkQnA4WTVJYXh0RUNwWGZ2WmlJNWxNUHRWN1FwOFV6cGRGcW9hbWxsNHJuMDlYT3plSTViVjFlbTFtdw?oc=5"
   },
   {
    "published_at": "2026-07-30 16:00",
@@ -475,6 +498,17 @@
    "match": "title",
    "hits": "11",
    "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VRzlSZTJyTGtiMGx6WEd6czRhOXFTcTdfRzhfZ3JwWjEyMjdKRTV6LURfbTVhaEZoZXJxR3NCUkZPOFNkT3NjMWJ5SS1BTFFHMjdsZ1V2Um5FSGd1TVQ2VUkzejMtSWty?oc=5"
+  },
+  {
+   "published_at": "2026-07-15 16:00",
+   "title": "관람차 추락 이어 롤러코스터 정지... 경주월드 휴장 결정, 언제까지?",
+   "press": "금강일보",
+   "url": "https://www.ggilbo.com/news/articleView.html?idxno=1168860",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "7",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXbTlTeG56N0tsRFJMY3Q2MmdLeHFfd2lBVG1YU0hBY0Vxbmx0cDJMTE44dnhxU0pKY2NoMjR2MmRKZk1DajcwRDFodEh5X1lZeVFEQ0gyUGZjaV9JMUx1MUVDTGd4OE5iN2c?oc=5"
   },
   {
    "published_at": "2026-07-14 16:00",
@@ -610,6 +644,17 @@
   },
   {
    "published_at": "2026-07-13 16:00",
+   "title": "관람차 추락 이어 롤러코스터 급정지…경주월드 안전관리 도마 위",
+   "press": "서라벌신문",
+   "url": "http://m.srbsm.co.kr/view.php?idx=56478",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "8",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UZ3RzUW1WS2JRbWdxR0ZqNlloQ2lGbFhsTm1qREJmeEVPb3FIYXJpRXNucHB2Wm9fXzRqTHpKQ1QyVnBfLXhjMnRFS2h0VXZa?oc=5"
+  },
+  {
+   "published_at": "2026-07-13 16:00",
    "title": "경주월드, 잇단 놀이기구 이상에 전면 휴장…시설 전반 정밀점검",
    "press": "서울일보",
    "url": "https://www.seoulilbo.co.kr/news/articleView.html?idxno=21146",
@@ -676,6 +721,17 @@
   },
   {
    "published_at": "2026-07-12 16:00",
+   "title": "또 멈춰선 경주월드 ‘드라켄’",
+   "press": "서울Pn",
+   "url": "https://go.seoul.co.kr/news/newsView.php?id=20260713019006",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "5",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVaUF2N2tBYVVTQ1ZpbVR0ZF9IaFFkb1pZRUcwTVh3dExBdVF2QUJJT1htS0p4YldzUXVxX3k2bHI1cjAydmtKenZsUXBGNFZ2TGxmaEIzVmFMWVExb1dpcW0wTkFEbmJSaHc?oc=5"
+  },
+  {
+   "published_at": "2026-07-12 16:00",
    "title": "또 멈춰선 경주월드 '드라켄'",
    "press": "연합뉴스",
    "url": "https://www.yna.co.kr/view/PYH20260712021300053",
@@ -717,6 +773,17 @@
    "match": "title",
    "hits": "6",
    "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9fVWU2V2VtbVk3YU9LdjNXOUc5cm1FVUFLeWpqUHZ6cU5GLWhJcEtIWE1JS3dTTURUNDNLaGZrM3dFME56YnNacVdIMU92Uk1Ma05MeWhYczNOcHU4NVBnNdIBeEFVX3lxTE13ckpGYnZaclE1TURlcXA1V0VZQ0hwbFVBTW1TSGhQT3lnbmdsNE1kVFUxUE12Z1UtT1YxSENRNk1lcnlCaUpBb2N4V0FGbGFrOVk0Nm1OcVNJak93U3RudHdGenYzWEZra0dsSGV5SXkwZ00tQTZkRw?oc=5"
+  },
+  {
+   "published_at": "2026-07-12 16:00",
+   "title": "급강하 직전 멈춘 경주월드 롤러코스터 '드라켄'...관람차 추락 이틀 만에 또 사고",
+   "press": "한국일보",
+   "url": "https://www.hankookilbo.com/video/player/V20260712213659041000",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "3",
+   "gnews_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RMDluRHBTRXpkMDRPOXBwSWJHWUh5VUJrZHdpMUNDNW5nTjJybExOc0VBRnh5M1BiQjU1eVRnVmh1NEtYY2NjWUxIeWgzZC1pT2dvV2h0ODdEQU0xTFdKYTF5Yzd6T01kb1RPeXNFVQ?oc=5"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -794,6 +861,17 @@
    "match": "title",
    "hits": "7",
    "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HUHBBNXhDUWFTUEpTQUZlSkVteVlRbU5QVFpuZzVDWU1WSEpOdTFyYU1oWUpXaVg0dFFLMEJXMEpuTjV4NTdyMnZPOWtScGNqWk9zVmd3?oc=5"
+  },
+  {
+   "published_at": "2026-07-12 16:00",
+   "title": "경주월드, 대관람차 추락 이어 롤러코스터 ‘드라켄’ 멈춤 사고... “닷새 임시 휴장”",
+   "press": "인사이트",
+   "url": "https://www.insight.co.kr/news/562622",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "16",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ET3AzRlZ3aVRONy0xbEhXUlM2dmlOS21Pd1RFMU13em5OYmM3MHdMT2d2WHdEQlNxX1A3N2xiME10ZWZXNkdrSkJuOS1kQQ?oc=5"
   },
   {
    "published_at": "2026-07-12 16:00",
@@ -896,6 +974,17 @@
   },
   {
    "published_at": "2026-07-12 16:00",
+   "title": "'경주월드 이틀 만에 또' 이번엔 롤러코스터 '드라켄' 멈춰 섰다…탑승객 24명 대피",
+   "press": "데일리안",
+   "url": "https://www.dailian.co.kr/news/view/1666079/%EA%B2%BD%EC%A3%BC%EC%9B%94%EB%93%9C-%EC%9D%B4%ED%8B%80-%EB%A7%8C%EC%97%90-%EB%98%90-%EC%9D%B4%EB%B2%88%EC%97%94-%EB%A1%A4%EB%9F%AC%EC%BD%94-2026",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "16",
+   "gnews_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQTkFnV2hEam5PbHVleWxIV2V2Qlhtc0NRczQxTkdDT0JMNzgtNTlKUGRnMEhsaThvZkxOTzF5Y2Q2Q19kdDI2XzNvZUkwQWJKQm5vcmY0ZEJibXNQMG5qNzFCS1IxQ0pwRlhCdElNWmZEb0xvd0YzYXhVa1pZWHlmbktxM2Jyc0Fwall1eDYzallyZkFrQUNBZUZ1SEgxTWc5dk5ra3dWMlV5NjhRXy1MYUlZajYwUHVJWENXRTgyaEVWYUtwZ29Zc2swMW1MNkp1R2pxZUgtMzJxcU9GVWd5bWxENW1ROGpmZmZyeFhoRmJub0dvclNQRjlITlZaRG92by1nN1p2WDRuSHJkMXl5WmVNb0dyc0po?oc=5"
+  },
+  {
+   "published_at": "2026-07-12 16:00",
    "title": "\"관람차 추락 이틀 만에 또 멈춘 롤러코스터\"…경주월드, 무슨 일이 있었나",
    "press": "뉴스피릿",
    "url": "https://www.newsspirit.kr/news/articleView.html?idxno=31309",
@@ -904,6 +993,17 @@
    "match": "title",
    "hits": "14",
    "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CR2JYcFhvZkttNkZxX1IzUHg2ZG9ESmlNY1JybjJ0VXk1TkhTMlVlc3N3R2szanJ6cHN2TTlMeFU3Q0hQN1hkNVVfMm9mcWRRR3Z1Q1JIYlZwVDdUb0FVdWFVd2l1NHI4aVdz?oc=5"
+  },
+  {
+   "published_at": "2026-07-11 16:00",
+   "title": "이틀 전 대관람차 추락사고 난 경주월드, 롤러코스터 멈춰",
+   "press": "디지털타임스",
+   "url": "https://www.dt.co.kr/article/12072325",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "9",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5XZzVsYkhoc0R4OWZFbnpyZVI0NTc3Wm9nelRiblpHTnlHRXRfNkQ3UGJtZy1naTZkLThkVm9jWXpXSEo3R3NmRl9pRXM2QQ?oc=5"
   },
   {
    "published_at": "2026-07-11 16:00",
@@ -926,6 +1026,17 @@
    "match": "title",
    "hits": "8",
    "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPWV9YTFlTQl9aa2FhRzZ2U0hMeTdGSEFFUnVGLUJkTjRWcVVjbGNMQnFWTzJtNk9VR2xsWDVBbjYzV3V1X2hoaUxTS0s2a0RzUjFIdG42UjRsX0xYUHZFYlBmU2pZOGJOSWR0N1B30gFzQVVfeXFMTXRGSmRQc2gzVjM3MGhoaEJJSmlUVnVxRGQyQ2RBR2NseHB1cTZqQ2Fpakd3RXNrMU0xVTlUaUQ4SGp3TGg5N19UYndzMXNIMEhFM3hIMjYzd2ltdnFVUHl1Q1FwMzdGc2VURkd5U2F0RWFNbw?oc=5"
+  },
+  {
+   "published_at": "2026-07-11 16:00",
+   "title": "이틀 만에 또 멈춘 경주월드…이번엔 '드라켄' 급정지",
+   "press": "이데일리TV",
+   "url": "https://tv.edaily.co.kr/News/NewsRead?NewsId=03280006645513536&Kind=257",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "8",
+   "gnews_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yTEVaLVFRZ0pqZVBpakhjOVhRb0VscFkwT0JHcXowbngzRV9DbzZwWDlrS0NZYm5wVjZyQ09IeDltTFg4Z1VOdW5WYzVZMVBGMnl4aGc5SDBRWkw0NXB1dEJZVGpqMzFQd3VjSkhKYVduXzNPMzc0N2hGYw?oc=5"
   },
   {
    "published_at": "2026-07-11 16:00",
@@ -1215,6 +1326,17 @@
   },
   {
    "published_at": "2026-07-10 16:00",
+   "title": "경주월드 놀이기구 또 사고 발생 ‘충격’",
+   "press": "경주저널",
+   "url": "http://www.gjjournal.com/news/view.php?idx=5076",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "6",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wQjJYaFU4Zkp5ME1ZZmtGY2dfRmlocklWa05paTZjcTJLRS1wUG9DSjMtaFNQazlBNzM3TDRnQWNGbWR0ZjdMYlJvUjBuZVhjTTBlWnVkZmx3cFE?oc=5"
+  },
+  {
+   "published_at": "2026-07-10 16:00",
    "title": "경주월드 관람차 빈 객차 추락…초등생 등 5명 탄 객차와 충돌",
    "press": "문화일보",
    "url": "https://www.munhwa.com/article/11601860",
@@ -1223,6 +1345,17 @@
    "match": "title",
    "hits": "4",
    "gnews_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1c2ducHJZZXNyeTFzUEczLURrTDJLM1ZGYzRlOUVKS2JXRnRfendyeEV2dmYxRVgyMTZDWWtaQV80Q09JWnMxUTFzNE9kakt4?oc=5"
+  },
+  {
+   "published_at": "2026-07-10 16:00",
+   "title": "경주월드 관람차 ‘타임라이더’ 궤도 이탈... 객차 추락해 승객 5명 병원 이송",
+   "press": "인사이트",
+   "url": "https://www.insight.co.kr/news/562417",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "4",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JNEFJZFBjdWFyWlg3RTVZU1NYZVNwSW0xbnl3d0NITjNGRXRyNUd6eG5JamMwbkNnVzFTemE0UUduVTRFVmNlRzA2d1hKdw?oc=5"
   },
   {
    "published_at": "2026-07-10 16:00",
@@ -1259,6 +1392,17 @@
   },
   {
    "published_at": "2026-07-10 16:00",
+   "title": "객차 추락한 경주월드 놀이기구",
+   "press": "한국아이닷컴",
+   "url": "https://www.hankooki.com/news/articleView.html?idxno=338097",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "4",
+   "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53bXk2WnJkSW4weDRQVVFjTVhraUd5T1JQS0dkY1Z5SkR5Um5ZanNPVURMQmxzV2dpVU16R1VnRkllN2JFV3F0QlJCdV80eXVHUzZySnZhb0h0eF83R2Y2aWU0Z2cwUHpoNTNv0gFvQVVfeXFMTnV2ZGlTZ0I2MTRpaF9zTlN5YVUwV2E0Nl9ybUx4YXB1LVRfcjVTaHp1QlVlNnlreWVUdXpPZUxSNDJVelBoZzlwLTF0SnNYZVRvMkthRjk1dmROakZNa0tCX0pRMUliOFNzNEJCeFBZ?oc=5"
+  },
+  {
+   "published_at": "2026-07-10 16:00",
    "title": "가동 중단한 경주월드 놀이기구",
    "press": "연합뉴스",
    "url": "https://www.yna.co.kr/view/PYH20260710082100053",
@@ -1267,6 +1411,17 @@
    "match": "title",
    "hits": "3",
    "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MUUJuUVVzbjB4VGVsZHdqb3pUaWhCbWIyNmk3aVo5cXczV1MwQkVMcDhIYURaRXNycXhqSzh0RzRoNjRCLWtjXzZfVUpZQ1EteW1rbGdITUFYYUHSAWBBVV95cUxQSFdHWHF6eFFjWFk2VlNPc3pJdzFHWFpzbTUxR25RZ3VfLUdsTVY5MVZhV2hKWG1FNDJBVmJGaVppNTlFNGExS3hsSFpVNlc0TE5VUHl0aEtXaHhpRmpGU28?oc=5"
+  },
+  {
+   "published_at": "2026-07-10 16:00",
+   "title": "[조은사건]경주월드 관람차 '타임라이더' 캐빈 이탈…\"운행 전면 중단!\"",
+   "press": "인터넷조은뉴스",
+   "url": "https://www.egn.kr/news/articleView.html?idxno=210016",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "10",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xalBSZ25BRWZoYXF0NzJmTkVzWHVOdTRaeFVWejlnVU45WEFBQktaTTBDbXh4REJGLWQwaW1GX09BVHpwcG5Id0pKM2lRVUJSWHFQMkU1U0poZDlEb1pDRlQ1Yw?oc=5"
   },
   {
    "published_at": "2026-07-10 16:00",
@@ -1314,6 +1469,17 @@
   },
   {
    "published_at": "2026-07-09 16:00",
+   "title": "경주월드서 대형관람차 빈 객차 추락…5명 탄 객차와 충돌",
+   "press": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20260709188400053",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "5",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJajVxUGZmS3pYTnJyT3MyOGctZnMzNUtOSlU0bGtaTHVsTEVPNFhCczl4dFkzaXoyb0VpUm01NWRtczI0TGN6a1N3TGoxYVduVFpSRFpNcFR2bHPSAWBBVV95cUxPT05SY0dFUnc0MGpnVzYtbUhrdU5FOWpTb2tUSERKcTluNHozdXF0OUxxWHluU1VFclV0LTNTYVIyOEUtV0l1NGNndkk1SFZUbE5qclR6TVVFVkVkVDREV2g?oc=5"
+  },
+  {
+   "published_at": "2026-07-09 16:00",
    "title": "경주월드서 대형관람차 빈 객차 추락…5명 탄 객차와 연쇄 충돌",
    "press": "경향신문",
    "url": "https://www.khan.co.kr/article/202607091940001",
@@ -1325,6 +1491,17 @@
   },
   {
    "published_at": "2026-07-09 16:00",
+   "title": "경주월드서 대형관람차 빈 객차 추락.. 5명 탄 객차와 충돌",
+   "press": "대구MBC",
+   "url": "https://dgmbc.com/NewsArticle/850167",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "3",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rU3hVTno5TG5TZ0FpdEUyWVNUOFN1bXJmY01INW5zZXExbzREME5xeUl1MFE5VGVseHhpbUZVVmNkNklSSUJLRHNvbDk?oc=5"
+  },
+  {
+   "published_at": "2026-07-09 16:00",
    "title": "경주월드서 대형 관람차 객차 추락…이용객 탑승 객차와 충돌",
    "press": "더팩트",
    "url": "https://news.tf.co.kr/read/national/2341841.htm",
@@ -1333,6 +1510,28 @@
    "match": "title",
    "hits": "6",
    "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFWWlibnEzWFhIUVkxbmhzaWVBUmFLbWlzMW0wanBrNGtYenl1aC1wNzRwQ3J4dFRSTG11NUNpLXpiNzk4eVdOaE5xVzdlQWdGTWpsY180NUIxS2vSAVZBVV95cUxNQk9nNEdKSUtfRUpPRk1qRDB0VDRmUGRjMk9ZSXphSUhvcm5yZHlUOWFFSkhqN0UzaElZeTQxdlFWQjBTdzIzUHJGeWsxRTFxNXZLWldpQQ?oc=5"
+  },
+  {
+   "published_at": "2026-07-09 16:00",
+   "title": "경주월드서 관람차 추락 사고… 인명 피해는 없어",
+   "press": "대경일보",
+   "url": "https://www.dkilbo.com/news/articleView.html?idxno=548277",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "5",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nTjREaHUxVWI4UEY0VV9GRTdxQUF5RGRBbG5Yclp2Tzk2cjY2MUt3cTJKczVxeGduS3ZpVnM3dHhyeHJCOG5sMGtWbEZKY01DUGU3c1FSbTlzaXBpRUdjcDFTMF80enVa?oc=5"
+  },
+  {
+   "published_at": "2026-07-09 16:00",
+   "title": "경주월드 타임라이더 추락…탑승객 5명 병원 진료 후 귀가",
+   "press": "뉴스1",
+   "url": "https://www.news1.kr/local/daegu-gyeongbuk/6223547",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "5",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GS0d1WjVSWWJpeW1kcFowU1dlTU5VM2V2alZhSzhqSnk3ZU5SeDkyeUZMZldQMmZtMlhvWlhfeXg2RXlTZ0JXY2VRR2ZwNVB0TU55VHJjZDREQTN0Mml3?oc=5"
   },
   {
    "published_at": "2026-07-09 16:00",
@@ -1366,6 +1565,17 @@
    "match": "title",
    "hits": "5",
    "gnews_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVUUQ4bEdUckE5OFMyREM1djNvTlJHaWViZl9LUnBHbVVNQzI5Yzd2cXk0LTJJOF91TDFUNk5sZ1lvZ0ZCT2Npd3NUcXg2b1oxbVZRV2Z5QkFvMjVMS3Q0Y08xQ08xWjc0T3ZkYUQza2lMZFNwWkHSAWZBVV95cUxNdnhhQ2Q3OV9WckNMdHNzS2l4MUE0VDdIaXFpLU96dm5Ud2d1ejlwODZsY0dQRmc0VjhBN1BzVVBSbFNjUFM1eXJzN09qYkU3M2hlS1hXTUdRVFQxcU9OQ2VMdHhlaVE?oc=5"
+  },
+  {
+   "published_at": "2026-07-09 16:00",
+   "title": "경주월드 관람차 추락해 5명 병원 이송…운행 중단·원인 조사 착수",
+   "press": "노컷뉴스",
+   "url": "https://www.nocutnews.co.kr/news/6545986",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "10",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84bXhTcllOalpMZUprSTBYME0tUmh6RG1TWl9SYjFVZjUwZnBJSXk2M2FJbk8yR0l5UkZTdDF2YXNEVUJoRllaaEJoMFE3WXU4TFE?oc=5"
   },
   {
    "published_at": "2026-07-09 16:00",
@@ -1424,6 +1634,17 @@
   },
   {
    "published_at": "2026-07-09 16:00",
+   "title": "경주월드 ‘타임라이더’ 객차 추락… 초등학생 4명, 40대 1명 병원 이송",
+   "press": "standingout.kr",
+   "url": "https://www.standingout.kr/news/articleView.html?idxno=1079",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "10",
+   "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85VkpGYWI5MVpkYWJrY0ZZdnpnenpZQkxDdlphekI5ZTlyVFRSTFpHWmVsNkVLX3FmeXZkeDN1cE9mN05qOEFjbi1tMWQyengtVUVKY0ttT09EY0VfSGxURF9VZGpQRnMyTE9z?oc=5"
+  },
+  {
+   "published_at": "2026-07-09 16:00",
    "title": "경주월드 '타임라이더' 캐빈 추락해 충돌…5명 다쳐",
    "press": "뉴시스",
    "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20260709_0003703407",
@@ -1443,6 +1664,17 @@
    "match": "title",
    "hits": "8",
    "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xV2pNeFh3b0N2bWpEVVV2akhPSmJCZGgwVnY0bWkxbUtwQmJvWVhqcFdPQjV6Vjl3MHdWWHltQWlkaGNwbTROWVZQRTgwcmUwdVVRcm1OLXBQVXNRSnFzNGdQMmFOTklwaTZfdA?oc=5"
+  },
+  {
+   "published_at": "2026-06-27 16:00",
+   "title": "경주월드, 1억 원 기부로 '나눔명문기업' 가입…지역 상생과 사회공헌 모범 제시",
+   "press": "웹플러스뉴스",
+   "url": "http://www.webplusnews.kr/news/articleView.html?idxno=43187",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "12",
+   "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhb256LXpDWjFIclEwTHBlNmVMT1JUSzVwYjVCU1BCZzQydHZFNENIZkRQZjJ0R1QxQk1JZEptNkVnZ3VDeGhZUnRJSHVxMkVRbUY3T2xIRWF0bTRrN2hSMk1laW1lNnd3VU5N?oc=5"
   },
   {
    "published_at": "2026-06-26 16:00",
@@ -1511,6 +1743,17 @@
    "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uWEtYQXJhMFFEMzV2Rk5OM3VFbGlZMFlIV1M4emJ4Wmtmd3pBQVhZRE1MNG9kOWhLRlBpRFlCak9ZVWU2Q2gtNmluOFlJM3ZsdHlFbmhaOF9OcUFKcUdBQWlIRi13QQ?oc=5"
   },
   {
+   "published_at": "2026-06-08 16:00",
+   "title": "고령 청소년들 “우리들의 특별한 하루 in 경주월드”",
+   "press": "서울일보",
+   "url": "http://www.seoulilbo.com/news/articleView.html?idxno=831399",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "5",
+   "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKM2swN0ZzeUFXVDVfdml2MGpFdnJkRnFBRUxkRUhTdHdYYnFhUldZdkkxZjh0MUFIY3hibmxlVkFyb1BWSDJDcWVDZF83WFI5QkJVSUY3OEN4VUEwWVo0czZIY1BodFk3b2dB0gFvQVVfeXFMTmMxbExocXNuRHVYNG40N3ZaaEp2cTBKVXFxVkJrWlgwb3diSzd6UUVKeU9nSkEtb3k3MEZaUFhCa0U0QmxFQ1VTcHRLM1paTmtkMFRneUhydThudXBobV8wMkdjN0JRNk9LRUF1Mmx3?oc=5"
+  },
+  {
    "published_at": "2026-06-07 16:00",
    "title": "‘35년째 같은 놀이기구’ 광주패밀리랜드…‘경주월드급 투자’는 언감생심",
    "press": "한겨레",
@@ -1520,6 +1763,248 @@
    "match": "title",
    "hits": "3",
    "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56by1tY2pUQkdaUlpZbERPT09VVklBTFhDdW82QUpkbDdjUHhVMzZPVTVldEg5NVFaLVgzVjZkQzlYMS1zR2ExOUJSdGxDMS0yVHBTU3dsbE4xZXlRbThEbA?oc=5"
+  },
+  {
+   "published_at": "2026-01-09 17:00",
+   "title": "춘해보건대, 외국인 한국어 연수생 ‘경주월드 한국문화 체험’ 실시",
+   "press": "한국대학신문",
+   "url": "https://news.unn.net/news/articleView.html?idxno=588625",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "5",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YQzhMZUplOEQtQWllR2FOMEFyN1hzU3Zrd2VpUlhnRklCdFBpbThsZ3p2VDg2eTFlMW54bUNUUGhfZ2twVGg4TnhPaU5Hc3hDSEFwR283dkpONnV6b2xqb0NUeVBldw?oc=5"
+  },
+  {
+   "published_at": "2025-12-18 17:00",
+   "title": "MZ세대가 바꾼 경주 관광지도…황리단길·경주월드 중심에 섰다",
+   "press": "데일리대구경북뉴스",
+   "url": "https://www.dailydgnews.com/news/article.html?no=237712",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "3",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81VndzY0otSW9uYjU3Vjl0SUc5aU8yRGdpUDRCdHBGdHFSd19kYkhlQTVTNzJMeGZ4QWZUcWhUZ1FES0pHQnBuYXRGMWI0bGRPRmxFSUxvSDFQOW8wS0RWcUhXT0FfZw?oc=5"
+  },
+  {
+   "published_at": "2025-12-18 17:00",
+   "title": "MZ세대 발길 잡은 ‘황리단길·경주월드’",
+   "press": "대구신문",
+   "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=533384",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "4",
+   "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93U0NZMDZfZzRxRjEwcURJbGFPUUlaS29YR0Uwa2h5UHZQUk1lRktfZnBIX2pLelBVZjNvSzFFeklRZHFvUU9FYVBYbXFpc2pVUy1ERGJ4X0JaekZjeHFmWTI3c0Jya1hsUjdR?oc=5"
+  },
+  {
+   "published_at": "2025-11-25 17:00",
+   "title": "[왱] 왜 시멘트회사가 경주월드를 갖고 있을까? (영상)",
+   "press": "국민일보",
+   "url": "https://www.kmib.co.kr/article/20251125500502",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "5",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGWER3bTlqZFNDbGlkWTEzTDRZREF2VjZ6cUhUX2hHcWsydmgwZkZKQUd3ZE9qQzNBamJocXdrTkpabkJyTWQyQnNsblBDSmNIbExPUE9mRGM?oc=5"
+  },
+  {
+   "published_at": "2025-11-19 17:00",
+   "title": "불국사 1위…20대 '경주월드' 40대 '박물관'",
+   "press": "LG헬로비전",
+   "url": "http://news.lghellovision.net/news/articleView.html?idxno=526475",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "4",
+   "gnews_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0a3Y4bFZORDA4Y3NJRlNBbWxaZVZjT2U0TUFrUEJxNzk3c0g0eGxIUnZkeGppM0g3NW5tVExuMEs4UGxLZ3lXSUM3UXF0eGF2V21mLTFyZWtGczFXcFdHQTJPbUZSVWJNUkR4ZWg3cGs0QdIBdkFVX3lxTE1XdXNqU1VqSFd4UlM1RWEwa3QtMExETVpmSnVScVdPVHFOYVBabHdBN0VYTEJNeXBJS0dtMGpsdmFPT2Z5bERXc0twLWhNVG9tQ1hReERjVG5BNTlNbVI3V3V4TlN1SFNIOXBDeWVqXzQ3dXJ0LXc?oc=5"
+  },
+  {
+   "published_at": "2025-11-16 17:00",
+   "title": "경주월드 무서운 놀이기구 추천 “심장이 쿵! 극한 스릴 라이드 TOP 4”",
+   "press": "여행픽",
+   "url": "https://www.thetrippick.com/news/articleView.html?idxno=1689",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "11",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5yUlJSLWNkdWFJT295dzB2YkZ4TFVId0dxa1hHeXZLcGtNX2dMbDMyeV80bVc3eVZyb2VSa3RzWlJ0U2JrQ3lhMzJzdl9IdkdaelIxR1UxQWN1bGNEVEJWSXFlc0pGTGhIRnN0aA?oc=5"
+  },
+  {
+   "published_at": "2025-10-11 16:00",
+   "title": "추석 경주월드 방문후기",
+   "press": "판다랭크",
+   "url": "https://pandarank.net/contents/68ea085a77be0ef5c2a8de68",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "13",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lQlZBYXc5SlZRZUZWZVNxTU5ibFBTQ3V2RlVmaDNSWnRzemtSM2tZVHVXS0RJT2diMERERHgzelNfRDRlcTlSRUYwOThTellLWk9MNFRHREE0Uy01YURiaDR1bTMxQQ?oc=5"
+  },
+  {
+   "published_at": "2025-09-12 16:00",
+   "title": "'건강미' 유이, 휴식도 밖에서…\"경주월드 도장깨기 완료!\" [★해시태그]",
+   "press": "엑스포츠뉴스",
+   "url": "https://www.xportsnews.com/article/2052533",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "8",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE54VGZjcHFFZkxhZ1pQUURVb2JGYm5zb0Y4Z2VzeDNWMlNNV3VtQ3RIWl80eF9qa25zWm53Y2tlRTlGMXIwOFBTTVl2X0Q4WjZENnFqdQ?oc=5"
+  },
+  {
+   "published_at": "2025-08-05 16:00",
+   "title": "요즘 Z세대는 롯데월드·에버랜드 말고 여기 간다? 경주 여행 필수 코스 ‘경주월드’의 모든 것 [위클리 히트 ❤️]",
+   "press": "뉴닉",
+   "url": "https://newneek.co/@gosum_beat/article/34607",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "22",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsU2pVbmNqT2lGQTl6NF90aG04N0JfU3FWOE5GVDV3bURtWFBQVTFkdmdWeG9mYU41QzFId3ZzVExKeHhweVF1M1RZTDlIcG1tdWZSZ1FINA?oc=5"
+  },
+  {
+   "published_at": "2025-08-04 16:00",
+   "title": "‘워크맨’ 새 MC 이준, 첫방부터 난리났다…경주월드 알바 뛰다 ‘돌발 행동’ 폭소",
+   "press": "조선일보",
+   "url": "https://www.chosun.com/entertainments/celebrity/2025/08/04/737DDEXNBCGE3KKKHJQLLSSIXE/",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "1",
+   "gnews_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZzNwTWV5ZldjSG9FaXBhek1QWFhCMWdrOU11Q29DdE5TeWNLdmFzdHhiLVM1ZmduYmlueUJ4bHlGdmw4WHFDRWx2TmQ1dE9tNFZZSUI5djYzN3dacDFXalltU0h0QmQ3am1UNUEtUkhmdUFCVmVkZE5Edk5CV1JZVUViYW9xU296SzA4d1Bycw?oc=5"
+  },
+  {
+   "published_at": "2025-07-30 16:00",
+   "title": "경주 아이랑 가볼 만한 곳, 경주월드부터 어린이박물관까지 체험 가득",
+   "press": "투어코리아",
+   "url": "https://www.tournews21.com/news/articleView.html?idxno=110731",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "3",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wT1JXdDNwdEk0ZDM0WG1TYjRJbmo2Q3FRa3ZFNWpxZEM2bjJmSk9qdzVtc2xVS25MXzZvYko1ZTNpMFAyV1FxZEd1WWp6U3cxeTNDZUFYTnh3WklfSDkxX2t5d0c0TzhwT0dBVmhB?oc=5"
+  },
+  {
+   "published_at": "2025-06-23 16:00",
+   "title": "울진군중증장애인자립지원센터, 경주월드 나들이",
+   "press": "울진투데이",
+   "url": "https://www.uljintoday.com/news/articleView.html?idxno=17416",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "3",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VLXlFZVQ1dUlBdzhpSzBxbExOTUJYdENBTWl5aVZ1b2tWc3lLcThXTFRYMUVvdVl3WVc5RmlvN2pGQUV4bEFqUnpCOGJ5akhsZXU2cG9XTmRtcVJNUW9UVzROS1QyZjRMZm5IWQ?oc=5"
+  },
+  {
+   "published_at": "2025-05-16 16:00",
+   "title": "오픈 전부터 난리난 경주월드의 ‘비밀 병기’... 드라켄만큼 짜릿한 ‘타임 라이더’ 6월 오픈",
+   "press": "인사이트",
+   "url": "https://www.insight.co.kr/news/503352",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "9",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQQ2tORVVicklWNVYybWRYZXRJMGR4MHdMVU85cUhuNzBaOGs1QjhzY0xiOEVoZHBWSmhkSFRLT3hGOUVkSDc2UHNjd0Z3UQ?oc=5"
+  },
+  {
+   "published_at": "2025-05-14 16:00",
+   "title": "경주월드 가볼만한 곳 어린이부터 어른까지 인기",
+   "press": "투어코리아",
+   "url": "https://www.tournews21.com/news/articleView.html?idxno=101480",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "10",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kWlpudVZDcDE2ejBsWEtTUUNfZFMzdDBScE04S1VpTjlHWkV5NDNoMTBpU2ZoOHJOZUJpaVhqVDJLcHdESWxFaVUxYl9jVDJaWGd1UDlSSnk1TlN5Rnd0d0FWLWFJTlBDQ2xkbWJ3?oc=5"
+  },
+  {
+   "published_at": "2025-05-12 16:00",
+   "title": "경주월드 갔다면, 이 근처도 꼭 들러보세요",
+   "press": "투어코리아",
+   "url": "https://www.tournews21.com/news/articleView.html?idxno=101177",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "7",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54eEQwZUo3SUlXTHEyUGZCeE5qR3pfSnNqNDlwc3ctN2xlc1hmUnFmdnFRenUxWGM1ZEktbVB5b2t5ZXh1S2luX1Y1XzFhdEFCNFF3MWIwRW56a0Q5SnBWYzlqQ1JoSDZrYXdGVmp3?oc=5"
+  },
+  {
+   "published_at": "2025-05-02 16:00",
+   "title": "경주월드 인기 어트랙션과 즐길 거리 정리",
+   "press": "폴리뉴스 Polinews",
+   "url": "https://www.polinews.co.kr/news/articleView.html?idxno=692144",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "5",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95ZmhDcEhYbkoxVkZuYXJxX1JqRkR5QmhscFZNV3lUdmVSZmdic1pKU0FoTzBZUGpublZfcnBBeVRmMXo4ZzJmbF9MMl83SF9MRE5qeGxYTjZQcGxSeHVGVV9LbG1xVWVrU3Zta3pB?oc=5"
+  },
+  {
+   "published_at": "2025-04-11 16:00",
+   "title": "경주월드, 스릴과 추억이 함께하는 가족 테마파크",
+   "press": "톱스타뉴스",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=15636145",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "7",
+   "gnews_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55czY2Q0p5NzVXU2JucmEta0xWTmd2VDc1SnVyemtrbm9famJaRWNVLWdYUUZEUFNDbVllRlhuR0gtQkNSU0Z2cTFra0xMZmx4X293LTBUMDJZSEVsZTRxamY3WS01a0Z2NTZEUUJGdUNmdw?oc=5"
+  },
+  {
+   "published_at": "2025-04-01 16:00",
+   "title": "경주월드 근처 가볼만한 곳, 왜 이곳들이 인기일까?",
+   "press": "투어코리아",
+   "url": "https://www.tournews21.com/news/articleView.html?idxno=96946",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "6",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CNXl2MEpxU19LVGdQQWtSWDVxamFjbXduMkRlMm9faTJzM0ozcFg0NFhmQzdOX0tLeGc5TFFKWDF3T0s5TUhIR0tBYi1vN0cyZ3lHeVJ2S0Z6T2xXUHVXakcwQlJkQURreGxLaw?oc=5"
+  },
+  {
+   "published_at": "2025-03-15 16:00",
+   "title": "경주월드 '드라켄밸리' 팬덤 있다···디즈니랜드 성공서 찾은 비결 [비크닉 영상]",
+   "press": "중앙일보",
+   "url": "https://www.joongang.co.kr/article/25320877",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "3",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81VmNoUDlyczY1NUUzbFExbFZsa2dOclhnc2pEbWhUTE14a2tXeFhJeW55cGVsWFpBbTFFRWFieWVxODRUbEFCZUpmc1BUV2ZtNm96TXln?oc=5"
+  },
+  {
+   "published_at": "2025-03-12 16:00",
+   "title": "경주월드 주변 즐길거리, 루지부터 자연 속 힐링까지",
+   "press": "투어코리아",
+   "url": "https://www.tournews21.com/news/articleView.html?idxno=93843",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "5",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBONmJ6S1ZhUGJIMldQQm0zUU1DVnRYZzBYal9mSHNURTdQMGxsODJkeTRPeXNwWjZCaXpqRHJfS0FqeXc5dl8xSlV3bVJDV0JqTkM0UGRxckQzSjVRUE9pMnRmYm5rWmpYNjgzVw?oc=5"
+  },
+  {
+   "published_at": "2025-01-31 17:00",
+   "title": "경주월드서 ‘리얼돌’과 데이트한 남성... 만족스러운 후기 남겼다",
+   "press": "인사이트",
+   "url": "https://www.insight.co.kr/news/490627",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "5",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uSDVJQVRET2hLcU9BWnVDcDk1TjcxU3ZLMExtRTNpZTBJVEQ3TzZpMkZvODY1S2pYWHFkVzZ0U3IxcS1iSm85NEE5bnI2dw?oc=5"
+  },
+  {
+   "published_at": "2025-01-30 17:00",
+   "title": "경주월드에 등장한 ‘리얼돌’... 놀이기구 데이트 후기 화제",
+   "press": "조선일보",
+   "url": "https://www.chosun.com/national/national_general/2025/01/30/GU2QIIPK35E4BDQJEQLHD2WZBA/",
+   "source": "google",
+   "collected_at": "2026-12-19 10:25",
+   "match": "title",
+   "hits": "1",
+   "gnews_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU2NzbXd1ZVpoVHhmV3NUanh5RDZTRVlGbDJZYWtYZ1ZaTzU3aUwyem5IWW1Semtxa3FGYXREdjNQNFFJUlVKMS1NaUE4LVdHcUFVbW5yS051RGMtTVNhalE0UVFsSHIyOWpPTERBcFptdW4xTXhJWG5scGtVWEFqVUx4cU9fX09qYUFmZzVBSmM?oc=5"
   }
  ]
 }
