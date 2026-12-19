@@ -194,9 +194,8 @@ def fetch_google(press_map: dict, after: str = "", before: str = "") -> list[dic
             title = title[: -len(press) - 3].strip()
         if "." in press:  # 언론사명 대신 도메인이 오는 경우 이름으로 바꿈
             press = lookup_press(press.lower(), press_map)
-        desc = clean_text(it.findtext("description", ""))
-        if not mentions_keyword(title, desc):
-            continue
+        # Google 이 "경주월드"로 찾아 준 기사는 제목에 없어도 모두 후보로 두고,
+        # 저장 여부는 본문 확인(Verifier)에서 정한다.
         out.append({
             "published_at": to_kst(it.findtext("pubDate", "")),
             "title": title,
