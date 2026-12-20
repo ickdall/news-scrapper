@@ -1,7 +1,7 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-20 02:26",
- "total": 405,
+ "updated_at": "2026-12-20 17:31",
+ "total": 406,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,16 +12,16 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-20 02:26",
+  "at": "2026-12-20 17:31",
   "google": 100,
   "naver": 4,
-  "time_fixed": 6,
-  "added": 0,
+  "time_fixed": 0,
+  "added": 1,
   "excluded": 0,
   "no_keyword": 0,
   "pending": 4,
-  "body_checks": 4,
-  "url_resolved": "0/0"
+  "body_checks": 5,
+  "url_resolved": "1/1"
  },
  "items": [
   {
@@ -1841,6 +1841,19 @@
    "match": "title",
    "hits": "10",
    "gnews_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMUmthcl9kU2dkWlFobjRpZTJ4bkJ5OEJjbHQyZVhSckZBUkdBRS05QXFXM2diZkR1RHhzQ1VyS0JaZ21CSnBKRkh0bUVsMVBCSGthWkpoYzBYbUlhczBDb3pqR1pjMF9BWk95R0NWZnFicGdfQjFRSzh4TDc?oc=5",
+   "time_src": "feed",
+   "topic": "사고·안전"
+  },
+  {
+   "published_at": "2026-07-12 16:00",
+   "title": "[포토] 또 멈춰선 경주월드 ‘드라켄’",
+   "press": "브릿지경제",
+   "url": "https://m.viva100.com/article/20260712500294",
+   "source": "google",
+   "collected_at": "2026-12-20 17:31",
+   "match": "title",
+   "hits": "4",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FbFZYRWc3a1VVbzVwajNKQzBkVlMtWFpycnoxeXVTcTNMaGFYZmVDOFlaUzNKNkhmZDVDNklya3VWQnU2YUNOOC0tRGk4bEZObWU1LThyRQ?oc=5",
    "time_src": "feed",
    "topic": "사고·안전"
   },
