@@ -1,7 +1,7 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-20 17:31",
- "total": 406,
+ "updated_at": "2026-12-22 03:03",
+ "total": 407,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,16 +12,16 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-20 17:31",
+  "at": "2026-12-22 03:03",
   "google": 100,
   "naver": 4,
   "time_fixed": 0,
   "added": 1,
   "excluded": 0,
   "no_keyword": 0,
-  "pending": 4,
-  "body_checks": 5,
-  "url_resolved": "1/1"
+  "pending": 5,
+  "body_checks": 6,
+  "url_resolved": "2/2"
  },
  "items": [
   {
@@ -2530,6 +2530,19 @@
    "match": "title",
    "hits": "4",
    "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53bXk2WnJkSW4weDRQVVFjTVhraUd5T1JQS0dkY1Z5SkR5Um5ZanNPVURMQmxzV2dpVU16R1VnRkllN2JFV3F0QlJCdV80eXVHUzZySnZhb0h0eF83R2Y2aWU0Z2cwUHpoNTNv0gFvQVVfeXFMTnV2ZGlTZ0I2MTRpaF9zTlN5YVUwV2E0Nl9ybUx4YXB1LVRfcjVTaHp1QlVlNnlreWVUdXpPZUxSNDJVelBoZzlwLTF0SnNYZVRvMkthRjk1dmROakZNa0tCX0pRMUliOFNzNEJCeFBZ?oc=5",
+   "time_src": "page",
+   "topic": "사고·안전"
+  },
+  {
+   "published_at": "2026-07-10 14:19",
+   "title": "사고는 반복, 처벌은 없다…경주월드 안전관리 ‘빨간불’",
+   "press": "서울Pn",
+   "url": "https://m.go.seoul.co.kr/news/2026/07/10/20260710500141?cp=go",
+   "source": "google",
+   "collected_at": "2026-12-22 03:03",
+   "match": "title",
+   "hits": "11",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xY1BaVXpnVDJHcmlnRzlrZ0haMTdOd2o5b0s2ZllaQkV2dUNYY2dPd1JFZDlsaWxNSlVyRUZhN2YzOTlmM1BoLS03SjdfbVEzTHl2RVFacEJhbEd4U2FPcVJORnB5aU9fMEsxeUxB?oc=5",
    "time_src": "page",
    "topic": "사고·안전"
   },
