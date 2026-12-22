@@ -1,7 +1,7 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-22 03:03",
- "total": 407,
+ "updated_at": "2026-12-22 16:16",
+ "total": 408,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,18 +12,31 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-22 03:03",
+  "at": "2026-12-22 16:16",
   "google": 100,
-  "naver": 4,
+  "naver": 8,
   "time_fixed": 0,
   "added": 1,
   "excluded": 0,
   "no_keyword": 0,
-  "pending": 5,
+  "pending": 1,
   "body_checks": 6,
-  "url_resolved": "2/2"
+  "url_resolved": "0/0"
  },
  "items": [
+  {
+   "published_at": "2026-12-22 12:40",
+   "title": "놀이공원 '기상 악화' 어트랙션 운휴…종합이용권·우선탑승권 환불 기...",
+   "press": "consumuch.com",
+   "url": "https://www.consumuch.com/news/articleView.html?idxno=79894",
+   "source": "naver",
+   "collected_at": "2026-12-22 16:16",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "새 시설·이벤트·할인"
+  },
   {
    "published_at": "2026-12-19 17:54",
    "title": "[걸어서 만나는 우리동네 문화유산] 비담은 왜 명활성에 올랐을까",
