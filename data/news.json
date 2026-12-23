@@ -1,7 +1,7 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-23 16:10",
- "total": 410,
+ "updated_at": "2026-12-23 23:51",
+ "total": 411,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,18 +12,31 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-23 16:10",
+  "at": "2026-12-23 23:51",
   "google": 100,
-  "naver": 3,
+  "naver": 7,
   "time_fixed": 0,
   "added": 1,
   "excluded": 0,
   "no_keyword": 0,
   "pending": 1,
   "body_checks": 2,
-  "url_resolved": "1/1"
+  "url_resolved": "0/0"
  },
  "items": [
+  {
+   "published_at": "2026-12-23 18:00",
+   "title": "[위클리오늘] 부산진구 소식 (12.23)",
+   "press": "위클리오늘",
+   "url": "http://www.weeklytoday.com/news/articleView.html?idxno=806744",
+   "source": "naver",
+   "collected_at": "2026-12-23 23:51",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
   {
    "published_at": "2026-12-22 12:40",
    "title": "놀이공원 '기상 악화' 어트랙션 운휴…종합이용권·우선탑승권 환불 기...",
