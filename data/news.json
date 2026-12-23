@@ -1,7 +1,7 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-23 09:30",
- "total": 409,
+ "updated_at": "2026-12-23 16:10",
+ "total": 410,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,9 +12,9 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-23 09:30",
+  "at": "2026-12-23 16:10",
   "google": 100,
-  "naver": 5,
+  "naver": 3,
   "time_fixed": 0,
   "added": 1,
   "excluded": 0,
@@ -49,6 +49,19 @@
    "gnews_url": "",
    "time_src": "naver",
    "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-16 14:33",
+   "title": "경주월드, 1억 원 기부로 `나눔명문기업` 가입… 어르신·임신부 할인도 눈길",
+   "press": "미디어경북",
+   "url": "https://www.mediagb.kr/news/view.php?idx=37345",
+   "source": "google",
+   "collected_at": "2026-12-23 16:10",
+   "match": "title",
+   "hits": "9",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lcDZhZUFvbWJZTkVISXM5V0QyV0J4d1RuU01NT0RTMXU4bGpEaW5yZXUySVlmU1ZBT1FHUTlOMmpsR3QzMENiTGpJcEZZdjhjdTlPOWJXM2ZpUQ?oc=5",
+   "time_src": "feed",
+   "topic": "기부·사회공헌"
   },
   {
    "published_at": "2026-12-15 19:02",
