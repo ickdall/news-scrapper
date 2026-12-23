@@ -2,8 +2,8 @@ name: 뉴스 수집
 
 on:
   schedule:
-    # 30분마다 (매시 0분·30분). GitHub 사정에 따라 몇 분 늦게 시작될 수 있음
-    - cron: "0,30 * * * *"
+    # 30분마다 (매시 13분·43분). 0분·30분은 GitHub 서버가 붐벼 예약 실행이 자주 건너뛰어짐
+    - cron: "13,43 * * * *"
   workflow_dispatch:      # Actions 탭에서 수동 실행 가능
     inputs:
       backfill_from:
