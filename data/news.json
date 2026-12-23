@@ -1,7 +1,7 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-22 16:16",
- "total": 408,
+ "updated_at": "2026-12-23 09:30",
+ "total": 409,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,16 +12,16 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-22 16:16",
+  "at": "2026-12-23 09:30",
   "google": 100,
-  "naver": 8,
+  "naver": 5,
   "time_fixed": 0,
   "added": 1,
   "excluded": 0,
   "no_keyword": 0,
   "pending": 1,
-  "body_checks": 6,
-  "url_resolved": "0/0"
+  "body_checks": 2,
+  "url_resolved": "1/1"
  },
  "items": [
   {
@@ -2985,6 +2985,19 @@
    "match": "title",
    "hits": "10",
    "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85VkpGYWI5MVpkYWJrY0ZZdnpnenpZQkxDdlphekI5ZTlyVFRSTFpHWmVsNkVLX3FmeXZkeDN1cE9mN05qOEFjbi1tMWQyengtVUVKY0ttT09EY0VfSGxURF9VZGpQRnMyTE9z?oc=5",
+   "time_src": "page",
+   "topic": "사고·안전"
+  },
+  {
+   "published_at": "2026-07-09 16:19",
+   "title": "경주월드 관람차 '타임라이더' 추락…탑승객 5명 병원 이송",
+   "press": "TV조선뉴스",
+   "url": "https://news.tvchosun.com/site/data/html_dir/2026/07/09/2026070990257.html",
+   "source": "google",
+   "collected_at": "2026-12-23 09:30",
+   "match": "title",
+   "hits": "4",
+   "gnews_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53Nnkya2hqWjhJSGdOSlRubnF5LUk0YmJxRjBQODlwVC1jcnVFRWVNVlRqX3NQVmNQNF8tRVlkXzJuMXZ4d2hyMzBqNkFGdzBNamh0Z1RNUUtXWVU3cUtyalJhclhhcDE1ZmJWZGFBYXhPVS12aWhsd2FFVDA5Vmc?oc=5",
    "time_src": "page",
    "topic": "사고·안전"
   },
