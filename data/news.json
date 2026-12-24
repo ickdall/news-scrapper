@@ -1,7 +1,7 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-23 23:51",
- "total": 411,
+ "updated_at": "2026-12-25 05:36",
+ "total": 412,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,16 +12,16 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-23 23:51",
+  "at": "2026-12-25 05:36",
   "google": 100,
-  "naver": 7,
+  "naver": 3,
   "time_fixed": 0,
   "added": 1,
   "excluded": 0,
   "no_keyword": 0,
-  "pending": 1,
+  "pending": 0,
   "body_checks": 2,
-  "url_resolved": "0/0"
+  "url_resolved": "1/1"
  },
  "items": [
   {
@@ -2506,6 +2506,19 @@
    "gnews_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMnJCQllfTlhsaUlGMU9MampnSEQ1Mkw5c0RvVktSSjVRTW93MmhRZFYxcDBOTUpOWEVGMk5FdjdjXzYwaGMtdTQ3NEdFRnU1SnFqOVR1d21xazBtTExCUjZtSS1NYVRwcUJtakZNTHBqeFhIanFmX0N4dHlHWlo5TDRTLXg0SGpzYlpBWDZB?oc=5",
    "time_src": "feed",
    "topic": "사고·안전"
+  },
+  {
+   "published_at": "2026-07-10 16:00",
+   "title": "가동 중단한 경주월드 놀이기구",
+   "press": "네이트",
+   "url": "https://news.nate.com/view/20260710n15127",
+   "source": "google",
+   "collected_at": "2026-12-25 05:36",
+   "match": "title",
+   "hits": "3",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wS0VLQ1ktYlhPZGVVQm9TeVJ6S1JWV3RHUXlWOU92bTFwRUxQZjRNNkhqRTVoaHpoSDI5Unp4Q3E0UUc5d011a21kb3YwWTZPQ3NV?oc=5",
+   "time_src": "feed",
+   "topic": "관광·업계 동향"
   },
   {
    "published_at": "2026-07-10 16:00",
