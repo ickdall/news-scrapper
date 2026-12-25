@@ -1,7 +1,7 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-25 05:36",
- "total": 412,
+ "updated_at": "2026-12-25 15:58",
+ "total": 413,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,18 +12,31 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-25 05:36",
+  "at": "2026-12-25 15:58",
   "google": 100,
   "naver": 3,
   "time_fixed": 0,
   "added": 1,
   "excluded": 0,
   "no_keyword": 0,
-  "pending": 0,
+  "pending": 1,
   "body_checks": 2,
-  "url_resolved": "1/1"
+  "url_resolved": "2/2"
  },
  "items": [
+  {
+   "published_at": "2026-12-24 19:21",
+   "title": "경주월드, 연말연시 이웃돕기 성금 300만원 전달",
+   "press": "전국안전신문",
+   "url": "https://www.kbsecuritynews.com/m_g.php?uid=86460&ref=aHR0cHM6Ly9tLmtic2VjdXJpdHluZXdzLmNvbS9hX3ZpZXcuaHRtbD91X2lwPTY2LjI0OS43My4xMDAmdWlkPTg2NDYw",
+   "source": "google",
+   "collected_at": "2026-12-25 15:58",
+   "match": "title",
+   "hits": "7",
+   "gnews_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbGM5OG9nQVNCSzV4cnpZLTc1Sk8xenNQM19KTGcyS3o4RHpvczlPZW81Nm9CTUgtT3F2dnFNS3VkNUR1REo2MDlXdVRnOGhhTDRiSGstQkwyeU44S2hTSy1SMWM2T1Jpdnk3TUI3dkQzdERFLVNPLVBHQ1hVODlPem9BNFBVS0Vma2x2ZzNvM3pjVDFhUEdpQk9hRGlTWm9xeGFjeVZNdnJNWkFmc042akpYTUR1YjRxTjNiSkFTWWtuRXZLQmtIUm1WTFFjTDAyMnoycWlhclVTcWxMUGc?oc=5",
+   "time_src": "feed",
+   "topic": "기부·사회공헌"
+  },
   {
    "published_at": "2026-12-23 18:00",
    "title": "[위클리오늘] 부산진구 소식 (12.23)",
