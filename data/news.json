@@ -1,7 +1,7 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-26 14:42",
- "total": 415,
+ "updated_at": "2026-12-27 02:38",
+ "total": 416,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,16 +12,16 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-26 14:42",
+  "at": "2026-12-27 02:38",
   "google": 100,
   "naver": 3,
   "time_fixed": 0,
-  "added": 2,
+  "added": 1,
   "excluded": 0,
   "no_keyword": 0,
   "pending": 1,
-  "body_checks": 3,
-  "url_resolved": "2/2"
+  "body_checks": 2,
+  "url_resolved": "1/1"
  },
  "items": [
   {
@@ -1881,6 +1881,19 @@
    "hits": "8",
    "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6a2d3dnF2RGYzbDRHQ3VQWTVJNlNuUDhsdVJGendCWlBOUkdKdkVmZXpRZmpOaGNMelI1SGF3SmpydmdkeHc3aHhEX0YtckhiMWxHcHhYODhPcEZVVWRGMml2Q0tMNjlVVmc?oc=5",
    "time_src": "page",
+   "topic": "사고·안전"
+  },
+  {
+   "published_at": "2026-07-12 16:00",
+   "title": "놀이기구 사고 잇따른 경주월드 닷새간 임시 휴장",
+   "press": "tbc.co.kr",
+   "url": "https://www.tbc.co.kr/news/view?id=208353",
+   "source": "google",
+   "collected_at": "2026-12-27 02:38",
+   "match": "title",
+   "hits": "5",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zN1lHeDI2ZklUVWhkaXhqbC1JbmJKNzBkazkxZ3gtNi1kZUtvb3BNcFFVQ0s0S2dVX0s5Y0hqY05Zd0R1YWt3WEdJY1F3d3pwYW9F?oc=5",
+   "time_src": "feed",
    "topic": "사고·안전"
   },
   {
