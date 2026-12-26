@@ -1,7 +1,7 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-25 15:58",
- "total": 413,
+ "updated_at": "2026-12-26 14:42",
+ "total": 415,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,15 +12,15 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-25 15:58",
+  "at": "2026-12-26 14:42",
   "google": 100,
   "naver": 3,
   "time_fixed": 0,
-  "added": 1,
+  "added": 2,
   "excluded": 0,
   "no_keyword": 0,
   "pending": 1,
-  "body_checks": 2,
+  "body_checks": 3,
   "url_resolved": "2/2"
  },
  "items": [
@@ -1988,6 +1988,19 @@
    "topic": "사고·안전"
   },
   {
+   "published_at": "2026-07-12 12:08",
+   "title": "대관람차 추락·롤러코스터 정지…경주월드 닷새간 임시휴장",
+   "press": "OBC 뉴스",
+   "url": "https://www.theonetv.kr/news/articleView.html?idxno=248883",
+   "source": "google",
+   "collected_at": "2026-12-26 14:42",
+   "match": "title",
+   "hits": "9",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MbUw4dnZNdW1UX1BRdDFZUGpfamVieGtQT0Z1c2hnUy1LTm5VS1BDN0lOb3pBTkNwMV9ld0tRX0trT1JHWDh6Tnc5TWFpajYydERxdEpxcGR4bEFDZ0ZmenpUMmc3UmZHd1E?oc=5",
+   "time_src": "page",
+   "topic": "사고·안전"
+  },
+  {
    "published_at": "2026-07-12 11:32",
    "title": "관람차 추락에 롤러코스터 멈춤 사고··· 경주월드, 닷새간 임시 휴장",
    "press": "대경일보",
@@ -2621,6 +2634,19 @@
    "match": "title",
    "hits": "6",
    "gnews_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ueWZFVlZ4d0lPR0RodVdxbFhVLWc4WHVUNkJaMS1tZHZITTQwc2tqT3lMYkEwUHZWNVNKOW5yRkQyNXkxOFE4QmtpTm1yS2JJU0t6dlFsNkFaRHNLX0HSAWNBVV95cUxQZXFkaUk4LTgwVjh6TEFpRTdmbndfZWFTUmFKeV9keU1CM0p4d3hyM3NLMmt2NGxvaUdhY1VfQkNBVVNFYkNfX1hkVlRsVXhWcWtwR2p1dzVUX1NMdmV5SENWejA?oc=5",
+   "time_src": "page",
+   "topic": "사고·안전"
+  },
+  {
+   "published_at": "2026-07-10 14:11",
+   "title": "경주월드, 대형관람차 빈 객차 추락…경찰 \"사람 안 다쳐 처벌 못 한다\"",
+   "press": "싱글리스트",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=750938",
+   "source": "google",
+   "collected_at": "2026-12-26 14:42",
+   "match": "title",
+   "hits": "5",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aUk9rdVV0MEYwMHdOWGxQaG1aVVl2NkpnMlIyS0h6dGFIVU9HdUFMRlRiWml0STJKOGNKSFZvZlRNTUpCalZ3czEyVEFrX3BkcHU5NHVpNGhVc1VxWE41X2hiYzNrdw?oc=5",
    "time_src": "page",
    "topic": "사고·안전"
   },
