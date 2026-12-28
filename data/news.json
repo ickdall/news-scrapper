@@ -1,7 +1,7 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-28 11:47",
- "total": 417,
+ "updated_at": "2026-12-28 15:12",
+ "total": 418,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,7 +12,7 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-28 11:47",
+  "at": "2026-12-28 15:12",
   "google": 100,
   "naver": 8,
   "time_fixed": 0,
@@ -24,6 +24,19 @@
   "url_resolved": "0/0"
  },
  "items": [
+  {
+   "published_at": "2026-12-28 12:30",
+   "title": "아세아, 3세 승계 마무리 수순…일감 몰아주기·편법 승계 다시 논란",
+   "press": "nongaek.com",
+   "url": "http://www.nongaek.com/news/articleView.html?idxno=98054",
+   "source": "naver",
+   "collected_at": "2026-12-28 15:12",
+   "match": "body",
+   "hits": "2",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "연예·화제"
+  },
   {
    "published_at": "2026-12-28 08:16",
    "title": "[승계추적] '변칙승계' 소지 농후한데도 다시 강행되고있는 아세아그룹...",
