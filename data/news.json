@@ -1,7 +1,7 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-27 02:38",
- "total": 416,
+ "updated_at": "2026-12-28 11:47",
+ "total": 417,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,18 +12,31 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-27 02:38",
+  "at": "2026-12-28 11:47",
   "google": 100,
-  "naver": 3,
+  "naver": 8,
   "time_fixed": 0,
   "added": 1,
   "excluded": 0,
   "no_keyword": 0,
   "pending": 1,
   "body_checks": 2,
-  "url_resolved": "1/1"
+  "url_resolved": "0/0"
  },
  "items": [
+  {
+   "published_at": "2026-12-28 08:16",
+   "title": "[승계추적] '변칙승계' 소지 농후한데도 다시 강행되고있는 아세아그룹...",
+   "press": "moneystorm.kr",
+   "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10062",
+   "source": "naver",
+   "collected_at": "2026-12-28 11:47",
+   "match": "body",
+   "hits": "6",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
   {
    "published_at": "2026-12-24 19:21",
    "title": "경주월드, 연말연시 이웃돕기 성금 300만원 전달",
