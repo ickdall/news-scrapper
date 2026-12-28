@@ -1,7 +1,7 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-28 15:12",
- "total": 418,
+ "updated_at": "2026-12-28 18:00",
+ "total": 419,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,7 +12,7 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-28 15:12",
+  "at": "2026-12-28 18:00",
   "google": 100,
   "naver": 8,
   "time_fixed": 0,
@@ -21,7 +21,7 @@
   "no_keyword": 0,
   "pending": 1,
   "body_checks": 2,
-  "url_resolved": "0/0"
+  "url_resolved": "1/1"
  },
  "items": [
   {
@@ -2088,6 +2088,19 @@
    "match": "title",
    "hits": "16",
    "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ET3AzRlZ3aVRONy0xbEhXUlM2dmlOS21Pd1RFMU13em5OYmM3MHdMT2d2WHdEQlNxX1A3N2xiME10ZWZXNkdrSkJuOS1kQQ?oc=5",
+   "time_src": "page",
+   "topic": "사고·안전"
+  },
+  {
+   "published_at": "2026-07-12 10:14",
+   "title": "대관람차 추락에 롤러코스터 갑자기 ‘정지’…경주월드, 시설 점검 위해 임시휴장",
+   "press": "서울Pn",
+   "url": "https://m.go.seoul.co.kr/news/2026/07/12/20260712500016?cp=en",
+   "source": "google",
+   "collected_at": "2026-12-28 18:00",
+   "match": "title",
+   "hits": "10",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tYS1lRElGMGk5b3dGQ2JCcHVqWFVQdS1fYllMLTZxWDNYUWV4czB5WWZETUhxWDFHLW5Cei01Vi1HNUIyUm9tZE9haWVNVXhGTmJsX3RCRXdRX0F1RzNPZjVCMjZVTVNSWlFpUkJn?oc=5",
    "time_src": "page",
    "topic": "사고·안전"
   },
