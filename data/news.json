@@ -1,7 +1,7 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-28 18:00",
- "total": 419,
+ "updated_at": "2026-12-29 12:00",
+ "total": 420,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,18 +12,31 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-28 18:00",
+  "at": "2026-12-29 12:00",
   "google": 100,
-  "naver": 8,
+  "naver": 9,
   "time_fixed": 0,
   "added": 1,
   "excluded": 0,
   "no_keyword": 0,
   "pending": 1,
   "body_checks": 2,
-  "url_resolved": "1/1"
+  "url_resolved": "0/0"
  },
  "items": [
+  {
+   "published_at": "2026-12-29 11:50",
+   "title": "APEC의 유산, 경북관광의 미래를 열다…2027년 ‘경북 한상’으로 세계...",
+   "press": "경북매일",
+   "url": "https://www.kbmaeil.com/article/20261229500295",
+   "source": "naver",
+   "collected_at": "2026-12-29 12:00",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "관광·업계 동향"
+  },
   {
    "published_at": "2026-12-28 12:30",
    "title": "아세아, 3세 승계 마무리 수순…일감 몰아주기·편법 승계 다시 논란",
