@@ -1,7 +1,7 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-29 14:00",
- "total": 421,
+ "updated_at": "2026-12-29 15:00",
+ "total": 425,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,18 +12,57 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-29 14:00",
+  "at": "2026-12-29 15:00",
   "google": 100,
-  "naver": 10,
+  "naver": 13,
   "time_fixed": 0,
-  "added": 1,
+  "added": 4,
   "excluded": 0,
   "no_keyword": 0,
   "pending": 1,
-  "body_checks": 2,
-  "url_resolved": "0/0"
+  "body_checks": 5,
+  "url_resolved": "1/1"
  },
  "items": [
+  {
+   "published_at": "2026-12-29 14:50",
+   "title": "APEC 1년, 보문의 밤을 깨운 경북관광… 2027년 '경북 한상'으로 세계를...",
+   "press": "대경일보",
+   "url": "https://www.dkilbo.com/news/articleView.html?idxno=566226",
+   "source": "naver",
+   "collected_at": "2026-12-29 15:00",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "관광·업계 동향"
+  },
+  {
+   "published_at": "2026-12-29 14:24",
+   "title": "경북관광, APEC 효과 잇는다...2027년 체류형 관광 승부수",
+   "press": "경북도민일보",
+   "url": "https://www.hidomin.com/news/articleView.html?idxno=735846",
+   "source": "naver",
+   "collected_at": "2026-12-29 15:00",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "관광·업계 동향"
+  },
+  {
+   "published_at": "2026-12-29 14:14",
+   "title": "보문의 밤을 깨운 경북관광…2027년 '경북 한상'으로 세계를 맞는다",
+   "press": "kpinews.kr",
+   "url": "https://www.kpinews.kr/newsView/1065589801614142",
+   "source": "naver",
+   "collected_at": "2026-12-29 15:00",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "관광·업계 동향"
+  },
   {
    "published_at": "2026-12-29 13:20",
    "title": "경북문화관광공사, '포스트 APEC' 원년 성과…2027년 '경북 한상' 띄운다",
@@ -2387,6 +2426,19 @@
    "match": "title",
    "hits": "8",
    "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiNkVtLWxYZGtMN1V6TDlOZVp5Wnktb2JSb1JyWnZXM2tJOFJTNURsa1hyd0h6b1JFeXZoaER0TERoM3pNWHhQWTRDdUZoYk1SMWpLcFVvNUdKYlhDLWhGR0VSRGxEUG5DMUVF0gFwQVVfeXFMTUtZQS1qdmw2QnBQbm94U0lCNUNnRFhYdjF1bklUN0g1V0NhZTZnQVhMMG52MnF4bDBleW1iazlSOVBHNGl4dnRkU3FnUjJkTDRwOW56SmlZVEdUWjBhOHJzU1ZUbVZCZE1kT05IU0JyXw?oc=5",
+   "time_src": "page",
+   "topic": "사고·안전"
+  },
+  {
+   "published_at": "2026-07-11 18:21",
+   "title": "이틀 만에 또 멈춘 경주월드…이번엔 '드라켄' 급정지",
+   "press": "이데일리",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=03280006645513536&mediaCodeNo=257",
+   "source": "google",
+   "collected_at": "2026-12-29 15:00",
+   "match": "title",
+   "hits": "8",
+   "gnews_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWTNYRVU3TlVwZTRiZWVsSmZ0bXAwV3hyZTE3aWcwNHJ3ZUh3eUN3aTI4YWFPT0I1dGJweTdIRWJPcDVFWnFIekJHUWRqSnhyVTAzYWstN21EOURjYXJDU21zTVg5ZjlPS1EtSDNHMkFYMXE2SlpxQU8wby1EYVJqSQ?oc=5",
    "time_src": "page",
    "topic": "사고·안전"
   },
