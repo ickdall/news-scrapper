@@ -1,7 +1,7 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-29 16:01",
- "total": 427,
+ "updated_at": "2026-12-29 19:00",
+ "total": 429,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,20 +12,44 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-29 16:01",
-  "naver": 15,
+  "at": "2026-12-29 19:00",
+  "google": 100,
+  "naver": 16,
   "time_fixed": 0,
   "added": 2,
   "excluded": 0,
   "no_keyword": 0,
   "pending": 1,
   "body_checks": 3,
-  "url_resolved": "0/0",
-  "errors": [
-   "google: GET 실패: https://news.google.com/rss/search?q=%22%EA%B2%BD%EC%A3%BC%EC%9B%94%EB%93%9C%22&hl=ko&gl=KR&ceid=KR:ko (HTTP Error 429: Too Many Requests)"
-  ]
+  "url_resolved": "0/0"
  },
  "items": [
+  {
+   "published_at": "2026-12-29 18:28",
+   "title": "APEC이 불러온 발길, 체류 관광으로…경북, 미식·철도에 승부 건다",
+   "press": "이로운넷",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=100956",
+   "source": "naver",
+   "collected_at": "2026-12-29 19:00",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "관광·업계 동향"
+  },
+  {
+   "published_at": "2026-12-29 18:24",
+   "title": "경북문화관광공사, APEC 이후 관광 수요 확대…2027년 ‘경북 한상’ 추...",
+   "press": "betanews.net",
+   "url": "https://www.betanews.net/article/view/beta202612290146",
+   "source": "naver",
+   "collected_at": "2026-12-29 19:00",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "관광·업계 동향"
+  },
   {
    "published_at": "2026-12-29 15:36",
    "title": "경북문화관광공사, '경북 한상'으로 미식·철도 연계 관광 추진",
