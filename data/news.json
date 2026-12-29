@@ -1,7 +1,7 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-29 19:00",
- "total": 429,
+ "updated_at": "2026-12-30 06:00",
+ "total": 430,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,18 +12,31 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-29 19:00",
+  "at": "2026-12-30 06:00",
   "google": 100,
-  "naver": 16,
+  "naver": 18,
   "time_fixed": 0,
-  "added": 2,
+  "added": 1,
   "excluded": 0,
   "no_keyword": 0,
   "pending": 1,
-  "body_checks": 3,
+  "body_checks": 2,
   "url_resolved": "0/0"
  },
  "items": [
+  {
+   "published_at": "2026-12-30 05:52",
+   "title": "‘먼작귀’가 부른 한겨울 오픈런…색다른 매력의 에버랜드",
+   "press": "서울경제",
+   "url": "https://www.sedaily.com/article/20132323?ref=naver",
+   "source": "naver",
+   "collected_at": "2026-12-30 06:00",
+   "match": "body",
+   "hits": "2",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "새 시설·이벤트·할인"
+  },
   {
    "published_at": "2026-12-29 18:28",
    "title": "APEC이 불러온 발길, 체류 관광으로…경북, 미식·철도에 승부 건다",
