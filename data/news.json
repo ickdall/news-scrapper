@@ -1,7 +1,7 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-29 12:00",
- "total": 420,
+ "updated_at": "2026-12-29 14:00",
+ "total": 421,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,9 +12,9 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-29 12:00",
+  "at": "2026-12-29 14:00",
   "google": 100,
-  "naver": 9,
+  "naver": 10,
   "time_fixed": 0,
   "added": 1,
   "excluded": 0,
@@ -24,6 +24,19 @@
   "url_resolved": "0/0"
  },
  "items": [
+  {
+   "published_at": "2026-12-29 13:20",
+   "title": "경북문화관광공사, '포스트 APEC' 원년 성과…2027년 '경북 한상' 띄운다",
+   "press": "신아일보",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100375",
+   "source": "naver",
+   "collected_at": "2026-12-29 14:00",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "관광·업계 동향"
+  },
   {
    "published_at": "2026-12-29 11:50",
    "title": "APEC의 유산, 경북관광의 미래를 열다…2027년 ‘경북 한상’으로 세계...",
