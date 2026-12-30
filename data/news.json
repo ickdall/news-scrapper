@@ -1,7 +1,7 @@
 {
  "keyword": "경주월드",
- "updated_at": "2026-12-30 06:00",
- "total": 430,
+ "updated_at": "2026-12-30 09:01",
+ "total": 431,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,8 +12,7 @@
   "기타"
  ],
  "last_run": {
-  "at": "2026-12-30 06:00",
-  "google": 100,
+  "at": "2026-12-30 09:01",
   "naver": 18,
   "time_fixed": 0,
   "added": 1,
@@ -21,9 +20,25 @@
   "no_keyword": 0,
   "pending": 1,
   "body_checks": 2,
-  "url_resolved": "0/0"
+  "url_resolved": "0/0",
+  "errors": [
+   "google: GET 실패: https://news.google.com/rss/search?q=%22%EA%B2%BD%EC%A3%BC%EC%9B%94%EB%93%9C%22&hl=ko&gl=KR&ceid=KR:ko (HTTP Error 429: Too Many Requests)"
+  ]
  },
  "items": [
+  {
+   "published_at": "2026-12-30 08:46",
+   "title": "경북문화관광공사, 내년 '경북 한상' 내걸고 미식·철도 관광 육성…APE...",
+   "press": "metroseoul.co.kr",
+   "url": "https://www.metroseoul.co.kr/article/20261229501196",
+   "source": "naver",
+   "collected_at": "2026-12-30 09:01",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "관광·업계 동향"
+  },
   {
    "published_at": "2026-12-30 05:52",
    "title": "‘먼작귀’가 부른 한겨울 오픈런…색다른 매력의 에버랜드",
