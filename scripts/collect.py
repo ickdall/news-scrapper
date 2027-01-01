@@ -25,12 +25,14 @@ from pathlib import Path
 
 KEYWORD = os.environ.get("NEWS_KEYWORD", "경주월드")
 ROOT = Path(__file__).resolve().parent.parent
-DATA_DIR = ROOT / "data"
+# 경쟁 테마파크 같은 다른 키워드는 NEWS_DATA_DIR(예: data/rivals/everland)에 따로 저장.
+# 제외 목록·주제 분류는 그 폴더에 없으면 기본 data/ 의 것을 같이 씀
+DATA_DIR = ROOT / os.environ.get("NEWS_DATA_DIR", "data")
 CSV_PATH = DATA_DIR / "news.csv"
 JSON_PATH = DATA_DIR / "news.json"
 PRESS_MAP_PATH = DATA_DIR / "press_map.json"
-EXCLUDE_PATH = DATA_DIR / "exclude.csv"
-TOPICS_PATH = DATA_DIR / "topics.csv"
+EXCLUDE_PATH = DATA_DIR / "exclude.csv" if (DATA_DIR / "exclude.csv").exists() else ROOT / "data" / "exclude.csv"
+TOPICS_PATH = DATA_DIR / "topics.csv" if (DATA_DIR / "topics.csv").exists() else ROOT / "data" / "topics.csv"
 PENDING_PATH = DATA_DIR / "pending.json"    # 원문 페이지가 안 열려 본문 확인을 기다리는 기사
 REJECTED_PATH = DATA_DIR / "rejected.json"  # 본문에 키워드가 없어 걸러진 기사(다시 확인하지 않음)
 PENDING_DAYS = 3  # 이 기간 동안 본문을 끝내 확인하지 못하면 버림
@@ -377,7 +379,7 @@ def _write_if_changed(path: Path, text: str) -> bool:
 def save(rows: list[dict], press_map: dict, stats: dict, pending: list[dict], rejected: dict,
          topic_order: list[str] | None = None) -> bool:
     """바뀐 내용이 있을 때만 파일을 쓴다(변화 없으면 커밋도 생기지 않음). 바뀌었으면 True."""
-    DATA_DIR.mkdir(exist_ok=True)
+    DATA_DIR.mkdir(parents=True, exist_ok=True)
     rows.sort(key=lambda r: (r["published_at"], r["title"]), reverse=True)
     items = [{k: r.get(k, "") for k in FIELDS} for r in rows]
     topic_order = topic_order or []
@@ -618,7 +620,7 @@ def load_json(path: Path, default):
 
 def main() -> int:
     press_map = dict(SEED_PRESS_MAP)
-    learned = load_json(PRESS_MAP_PATH, {})
+    learned = {**load_json(ROOT / "data" / "press_map.json", {}), **load_json(PRESS_MAP_PATH, {})}
     press_map.update({k: v for k, v in learned.items() if "." not in v})
     now_dt = datetime.now(KST)
     now = now_dt.strftime("%Y-%m-%d %H:%M")

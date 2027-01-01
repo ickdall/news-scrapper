@@ -43,6 +43,9 @@ header p { margin: 0; color: var(--text-secondary); }
 .health { margin-top: 6px !important; font-size: 13px; color: var(--text-primary) !important; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 .health .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex: none; }
 .health .sub { color: var(--text-secondary); }
+#compare .sub { color: var(--text-secondary); font-size: 12px; margin: 4px 0 8px; }
+#compare { margin-top: 16px; } #compare .tblwrap { overflow-x: auto; }
+#kw { margin: 6px 0 4px; flex-wrap: wrap; }
 .health a { color: var(--link); }
 .tsub { display: none; color: var(--text-secondary); font-size: 12px; margin-top: 2px; }
 .tablewrap { overflow-x: auto; }
@@ -145,7 +148,8 @@ footer { margin-top: 24px; color: var(--text-secondary); font-size: 12px; }
 <div class="viz-root">
 <div class="wrap">
   <header>
-    <h1>경주월드 뉴스 트래커</h1>
+    <h1 id="h1">경주월드 뉴스 트래커</h1>
+    <div class="seg" id="kw" role="group" aria-label="테마파크" hidden></div>
     <p id="meta">데이터를 불러오는 중…</p>
     <p id="health" class="health" hidden></p>
   </header>
@@ -250,17 +254,44 @@ function periodLabel() {
 }
 
 // GitHub Pages 에서는 raw 주소에서 최신 데이터를 직접 읽어 Pages 재배포를 기다리지 않는다.
-function dataUrls() {
+function dataUrls(file = "data/news.json") {
   const urls = [];
   const m = location.hostname.match(/^([^.]+)\.github\.io$/);
   const repo = location.pathname.split("/").filter(Boolean)[0];
-  if (m && repo) urls.push(`https://raw.githubusercontent.com/${m[1]}/${repo}/master/data/news.json?t=${Date.now()}`);
-  urls.push(`data/news.json?t=${Date.now()}`);
+  if (m && repo) urls.push(`https://raw.githubusercontent.com/${m[1]}/${repo}/master/${file}?t=${Date.now()}`);
+  urls.push(`${file}?t=${Date.now()}`);
   return urls;
+}
+async function fetchText(file) {
+  for (const u of dataUrls(file)) {
+    try { const r = await fetch(u, { cache: "no-store" }); if (r.ok) return r.text(); } catch (e) { /* 다음 주소 */ }
+  }
+  return null;
+}
+// 경주월드 + 경쟁 테마파크(data/rivals.csv). 주소 뒤 #k=everland 처럼 골라 봄
+const PARKS = [{ slug: "", keyword: "경주월드", name: "경주월드", dir: "data", wf: "collect.yml" }];
+let PARK = PARKS[0];
+async function loadParks() {
+  const t = await fetchText("data/rivals.csv");
+  if (t) for (const line of t.trim().split(/\r?\n/).slice(1)) {
+    const [slug, keyword, name] = line.split(",");
+    if (slug) PARKS.push({ slug, keyword, name: name || keyword, dir: `data/rivals/${slug}`, wf: "collect_rivals.yml" });
+  }
+  const k = new URLSearchParams(location.hash.slice(1)).get("k") || "";
+  PARK = PARKS.find((p) => p.slug === k) || PARKS[0];
+  $("#h1").textContent = `${PARK.name} 뉴스 트래커`;
+  document.title = `${PARK.name} 뉴스 트래커`;
+  document.querySelector('a.btn[download]').setAttribute("href", `${PARK.dir}/news.csv`);
+  if (PARKS.length > 1) {
+    $("#kw").innerHTML = PARKS.map((p) => `<button data-k="${p.slug}" aria-pressed="${p === PARK}">${esc(p.name)}</button>`).join("");
+    $("#kw").querySelectorAll("button").forEach((b) => b.onclick = () => { location.hash = b.dataset.k ? `k=${b.dataset.k}` : ""; location.reload(); });
+    $("#kw").hidden = false;
+  }
 }
 
 async function load() {
-  for (const u of dataUrls()) {
+  await loadParks();
+  for (const u of dataUrls(`${PARK.dir}/news.json`)) {
     try {
       const r = await fetch(u, { cache: "no-store" });
       if (r.ok) return r.json();
@@ -591,7 +622,7 @@ async function loadHealth() {
   if (!repo) return;
   let runs;
   try {
-    const r = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/collect.yml/runs?per_page=10`);
+    const r = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/${PARK.wf}/runs?per_page=10`);
     if (!r.ok) return; // 요청 한도 초과 등: 표시하지 않음
     runs = (await r.json()).workflow_runs || [];
   } catch (e) { return; }
@@ -620,7 +651,6 @@ function showLastRun() {
   const t = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }).format(new Date(lastRunAt));
   m.textContent = m.textContent.replace(/ · 마지막 수집 .*$/, "") + ` · 마지막 수집 ${t} (KST)`;
 }
-loadHealth();
 
 load().then((d) => {
   state.topicOrder = (d.topics && d.topics.length) ? d.topics : [...new Set(d.items.map((r) => r.topic || "기타"))].sort((a, b) => (a === "기타") - (b === "기타") ||
@@ -630,10 +660,32 @@ load().then((d) => {
   $("#meta").textContent = `키워드 "${d.keyword}" · 누적 ${fmt(d.total)}건`;
   showLastRun();
   render();
-}).catch((e) => {
+}).finally(() => { loadHealth(); renderCompare().catch(() => {}); }).catch((e) => {
   $("#meta").textContent = "";
-  $("#tiles").innerHTML = `<div class="card error">${esc(e.message)} 아직 첫 수집 전이라면 Actions 탭에서 "뉴스 수집"을 실행해 주세요.</div>`;
+  $("#tiles").innerHTML = `<div class="card error">${esc(e.message)} ${PARK.slug ? "경쟁 테마파크 뉴스는 첫 수집이 끝나면 보여요(3시간마다 수집)." : '아직 첫 수집 전이라면 Actions 탭에서 "뉴스 수집"을 실행해 주세요.'}</div>`;
 });
+// 테마파크별 월별 기사 수 비교
+async function renderCompare() {
+  if (PARKS.length < 2) return;
+  const months = []; const now = new Date(Date.now() + 9 * 3600e3);
+  for (let i = 5; i >= 0; i--) { const d = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - i, 1)); months.push(d.toISOString().slice(0, 7)); }
+  const since30 = kstDate(new Date(Date.now() - 29 * 86400e3));
+  const rows = await Promise.all(PARKS.map(async (p) => {
+    const t = await fetchText(`${p.dir}/news.json`); if (!t) return { p, none: true };
+    const items = (JSON.parse(t).items || []).filter((r) => r.published_at);
+    const c = {}; for (const r of items) { const m = r.published_at.slice(0, 7); c[m] = (c[m] || 0) + 1; }
+    return { p, c, d30: items.filter((r) => r.published_at.slice(0, 10) >= since30).length, tot: items.length };
+  }));
+  const el = document.createElement("section"); el.className = "card"; el.id = "compare";
+  el.innerHTML = `<h2>테마파크별 기사 수</h2><p class="sub">본문에 그 이름이 들어간 기사 · 월별 · 행을 누르면 그 테마파크 기사를 봐요</p>
+    <div class="tblwrap"><table><thead><tr><th>테마파크</th>${months.map((m) => `<th class="num">${+m.slice(5)}월</th>`).join("")}<th class="num">최근 30일</th><th class="num">누적</th></tr></thead><tbody>${rows.map((r) =>
+      `<tr data-k="${r.p.slug}" style="cursor:pointer"><td>${r.p === PARK ? "<b>" + esc(r.p.name) + "</b>" : esc(r.p.name)}</td>${r.none ? `<td colspan="${months.length + 2}" class="sub">첫 수집 전</td>` :
+      months.map((m) => `<td class="num">${fmt(r.c[m] || 0)}</td>`).join("") + `<td class="num">${fmt(r.d30)}</td><td class="num">${fmt(r.tot)}</td>`}</tr>`).join("")}</tbody></table></div>
+    <p class="sub">경쟁 테마파크는 수집을 시작한 날부터 모아서, 그 이전 달은 적게 나와요.</p>`;
+  document.querySelector(".wrap").appendChild(el);
+  el.querySelectorAll("tr[data-k]").forEach((tr) => tr.onclick = () => { location.hash = tr.dataset.k ? `k=${tr.dataset.k}` : ""; location.reload(); });
+}
+
 </script>
 </body>
 </html>
