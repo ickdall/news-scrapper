@@ -619,7 +619,7 @@ load().then((d) => {
     d.items.filter((r) => r.topic === b).length - d.items.filter((r) => r.topic === a).length);
   state.all = d.items.filter((r) => r.published_at).map((r) => ({ ...r, topic: r.topic || "기타", _t: parse(r.published_at).getTime(), _d: r.published_at.slice(0, 10) }))
     .sort((a, b) => b._t - a._t);
-  $("#meta").textContent = `키워드 "${d.keyword}" · 누적 ${fmt(d.total)}건 · 마지막 업데이트 ${d.updated_at} (KST)`;
+  $("#meta").textContent = `키워드 "${d.keyword}" · 누적 ${fmt(d.total)}건 · 마지막 새 기사 반영 ${d.updated_at} (KST) · 수집은 1시간마다 확인해요`;
   render();
 }).catch((e) => {
   $("#meta").textContent = "";
