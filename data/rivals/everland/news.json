@@ -1,7 +1,7 @@
 {
  "keyword": "에버랜드",
- "updated_at": "2027-01-01 16:50",
- "total": 80,
+ "updated_at": "2027-01-02 02:37",
+ "total": 159,
  "topics": [
   "사고·안전",
   "기부·사회공헌",
@@ -12,18 +12,31 @@
   "기타"
  ],
  "last_run": {
-  "at": "2027-01-01 16:50",
+  "at": "2027-01-02 02:37",
   "google": 100,
-  "naver": 1000,
+  "naver": 100,
   "time_fixed": 0,
-  "added": 80,
+  "added": 79,
   "excluded": 0,
   "no_keyword": 0,
-  "pending": 748,
+  "pending": 671,
   "body_checks": 80,
-  "url_resolved": "80/80"
+  "url_resolved": "20/20"
  },
  "items": [
+  {
+   "published_at": "2027-01-01 10:00",
+   "title": "[김성주 더봄] 북극 하늘의 오로라를 보러 갈 용기, 새해 복을 가져갈 용...",
+   "press": "womaneconomy.co.kr",
+   "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262884",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
   {
    "published_at": "2027-01-01 09:31",
    "title": "눈썰매 공짜라 갔다가 추가 요금 낸다? 1월 서울랜드·에버랜드·롯데월드 실제 결제 조건 비교",
@@ -35,6 +48,162 @@
    "hits": "4",
    "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Scl9NYkNJdXpfN3d0dnBOTG84T3l4SGdnUi0yUjJHc21pS0hhbVE5MVlrREk1NlR2LU5XN0E1UFZyVmVCRGtWakhTbGNZMnkycWFUVmYzek1kcVFvQ01qajV6b3NTWjdZczFTRw?oc=5",
    "time_src": "page",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2027-01-01 06:36",
+   "title": "'메에~'하며 깡충 뛰어오른 2027 정미년 희망",
+   "press": "비즈워치",
+   "url": "https://news.bizwatch.co.kr/article/consumer/2026/12/28/0009",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "6",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2027-01-01 02:00",
+   "title": "이상일 용인시장, 산업·재정 경쟁력 넘어 환경안전과 문화정책까지 성...",
+   "press": "fieldnews.kr",
+   "url": "http://www.fieldnews.kr/news/articleView.html?idxno=34382",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "사고·안전"
+  },
+  {
+   "published_at": "2027-01-01 00:00",
+   "title": "2027년 '붉은 양의 해', 새해 복 많이 받으세요! [포토오늘]",
+   "press": "sisaon.co.kr",
+   "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=207243",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "2",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-31 17:06",
+   "title": "\"양처럼 천천히, 꼼꼼하게 … 나만의 길 가는 해 되길\"",
+   "press": "매일경제",
+   "url": "https://www.mk.co.kr/article/12247176",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "7",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-31 16:56",
+   "title": "용인시, 전국 자치경쟁력 2년 연속 2위…기후정책도 최우수",
+   "press": "discoverynews.kr",
+   "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1111417",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-31 16:34",
+   "title": "용인특례시, 문화정책 평가 2년 연속 최우수상",
+   "press": "pointdaily.co.kr",
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331989",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-31 15:32",
+   "title": "용인특례시, '2026 전국 기초단체장 매니페스토 문화정책 콘체르토' 2년...",
+   "press": "매일일보",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2037369",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-31 14:30",
+   "title": "통신 넘어 AI로…SKT의 한 해 발자취",
+   "press": "지디넷코리아",
+   "url": "https://zdnet.co.kr/view/?no=20261231123136",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-31 09:20",
+   "title": "경주·베이징·선전...세 차례 中·韓 정상회담으로 쌓아올린 신뢰와 협...",
+   "press": "중앙일보",
+   "url": "https://www.joongang.co.kr/article/25492349",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "3",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-31 09:06",
+   "title": "닥터루템, '모벰버 카 밋 2026' 참가 가족에 건강 선물 전달",
+   "press": "itbiznews.com",
+   "url": "https://www.itbiznews.com/news/articleView.html?idxno=236003",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기부·사회공헌"
+  },
+  {
+   "published_at": "2026-12-31 00:32",
+   "title": "워터파크 비수기에도 ‘먼작귀 스파’ 뜨거운 흥행",
+   "press": "동아일보",
+   "url": "https://www.donga.com/news/Economy/article/all/20261230/135293732/2",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-30 23:14",
+   "title": "경기남부광역철도 국가계획 확정… 용인 반도체산단 잇는 경강선은 또 ...",
+   "press": "더리포트",
+   "url": "https://www.thereport.co.kr/news/articleView.html?idxno=94887",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
    "topic": "기타"
   },
   {
@@ -51,6 +220,97 @@
    "topic": "관광·업계 동향"
   },
   {
+   "published_at": "2026-12-30 18:34",
+   "title": "[똑똑한유통] CJ제일제당 ‘햇반 30곡밥’ 완판, 동원그룹 AI 이노피아드...",
+   "press": "ekn.kr",
+   "url": "https://www.ekn.kr/web/view.php?key=20261230020199754",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-30 15:04",
+   "title": "캐릭터에 지갑 여는 2030…먼작귀·해리포터 ‘콜라보 마케팅’ 통했다",
+   "press": "동아일보",
+   "url": "https://www.donga.com/news/Economy/article/all/20261230/135290664/1",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "2",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-30 15:00",
+   "title": "새해 되면 카드 혜택 초기화?…카드사마다 제각각",
+   "press": "한스경제",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899804",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2026-12-30 14:50",
+   "title": "KFC, 산리오 '폼폼푸린' 협업 신메뉴 '올댓치즈' 시리즈 출시",
+   "press": "ziksir.com",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=159064",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-30 14:42",
+   "title": "KFC, 폼폼푸린 협업 '올댓치즈' 내년 1월 5일 출시…앱 사전 투표 시 단...",
+   "press": "pinpointnews.co.kr",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519246",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-30 14:32",
+   "title": "[2026 수입차 결산]폭스바겐, 골프 판매 87% 급증…TDI·GTI 흥행에 골프...",
+   "press": "asiatime.co.kr",
+   "url": "https://www.asiatime.co.kr/article/20261230500315",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-30 14:14",
+   "title": "KFC는 폼폼푸린, 일리윤은 해리포터…유통업계, 새해 한정판에 캐릭터 ...",
+   "press": "파이낸셜포스트",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309550",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
    "published_at": "2026-12-30 14:11",
    "title": "‘먼작귀’가 부른 한겨울 오픈런…색다른 매력의 에버랜드",
    "press": "미주한국일보",
@@ -64,6 +324,19 @@
    "topic": "새 시설·이벤트·할인"
   },
   {
+   "published_at": "2026-12-30 12:34",
+   "title": "[포토] 폭풍 성장 슈바오, 나무도 잘 타요",
+   "press": "아주경제",
+   "url": "https://www.ajunews.com/view/20261230123248908",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
    "published_at": "2026-12-30 11:49",
    "title": "에버랜드, 오픈런 부른 '먼작귀' 열풍에 포토타임 추가 운영",
    "press": "뉴시스",
@@ -74,6 +347,71 @@
    "hits": "13",
    "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2Q2M5OHhWZklRa2g1NkVfNE1qVGM3N0w5cGxNRVJWamFtQWkwb0tCdy1OVXNvYWw1ajJTTGlSTkZrVzd1OXR0aTgzZ0kwWU1weUpaeFJDeXpIR2RnVzJiQdIBeEFVX3lxTFBPb0hObTF3RjhNUWpoT05UTU5jWEp6RTF5WHlWNEJ3eWtvbW5WYzJvSi1nT3F2bE1ZVVh4bks1RUwxc3BqTDdlRXNXMUVhTDhyc3hPUFBUNlZnNVlOY2JTUU82OXlGSEVldWVGNE02SXJ3dWxjVFhTWg?oc=5",
    "time_src": "page",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2026-12-30 11:33",
+   "title": "슈바오 '나무가 좋아요'",
+   "press": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/PYH20261230089900061?input=1196m",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-30 11:32",
+   "title": "폭풍 성장 슈바오, 나무도 잘 타요",
+   "press": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/PYH20261230088400061?input=1196m",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-30 11:32",
+   "title": "나무 타는 슈바오",
+   "press": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/PYH20261230088700061?input=1196m",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-30 11:04",
+   "title": "KFC, 폼폼푸린 30주년 기념 '올댓치즈' 6종 신메뉴 1월 5일 선봬",
+   "press": "위키트리",
+   "url": "https://www.wikitree.co.kr/articles/1187587",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-30 10:14",
+   "title": "KFC \"폼폼푸린 협업 신메뉴 투표하면 30% 할인 쿠폰\"",
+   "press": "브레이크뉴스",
+   "url": "http://www.breaknews.com/1265333",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
    "topic": "새 시설·이벤트·할인"
   },
   {
@@ -90,6 +428,19 @@
    "topic": "새 시설·이벤트·할인"
   },
   {
+   "published_at": "2026-12-30 09:01",
+   "title": "삼호산 등산로 품은 '문수로 비스타 더파크' 잔여세대 선착순 동·호지...",
+   "press": "전자신문",
+   "url": "https://www.etnews.com/20261229000411",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
    "published_at": "2026-12-30 08:49",
    "title": "에버랜드, 눈썰매장 '스노우 버스터' 개장",
    "press": "한국아이닷컴",
@@ -100,6 +451,97 @@
    "hits": "8",
    "gnews_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83Q3dpcGp0VFpfMVE2TkJFeDhhWURfTjJQUHJwU1N2ZF9QWUZuLUwwd3FvWk1jV214Z3VlZkJSWEdLS0Qya3h4OHpTeE53clBEbFhaRl9oajV4eWctZzRxQ1ZETi1PQ2g3cTZ30gFvQVVfeXFMT3RNRTJQbWdleWk4YzRPeGp2MjJnSnpJSEFOZlpoeW5rcUNMQ21HWGdSQnBXRzU3SGwzVWIwazM4RXQ2eTExNzUxd1JiVUNkNDlKUWFqNVhfekRFbF9tN1FHcWhtVThYeWE1Z09RMUlj?oc=5",
    "time_src": "page",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2026-12-30 08:36",
+   "title": "KFC, 산리오 ‘폼폼푸린’과 협업…신메뉴 ‘올댓치즈’ 출시",
+   "press": "비욘드포스트",
+   "url": "http://www.beyondpost.co.kr/view.php?ud=20261230083343799546a9e4dd7f_30",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-30 08:12",
+   "title": "KFC, '올댓치즈' 출시 맞아 앱 이벤트→선공개 프로모션",
+   "press": "싱글리스트",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=793516",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2026-12-30 07:02",
+   "title": "휴게소·복합몰로 눈 돌린 버거…특수상권 공략 가속",
+   "press": "theviewers.co.kr",
+   "url": "https://theviewers.co.kr/View.aspx?No=4378682",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "6",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-30 06:30",
+   "title": "루이·후이 중국 소식은?…현지 생활 2주차 영상 공개",
+   "press": "이투데이",
+   "url": "https://www.etoday.co.kr/news/view/2666614",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "연예·화제"
+  },
+  {
+   "published_at": "2026-12-30 06:01",
+   "title": "“적금 하나에 6개 브랜드 혜택” 카카오뱅크 파트너적금, 103만 계좌 모...",
+   "press": "한국경제",
+   "url": "https://magazine.hankyung.com/business/article/202612249795b",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2026-12-30 05:52",
+   "title": "‘먼작귀’가 부른 한겨울 오픈런…색다른 매력의 에버랜드",
+   "press": "서울경제",
+   "url": "https://www.sedaily.com/article/20132323?ref=naver",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "41",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2026-12-29 18:00",
+   "title": "딱 일주일만…지금 바로 'KFC 무제한 치킨 1+1' 혜택 받는 방법",
+   "press": "위키트리",
+   "url": "https://www.wikitree.co.kr/articles/1187418",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
    "topic": "새 시설·이벤트·할인"
   },
   {
@@ -116,6 +558,32 @@
    "topic": "새 시설·이벤트·할인"
   },
   {
+   "published_at": "2026-12-29 16:54",
+   "title": "치이카와에 이어 폼폼푸린이 온다. KFC, 산리오 폼폼푸린과 컬래버레이...",
+   "press": "gamechosun.co.kr",
+   "url": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229769",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-29 16:30",
+   "title": "에버랜드, 눈썰매장 '스노우 버스터' 순차 개장…30일 패밀리·내년 1월...",
+   "press": "이코노뉴스",
+   "url": "http://www.econonews.co.kr/news/articleView.html?idxno=449397",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "10",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
    "published_at": "2026-12-29 16:30",
    "title": "에버랜드, 눈썰매장 '스노우 버스터' 순차 개장…30일 패밀리·내년 1월 1일 레이싱 코스 운영",
    "press": "이코노뉴스",
@@ -126,6 +594,84 @@
    "hits": "10",
    "gnews_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83Q3V2cGRSLVlaVHM1RnIyNDZycmZwVGhkVjF5b2RKYWhUUDVhYXFnZUdoTWRadV9ySFJtSzR6UDkzZ2V2OWdBT29GTWtTdlBNcGtMR2ExcDI3cXptTmc0SUFlVklwX1llajRCb3hvMA?oc=5",
    "time_src": "page",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2026-12-29 16:18",
+   "title": "카운트다운에 불꽃·해돋이…테마파크 연말연시 축제",
+   "press": "asiatoday.co.kr",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011527",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "10",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2026-12-29 16:02",
+   "title": "\"823년에 한 번 찾아오는 행운?\"…금·토·일 5번인 2027년 1월",
+   "press": "아주경제",
+   "url": "https://www.ajunews.com/view/20261229145757000",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-29 15:14",
+   "title": "SKT, 신뢰 회복부터 AI 일상까지···2026년 돌아보니",
+   "press": "finomy.com",
+   "url": "http://www.finomy.com/news/articleView.html?idxno=271294",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-29 14:46",
+   "title": "[기획] 유통가 덮친 캐릭터 열풍…성장동력이냐, 반짝 특수냐",
+   "press": "매일일보",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2036337",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-29 14:46",
+   "title": "[기획] 놀이공원까지 점령한 캐릭터…레저업계 비수기 돌파구",
+   "press": "매일일보",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2036186",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "2",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "관광·업계 동향"
+  },
+  {
+   "published_at": "2026-12-29 14:32",
+   "title": "에버랜드, 눈썰매장 '스노우 버스터' 순차 개장···새해 첫날 전면 운...",
+   "press": "ziksir.com",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=158828",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "8",
+   "gnews_url": "",
+   "time_src": "naver",
    "topic": "새 시설·이벤트·할인"
   },
   {
@@ -142,6 +688,45 @@
    "topic": "새 시설·이벤트·할인"
   },
   {
+   "published_at": "2026-12-29 14:30",
+   "title": "[똑똑한소비] 재능교육, 미래엔, 위버스브레인, EBS, 에누마, YBM, 올마이투어, 바운스, 키녹, 노랑풍선, 하나투어, 봉래헌, 에버랜드",
+   "press": "에너지경제신문",
+   "url": "https://m.ekn.kr/view.php?key=20261229022179215",
+   "source": "google",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "9",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5US3dwUkkwNWRyYjBTbGphb3VLekd5ZG5xTHB6OWhpWXJtblJWZ0tGNXNUWlEwTTU1WjlOdzZKamtKX1NmZ1ZWSExvNVhEeDhKai1OcXhRbmthV0k?oc=5",
+   "time_src": "page",
+   "topic": "관광·업계 동향"
+  },
+  {
+   "published_at": "2026-12-29 14:30",
+   "title": "[똑똑한소비] 재능교육, 미래엔, 위버스브레인, EBS, 에누마, YBM, 올마이...",
+   "press": "ekn.kr",
+   "url": "https://www.ekn.kr/web/view.php?key=20261229022179215",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "9",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-29 14:16",
+   "title": "[유통레이더] 이마트, 삼양그룹, 롯데멤버스, LG생활건강, 에버랜드, 롯...",
+   "press": "데일리한국",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1439593",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "6",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
    "published_at": "2026-12-29 14:14",
    "title": "[유통레이더] 이마트, 삼양그룹, 롯데멤버스, LG생활건강, 에버랜드, 롯데월드, 노랑풍선 外",
    "press": "데일리한국",
@@ -152,6 +737,19 @@
    "hits": "6",
    "gnews_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VdDhVRE94Smw0eGhkeG9zM1U5VmdWRlJOelZ1QS1UME45LThpMEdnXzNKTnRrWHZVT1Q3X2w0UXBpd3RMR3A3ZmhsVVAtM0lRd2tJaldaRkhvSXJDYWNnei1YNlZ6SjNJU2djbkFUd9IBc0FVX3lxTE5SWjdhZm5SRENSVGJRbFY0dWtab2FrTm94eVk0RzdPeWwtMkJTUlVUc28tSWJnZWlqYS12bW9XcGd6eWhhb1hXRHA1RllVNHhFZEpDY0tTdXdtM0hDc1FkWEltUzFLd1RRUnB0aHk2cmNqc1k?oc=5",
    "time_src": "page",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-29 14:01",
+   "title": "에버랜드, 눈썰매로 질주하고 붕어빵 앞에서 급제동…스노우 버스터 개...",
+   "press": "스포츠동아",
+   "url": "https://sports.donga.com/life/article/all/20261229/135283373/1",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "10",
+   "gnews_url": "",
+   "time_src": "naver",
    "topic": "기타"
   },
   {
@@ -168,6 +766,19 @@
    "topic": "새 시설·이벤트·할인"
   },
   {
+   "published_at": "2026-12-29 13:24",
+   "title": "“겨울방학, 눈썰매 타러 갈까?”…에버랜드·서울랜드, 설원 위 질주 시...",
+   "press": "이투데이",
+   "url": "https://www.etoday.co.kr/news/view/2666323",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "7",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "관광·업계 동향"
+  },
+  {
    "published_at": "2026-12-29 13:22",
    "title": "“겨울방학, 눈썰매 타러 갈까?”…에버랜드·서울랜드, 설원 위 질주 시작",
    "press": "이투데이",
@@ -179,6 +790,58 @@
    "gnews_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iVVV5MWNxclo2RlZfWjBWRmR1QnFWTFZKNkp1VjcyZEU4VHRDdjd1UUF6eG9DNHVSZ1RZZlljZ3B1S1gzTWJmYkt5QzFfRVhsTVZHeg?oc=5",
    "time_src": "page",
    "topic": "관광·업계 동향"
+  },
+  {
+   "published_at": "2026-12-29 11:54",
+   "title": "에버랜드 눈썰매장 '스노우 버스터' 개장…치이카와와 겨울 손님 잡는다",
+   "press": "the-pr.co.kr",
+   "url": "https://www.the-pr.co.kr/news/articleView.html?idxno=63920",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "10",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2026-12-29 11:48",
+   "title": "에버랜드 ‘스노우 버스터’",
+   "press": "문화일보",
+   "url": "https://www.munhwa.com/article/11642000?ref=naver",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "2",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-29 11:42",
+   "title": "[호텔·리조트 트렌드] 보고 떠나는 부산에서 머무는 부산으로… 야간관...",
+   "press": "베이비뉴스",
+   "url": "https://www.ibabynews.com/news/articleView.html?idxno=159165",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "10",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2026-12-29 11:20",
+   "title": "[AI 딥다이브] SKT, 올해 신뢰 회복 주력… AI 사업 구체화",
+   "press": "대한경제",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291100280640127",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
   },
   {
    "published_at": "2026-12-29 11:19",
@@ -218,6 +881,19 @@
    "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JcE93VmdvdFk0WkdvYWZyZ0lWTHpfQTUwYmo4ZUJRZVhpOHlQc3pjX2ZNNG5aUC1UY214Z2owNVdYTk5sQ1gtNXhDZVVjX2FKQUw3dDQ0YUsxUE9Cb3BfakZNRnY2MHN4RGxYMQ?oc=5",
    "time_src": "page",
    "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-29 10:23",
+   "title": "에버랜드, 겨울 눈썰매장 '스노우 버스터' 순차 가동",
+   "press": "전자신문",
+   "url": "https://www.etnews.com/20261229000186",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "5",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "관광·업계 동향"
   },
   {
    "published_at": "2026-12-29 10:23",
@@ -285,6 +961,32 @@
    "topic": "새 시설·이벤트·할인"
   },
   {
+   "published_at": "2026-12-29 09:44",
+   "title": "겨울방학 아이와 어디 갈까? 에버랜드 눈썰매장 개장…캐리비안 베이까...",
+   "press": "키즈맘",
+   "url": "https://www.kizmom.com/news/articleView.html?idxno=114960",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "12",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2026-12-29 09:26",
+   "title": "에버랜드, 겨울 눈썰매장 '스노우 버스터' 순차 개장…패밀리·레이싱 ...",
+   "press": "widedaily.com",
+   "url": "https://www.widedaily.com/news/articleView.html?idxno=306970",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "7",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
    "published_at": "2026-12-29 09:26",
    "title": "에버랜드 눈썰매장 문 연다…가족 코스 30일·레이싱은 새해 첫날",
    "press": "뉴스퀘스트",
@@ -296,6 +998,19 @@
    "gnews_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1teFNERTN6Y0xnN1U5MDlQandWRjVPYnI2a3BFTW42c0JpeTJLNXFJUGhuSmJVLWo0OXAxYS1pS0pLdDRUVDdSLS1mV1A4MC1QUFZUai1IRFBXaDR0QVdqeUk3WlBvNlFKZks5TWkzNA?oc=5",
    "time_src": "page",
    "topic": "관광·업계 동향"
+  },
+  {
+   "published_at": "2026-12-29 09:26",
+   "title": "\"쿠키런 모험부터 눈썰매·양몰이까지\"…테마파크 3사, 새해 나들이객 ...",
+   "press": "newsian.co.kr",
+   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=104041",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "10",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "단체 나들이·체험"
   },
   {
    "published_at": "2026-12-29 09:15",
@@ -311,6 +1026,19 @@
    "topic": "새 시설·이벤트·할인"
   },
   {
+   "published_at": "2026-12-29 09:00",
+   "title": "에버랜드부터 캐리비안 베이까지…'먼작귀'에 빠진 겨울 나들이객",
+   "press": "moneystorm.kr",
+   "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10115",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "5",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "단체 나들이·체험"
+  },
+  {
    "published_at": "2026-12-29 08:58",
    "title": "\"썰매 안 들고 올라간다\"…에버랜드 눈썰매장 입장객 무료 개방",
    "press": "뉴스1",
@@ -322,6 +1050,19 @@
    "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRUFYyNEctMkIzc0pNYzI4TmNTMzNXLVltOTRURXhKSkdhVklTYnlLdnhFYzYyNlhXVnlKREZ3RGhzZ19DR3NTWThoczZJWlpybFM0c1kxR1Q3Q1lyaVdzMA?oc=5",
    "time_src": "page",
    "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-29 08:48",
+   "title": "에버랜드, 눈썰매장 '스노우 버스터' 개장 … 겨울방학 가족 나들이객 ...",
+   "press": "뉴데일리 경제",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950050.html",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "2",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "단체 나들이·체험"
   },
   {
    "published_at": "2026-12-29 08:47",
@@ -364,6 +1105,19 @@
   },
   {
    "published_at": "2026-12-29 08:38",
+   "title": "에버랜드 눈썰매장에서 짜릿함을 느껴보세요",
+   "press": "뉴스1",
+   "url": "https://www.news1.kr/photos/8284968",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "3",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-29 08:38",
    "title": "“하얀 설원 위 짜릿한 질주”, 에버랜드, 눈썰매장 ‘스노우 버스터’ 오픈",
    "press": "삼성물산 뉴스룸",
    "url": "https://news.samsungcnt.com/ko/%EC%A0%84%EC%B2%B4%EA%B8%B0%EC%82%AC/%EB%A6%AC%EC%A1%B0%ED%8A%B8%EB%B6%80%EB%AC%B8/2026-12-%ED%95%98%EC%96%80-%EC%84%A4%EC%9B%90-%EC%9C%84-%EC%A7%9C%EB%A6%BF%ED%95%9C-%EC%A7%88%EC%A3%BC-%EC%97%90%EB%B2%84%EB%9E%9C%EB%93%9C-%EB%88%88%EC%8D%B0%EB%A7%A4%EC%9E%A5-%EC%8A%A4%EB%85%B8/",
@@ -373,6 +1127,19 @@
    "hits": "15",
    "gnews_url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxQQk1rdV9ha2N4bzhmQ25GekJ3RTFseFNiQnUyLUl6UF9DWGpGLWtPZ0hYbHphMWxqeDJWTTNSSHpUeGVpeGZvVktKd2pJT1JhSmJGLU1nUXhyNUNnMUZ1dXdocFVfd3hWSXZ6Z05GZE5hME5kbWkwRHk0MHpqRlFBVUdreVR4VmIyRVRJQUVKU0V1MTJGUnF1eDNZcWJQNF9hd0hsUGNKMkxBTkRqZXlzWWxhSDFWZDNQSHpOR2YydnlvR2YtX1YxVTVUaXRZbjAxRU96ZTAtY1F5OG1LMzlaMzFsaXdVOC1BM2dnY0tScGppWkF2dG9pbDd5WXBUdEJRbEQ4aXA4RUp3T0xhTjNZUDE4aHNDV0RfLWRYTksyejhUSFFoa1V2NUk2OTh4Yy1ENW0yY19nT3NHT3pnbFh2NDdSdmpBdUFydmJHU1dyV0JVMU9HWkcyVXNrLW12Zm13SlJaOWRTeWtLeVNJc0NyNTVYa094NlNDMWVJVS01RU9vcFZ5SU9hVWxjXzYtOWNPYkhFeEM5Wl80dXJtcDBxbHByZ29nTGhtNXZoUmFUM214ckZOczV3SEFB?oc=5",
    "time_src": "page",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2026-12-29 08:38",
+   "title": "'하얀 설원 위 짜릿한 질주' 에버랜드 눈썰매장 오픈",
+   "press": "뉴스1",
+   "url": "https://www.news1.kr/photos/8284969",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "3",
+   "gnews_url": "",
+   "time_src": "naver",
    "topic": "새 시설·이벤트·할인"
   },
   {
@@ -386,6 +1153,19 @@
    "hits": "10",
    "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zSmViU2xsSXFaVG5jRUZPcGFMUE9XWklpNmtIUzlNOUF0RkpjZjRJRWI1SDFWbFhsVGRzYmNpRlBjZ0Y4M2htNlhia2tsVS1VOGVfbk03WC02SjBVMWZnUQ?oc=5",
    "time_src": "page",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2026-12-29 08:26",
+   "title": "설원 가르는 튜브 썰매·먼작귀 축제까지…에버랜드 '스노우 버스터' 순...",
+   "press": "더페어",
+   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99165",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "14",
+   "gnews_url": "",
+   "time_src": "naver",
    "topic": "새 시설·이벤트·할인"
   },
   {
@@ -413,6 +1193,19 @@
    "gnews_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KbnQ4Q1d4OXlNY0o1MzVoU0JnbmpsT1RER2E0LWFKOW1nQjRCX1F6dmVlY0MxdGxTazk1MXgxeFZLMWdhWE9RWWoxVQ?oc=5",
    "time_src": "page",
    "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2026-12-29 00:10",
+   "title": "비엔날레 대만관 논란에 판다 광주 유치 불똥",
+   "press": "gjdream.com",
+   "url": "http://www.gjdream.com/news/articleView.html?idxno=675458",
+   "source": "naver",
+   "collected_at": "2027-01-01 16:50",
+   "match": "body",
+   "hits": "1",
+   "gnews_url": "",
+   "time_src": "naver",
+   "topic": "연예·화제"
   },
   {
    "published_at": "2026-12-28 23:01",
@@ -753,6 +1546,19 @@
    "topic": "기타"
   },
   {
+   "published_at": "2026-12-21 09:41",
+   "title": "‘먼작귀’가 반기는 크리스마스 에버랜드",
+   "press": "헤럴드경제",
+   "url": "https://biz.heraldcorp.com/article/10975611",
+   "source": "google",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "9",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91dXpfUnBsZ3oyVkk2SVo3SE02eE8tVzJFOWtOWUk3SUNoaFROMW96RlJoMVdpdDBfbmxvWUpuS1ZrQWdvb1EyeTllRHRPM0cxOEdSVWxn?oc=5",
+   "time_src": "page",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
    "published_at": "2026-12-21 09:00",
    "title": "에버랜드 '먼작귀(치이카와)' 겨울축제 개막…3월 24일까지 트리·회전목마·한정 굿즈",
    "press": "포커스타임즈",
@@ -762,6 +1568,19 @@
    "match": "title",
    "hits": "12",
    "gnews_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEODR2eXNkR056cjBUZ3B6WlA0MTEtSHlIX2xXRVRuai05UHl5T19pV1gybzhOaHB5YkZpYjFVV3dYU1Z4WHBHSWFtOHdzTHJLRmFNbmllTlc?oc=5",
+   "time_src": "page",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2026-12-17 15:03",
+   "title": "에버랜드 크리스마스 판타지 퍼레이드",
+   "press": "뉴스1",
+   "url": "https://www.news1.kr/photos/8268957",
+   "source": "google",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "3",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjS0phSHFEWUl4WTdvek1MWWR6bmZ2THdEN2dpeEZaTC1QS3pJakdvV2Z1UGtvYnZicFRkbkpjMXlxYXVtSHBxVlRTRQ?oc=5",
    "time_src": "page",
    "topic": "새 시설·이벤트·할인"
   },
@@ -777,6 +1596,19 @@
    "gnews_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KN1lxeWF6OVVPX3QzTEdvMldDME5XcV9FYVVCVnk4dktRRUdkbEdxNUg5R1ZaRW9oXzJzQ0Rnc2JoT2VneklwdnVqZWhQYVZfNnhXNkRsQmdlZlhYRm8zbDRIMkRzTG03NVYxMU1yNWpTNWYzSmQ1X9IBeEFVX3lxTE5KN1lxeWF6OVVPX3QzTEdvMldDME5XcV9FYVVCVnk4dktRRUdkbEdxNUg5R1ZaRW9oXzJzQ0Rnc2JoT2VneklwdnVqZWhQYVZfNnhXNkRsQmdlZlhYRm8zbDRIMkRzTG03NVYxMU1yNWpTNWYzSmQ1Xw?oc=5",
    "time_src": "page",
    "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2026-12-16 10:50",
+   "title": "용인 ‘특례명예시민’ 쌍둥이 판다 루이바오·후이바오, 에버랜드 떠나 중국행…이상일 시장 환송",
+   "press": "대한경제",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151837148650466",
+   "source": "google",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "12",
+   "gnews_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RQVhjdksySE4zRnB4dVktUXhOd094OF9EZ19vZXdUYlo4d09Vc2oxckdSSDV2bFRvZjZoUmJrQXliek45aUFRRk01SnpyYzhDWGI0NEZfU2dyOFZQQk15UXpUNWNSbkdZeFVRVHJZQU9xN1JT?oc=5",
+   "time_src": "feed",
+   "topic": "기타"
   },
   {
    "published_at": "2026-12-15 16:22",
@@ -831,6 +1663,45 @@
    "topic": "기타"
   },
   {
+   "published_at": "2026-12-15 11:00",
+   "title": "에버랜드 쌍둥이 판다 루이·후이바오, 1258일 추억 남기고 중국으로",
+   "press": "뉴데일리 경제",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550050.html",
+   "source": "google",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "3",
+   "gnews_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ucXJWb2pqWm91RzNuNFhPbGNFYkl6dVE3RGRLeGc5a2RUSGJ1OUZfY3ZCb2xvNjAtV3E3STc2T2JxMUUzY3cyZEpIU3EzRks5YVgxUWlwR2g1UmRpNDZZMEJNWDdVNjRjSnBVRldXRWpFdnA0cXRLLXBab9IBgAFBVV95cUxPZVg1SzBPbHJWOVFueTF2NzNoUF9yTTFna3ItTTdZcmhRNkpwdnQ5ZWNJa1BaWU5NZ2RENmVIblU5bVhCbU5QazJyOG5WV1A0MkJTUkVzZG45WXZDaVhzZVgtYlFFc1U4LUZSbmZLNEVMSU0yV09OeGIzMkk3cEFPUQ?oc=5",
+   "time_src": "page",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-14 17:00",
+   "title": "[포토] 에버랜드, ‘먼작귀’와 함께하는 겨울축제 19일 개막",
+   "press": "브릿지경제",
+   "url": "https://m.viva100.com/article/20261214500562",
+   "source": "google",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "5",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kLW5YdXdVcFRhbF9ZTGpoV0l6S2VuSTA1VkJjSndubmswTmpJSEZRa1hHczlsaFRWWmh0U2NUZk5RWTdSeENoSFh6QXZYUVI3dmJMekx3TQ?oc=5",
+   "time_src": "feed",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2026-12-14 13:06",
+   "title": "[아이들과 가볼 만한 곳] 에버랜드, 쌍둥이 판다 루이바오·후이바오 환송식 15일 개최 外",
+   "press": "베이비뉴스",
+   "url": "https://www.ibabynews.com/news/articleView.html?idxno=158245",
+   "source": "google",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "26",
+   "gnews_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VNDV4YmJkZXpsOG92X3FHS21yOGdYMTZHZ3RGMUZZNGo4Ql9Lbmk2YXNmc1ZjYW1RWEFBWWhtcXlTTmNoY1I5dWxlYWdhbGV5bmc2MmhORl9NLUlYbGl5RW0yYnUzU0xHRV94Uw?oc=5",
+   "time_src": "page",
+   "topic": "관광·업계 동향"
+  },
+  {
    "published_at": "2026-12-14 11:47",
    "title": "맥도날드·에버랜드, ‘치이카와 치트키’ 쓰는 유통업계",
    "press": "녹색경제신문",
@@ -853,6 +1724,19 @@
    "match": "title",
    "hits": "18",
    "gnews_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95SnRrVUZ1OV8wSms4RVBuMXVyajBsSXNvc09WSFZoSDlnTk9ZbTduenlncjZyTjJ0SG9BYlBEdF9xRW5TTjFJdzRWN2VMeFdRamo2T0RySFJpMGtQVllIedIBeEFVX3lxTE9GNUtwSDNXQ2xveG9HeDdkam9vUXhBdkV2UDNaTWN6Wk5qempRd2JYakNIRnNhUUZXOFJ1MzNoVVNJMWp5Q3hmOVhkSENQNnc2UVlEWnBnSmVvS0JpZzBMVUM1eE11VGM0cWhwV1UxaWtMNTZJYmhNRw?oc=5",
+   "time_src": "page",
+   "topic": "새 시설·이벤트·할인"
+  },
+  {
+   "published_at": "2026-12-14 09:16",
+   "title": "에버랜드, ‘먼작귀’ 겨울축제 19일 개막…10m 트리·5m 조형물 설치",
+   "press": "헤럴드경제",
+   "url": "https://biz.heraldcorp.com/article/10968211",
+   "source": "google",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "14",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mMWQ4ZDBPMzFHeFhoZ1llZ3ktYjFZcFZPbEtDLWNROU9VRTM1QjE2RkFKVTcwd0ZrSWZBaGhYWUM3WDY4eXdYeEZodjllbTEwT2Z6dzln?oc=5",
    "time_src": "page",
    "topic": "새 시설·이벤트·할인"
   },
@@ -922,6 +1806,19 @@
    "topic": "기타"
   },
   {
+   "published_at": "2026-12-08 09:14",
+   "title": "중국행 앞둔 에버랜드 ’쌍둥이 판다’ 루이·후이바오…15일 환송식",
+   "press": "연합뉴스TV",
+   "url": "https://www.yonhapnewstv.co.kr/news/AKR20261208091423trE",
+   "source": "google",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "9",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51dkNQdEpWZ1FFRFRQQzVPZG1nQ0RFUlRuQ1lkS1RPc3lpX3JvMkZDOXZmX01yS1dqMjZVNEJEYmNDSUpQSDFvRS1LbjJsMDFBRTRWLUxhQ0hoTWtEVVFjaXJQZnJmRG8?oc=5",
+   "time_src": "page",
+   "topic": "기타"
+  },
+  {
    "published_at": "2026-12-08 08:41",
    "title": "에버랜드, 15일 쌍둥이 판다 '루이·후이바오' 환송식 개최…11일까지 일반 공개",
    "press": "아시아경제",
@@ -931,6 +1828,19 @@
    "match": "title",
    "hits": "8",
    "gnews_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MSjNTeEg4Vkd2Y3AyVVE1czVIc1M2VVcydm9pOTFjSDFlaXJkN28zOTgzUmNQWThGZmwxajcwWmxYNFRMX2tLcVkwSHZrdWtLVEloanJjeTl5c1ZWNmcwcktB?oc=5",
+   "time_src": "page",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-12-07 14:46",
+   "title": "'양의 해' 앞두고 에버랜드서 '흑비양' 태어나…오늘부터 일반에 공개",
+   "press": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/IPT20261207000009365?section=gallery/index&page=7",
+   "source": "google",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "1",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNmNQbTB5SXdBWVZubTNmYlhybWVpQ21oZE1ma2lsTS1EX3VHOVRkU0JvdlJYWG5fODFad3NROXJWMzgxclZkMzVhRVQwT3I4YnExVEFuZ09XMG0wcFZVLWY5cDduT1YzSGRDZjI5ZjhtLThKek8zZXBEZGFVY0NSN3h3?oc=5",
    "time_src": "page",
    "topic": "기타"
   },
@@ -974,6 +1884,19 @@
    "topic": "기타"
   },
   {
+   "published_at": "2026-12-02 11:12",
+   "title": "양의 해 한달 앞두고…에버랜드 ‘아기 흑비양’ 태어났다",
+   "press": "동아일보",
+   "url": "https://www.donga.com/news/Economy/article/all/20261202/135128167/1",
+   "source": "google",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "7",
+   "gnews_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1raGJRT1loYTNPQWJGY1Q4aXE5UHdkU1QzdG90VlE4dVh5bmlROUo2bnRYVnFkVG9pVHRIaW5zN2ZCWUFOY20td3VCU1lLaDFEYWJvblJGSTNvNmhaX05xcW9BSXAwQThhemI1VWZvbjRRWks2S1HSAWZBVV95cUxNWXJFU1dPX1NrLUx2dzRXVGR1XzEzaFUzT09nUVVLQkJSYS1Pd0FXTnRxYlNUdkxwOFgyckpmc1hVY2RxYk4xaURGei1FVi1HSU1FV3A0VlpHdVpBMGRHVzZPQVJyZVE?oc=5",
+   "time_src": "page",
+   "topic": "기타"
+  },
+  {
    "published_at": "2026-11-25 08:43",
    "title": "올겨울 에버랜드·캐리비안 베이에 ‘먼작귀’ 뜬다",
    "press": "삼성물산 뉴스룸",
@@ -985,6 +1908,45 @@
    "gnews_url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNQ3BiU29uV09GdlRGN2dyVWpTa25YTV9BLTdZc24wWkRYTnRPQjZfTHpUcEpuUWdNcDJ2dktWd2hOZndkeGcwZGtZYVdEX0RSblJUMy1HeF9wRkN1bzVsS3Y5NW9EZW1fY0RXYjBueGpHUXNWbEo5bW1keUkySGZFU1ZSUkxHRGFtWnhYZ3A1VS1CUllvZVpBUm12OUk1V2djTklZelh1MkthRXMxOHYxMUttemtnc2hHRGZZU3RUSEVVZFYyeE9HY05tOHNKWTg1eDBaSVdkSkwwaDlQWEhtUXVXRGE0dzZ5ZUx4Z1J6d1ItZlJ6dnRqWlplSmhTQmttbEhBRURBTDRma3lyNk1RY0kwbGdLMFVZQ01tUmpLMGVZd3ZJOTNCY2NWRV9qMEhKZlYwZDVXU0ZZTi1DWWRnUWZnMzlidlJtcjVxc01JbVdHeERXRzdIc0l6VTZ6QjNZQ0dURzZZWmc3T1BSSlpCZ05jR1RNV1BSQ181T0JKbC02dVVMZkw5bTR3UlFoMUl2dzRVWnY3WjBZbThpaEVOUVItZFlpam9iTzh5VExNLUgxdw?oc=5",
    "time_src": "page",
    "topic": "관광·업계 동향"
+  },
+  {
+   "published_at": "2026-11-23 16:26",
+   "title": "에버랜드×먼작귀 '홀리데이 위시' 12월 19일 개막…치이카와 친구들과 겨울 보낸다",
+   "press": "포커스타임즈",
+   "url": "https://focustimes.co.kr/View.aspx?No=4325106",
+   "source": "google",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "13",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lYTVTUGUxRnZRSng1XzA0WHlfMXhaVlNWS0F3YXg1dW5nNHlETGpha0R5MkUwdHZVbVAwYTc1d1owVU5uRHQ0M0V6Y3JOQml5OFZZUEZaT0E?oc=5",
+   "time_src": "page",
+   "topic": "관광·업계 동향"
+  },
+  {
+   "published_at": "2026-11-23 03:22",
+   "title": "에버랜드 펭귄 베이비보들인형 소, 22.5cm, 1개",
+   "press": "toss.im",
+   "url": "https://toss.im/_m/HqwxmEgn",
+   "source": "google",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "2",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5yLVB5NWxWTTZVMFk3VWc4VzZUeXljTnI0Q1ZBQXpySFFmTmt1OHFpeWdWRDQ3XzhYSG1RLURtbU8?oc=5",
+   "time_src": "feed",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-11-17 16:56",
+   "title": "프로야구 삼성, 우승 공약 지켰다…에버랜드서 팬 2천명과 축제",
+   "press": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261117148300007",
+   "source": "google",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "11",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81WGo4MlBWSm1ZMWZZcHRIVEtJelR6SW05cldBREhIVnlNVnkwZEtad1IyX0txaHlaa21Cd253TDFPZ082WjdoY1VRY04zVVU2VXI4OVpTU0czQ3PSAWBBVV95cUxPT1ktdmN2dDIyNlZob2IxOWNrSDVjUVhlZjlqZWFaQXpza0lwM0dUUDF4UUFwUElYMFpfYVRrRmFDelBXREFPaHZMSHNmN0FWeEV0NXlubUEyREgyS190Ynk?oc=5",
+   "time_src": "page",
+   "topic": "새 시설·이벤트·할인"
   },
   {
    "published_at": "2026-11-13 08:00",
@@ -1052,6 +2014,45 @@
    "topic": "새 시설·이벤트·할인"
   },
   {
+   "published_at": "2026-11-10 10:30",
+   "title": "에버랜드 '슈바오' 공개 열흘 만에 5만명 방문…쌍둥이 판다와 작별 준비",
+   "press": "전자신문",
+   "url": "https://www.etnews.com/20261110000167",
+   "source": "google",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "7",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4yb252MkZ0MnFuMTRyMzNmX09SSklSeXlXakZJc3VNbWpielFNekxka0RDaW5Yd2VQWGczRUkyaXprOWx6TjB4SC1RR19GQQ?oc=5",
+   "time_src": "page",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-11-10 08:46",
+   "title": "에버랜드, 아기 판다 ‘슈바오’ 보러 열흘간 5만명 발길",
+   "press": "삼성물산 뉴스룸",
+   "url": "https://news.samsungcnt.com/ko/%EC%A0%84%EC%B2%B4%EA%B8%B0%EC%82%AC/%EB%A6%AC%EC%A1%B0%ED%8A%B8%EB%B6%80%EB%AC%B8/2026-11-%EC%97%90%EB%B2%84%EB%9E%9C%EB%93%9C-%EC%95%84%EA%B8%B0-%ED%8C%90%EB%8B%A4-%EC%8A%88%EB%B0%94%EC%98%A4-%EB%B3%B4%EB%9F%AC-%EC%97%B4%ED%9D%98%EA%B0%84-5%EB%A7%8C%EB%AA%85-%EB%B0%9C%EA%B8%B8/",
+   "source": "google",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "14",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPdHVOekZFZkJDcnNSNExUVmFtM1NZd3BncXJUZFh4UUhGWWJ1VlBZa1ltU1hBdVI0aFlsTk1JX2N3R0lnZE9xOFNLcmp5aTVBTXEyQWVKNU5lTDBKc2FaeklCMWdCemZjaUtTc0pTZkM1WTFjS18xRE12eGlwQm5qb2Nvc2ExcFBJWV9tQU9JN0RkSlJoNzJZcW5GZk9GU0hnam9EbXR2cTE2YUNzOEZQQURlYnZmWUNrNk5SV1FjOXF5aWRRTmxFTnAtSldGWm5XZmVnWnVHSE1Pc3FMZDZENlhaUjZMR2hBaFNGLUFUbGN6a1ZBUVZ4clZGYktrd3hEM0JZNnhpNURhTGwwM21hWGUxUWhiODZJd21vRDVtclA2OGNxX0pSUHo3aWZEckJiRzJwV05wUl9fdVNEUmJ0WHBhd1VRaVhoV19VQzA4dTE1bTV5dDF6NnRCeTNhU21IR3h5UVVBSnpKQjBNZU9xMndDYWF1dW1zWURnbmJxVWFyQVRRVlMzQ2NJdko5VXpMOWpnbHRXblg2MEtBZ0lHLTVpbXNscVNBcnd1dnI2enpocmxfQlR2SDU4cw?oc=5",
+   "time_src": "page",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-10-27 10:00",
+   "title": "에버랜드, 아기 판다 ‘슈바오’ 오는 30일 일반 공개",
+   "press": "삼성물산 뉴스룸",
+   "url": "https://news.samsungcnt.com/ko/%EC%A0%84%EC%B2%B4%EA%B8%B0%EC%82%AC/%EB%A6%AC%EC%A1%B0%ED%8A%B8%EB%B6%80%EB%AC%B8/2026-10-%EC%97%90%EB%B2%84%EB%9E%9C%EB%93%9C-%EC%95%84%EA%B8%B0-%ED%8C%90%EB%8B%A4-%EC%8A%88%EB%B0%94%EC%98%A4-%EC%98%A4%EB%8A%94-30%EC%9D%BC-%EC%9D%BC%EB%B0%98-%EA%B3%B5%EA%B0%9C/",
+   "source": "google",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "16",
+   "gnews_url": "https://news.google.com/rss/articles/CBMipANBVV95cUxQOTlVMENRZDYyOFVXYkZsWDdaSGNoYWs5aFNBNXRsV2dtcHRvaUlodEVTRnNEU3FtMXhpS0xvNk11WXhwR1dKNmZiVzVQN2NjeVNEa1VZNnBCVzBFcHl2LVFvQ0tEUmRrQWFPNVV2TGx4cDdLUlFQZUhXdlhCTkRDbG5WWklkcm5hTUo3QXJTRFd2OTNTcDlPLU42MzdhOVNyT3cyOFQzVDBkckpTNnRDUDQ2dHlxeWx4eUw2YWdfLVNkejJ4N3gybC1iUWNxUHl2XzEyOUJvNS1GZmpRS0xZYzVoYlpzUmZWNVN1MzVpa0pqUE5MY3JabkZueWdCLUppNWVzNzNIOW1XWjk4ckdHbFJMYlZlS1Vtel9wSkFtdEJZN2FSb3BMWk51bWFpLWsxVTUxeTA3bDMzZ1Q0MEExelB4bGtrS29wZVVEd28zTEJubWVfVWhNYkYxczJ3ZXRYWTVHWU9tWVMwX2pUcktrcTFQY29HUGVNaF9kdXdkQjZmN2pZZzB3VHRuNFVmalMzOW9IUUZaY3lUeWg5WWMxck9yYjc?oc=5",
+   "time_src": "page",
+   "topic": "기타"
+  },
+  {
    "published_at": "2026-10-27 10:00",
    "title": "에버랜드, 막내 판다 '슈바오' 30일 일반 공개",
    "press": "연합뉴스",
@@ -1061,6 +2062,32 @@
    "match": "title",
    "hits": "14",
    "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUODlkM3o2NklyZks0dm9VbjhVaW5GQVBuSWh4cGhUMXlCcmlCdk5LUGcwNGZ5YUppUmpoM0ROZUtZYlprM1JaLWRYeGZYeUhFVmgzaHVEWFJGSjTSAWBBVV95cUxOTXNCeVZZbktVekV6RGxYdmhSNHJhdWZ5TmQwVi14Vlo3N2ZNV0JHZ2pZbmNoMUJVNUZjSUtBTFVFc2RnQUhCZTN3SXRYUlZhZlhXOEdEQzBTaDd5TkVkMWY?oc=5",
+   "time_src": "page",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-10-19 10:49",
+   "title": "“12월엔 중국으로”…에버랜드 쌍둥이 판다, 12월 11일까지 만난다",
+   "press": "경기일보",
+   "url": "https://www.kyeonggi.com/article/20261019580094",
+   "source": "google",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "9",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83V1RTcXptZ05JWkhURUZ1eS10ZGc0V2dqYXA0ZDJtcGJKWV9lMkk5RzFXa1ZhR0RKQmxnTVh4aGtKZ29tVFh1VmFQS3ZubVExMXhoSkZXM01XRGs?oc=5",
+   "time_src": "page",
+   "topic": "기타"
+  },
+  {
+   "published_at": "2026-10-14 09:41",
+   "title": "에버랜드서 '동물계 핵인싸' 카피바라 세쌍둥이 탄생",
+   "press": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261014038100061",
+   "source": "google",
+   "collected_at": "2027-01-01 16:50",
+   "match": "title",
+   "hits": "9",
+   "gnews_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zUkJFeURxbWt2QV80MjBNZXY3X0VMZHlhNThmOUhjcDM3UVNQRTBtWnpaczYzUVNxTHNQSlV0VDFoTWJyNVcyNmRQbGM0dlVlNU10OUdZeUV5dDTSAWBBVV95cUxQSjJkWUIxMGdlUE1mWUh5WkkzS282d2s4ZXcxYlFwOGd1a0pEbWxGeldMNGJ0VThYVTIyRzZldEVUa1gtbE5uNWtvNnA0M0s2NjZRZzFmaHJuQ0RzZVNPQWE?oc=5",
    "time_src": "page",
    "topic": "기타"
   }
