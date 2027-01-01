@@ -598,6 +598,7 @@ async function loadHealth() {
   const done = runs.find((x) => x.status === "completed");
   const running = runs.find((x) => x.status !== "completed");
   if (!done) return;
+  lastRunAt = done.updated_at; showLastRun();
   const age = Date.now() - new Date(done.updated_at).getTime();
   let color = "var(--good)", label = "수집기 정상", note = `마지막 실행 ${ago(age)}`;
   if (done.conclusion !== "success") {
@@ -612,6 +613,13 @@ async function loadHealth() {
   el.innerHTML = `<span class="dot" style="background:${color}"></span><span>${label}</span><span class="sub">${note}</span>`;
   el.hidden = false;
 }
+// 마지막으로 수집기가 돈 시각(새 기사가 없어도 바뀜). Actions 기록을 못 읽으면 표시하지 않음
+let lastRunAt = null;
+function showLastRun() {
+  const m = $("#meta"); if (!m || !lastRunAt || !m.textContent) return;
+  const t = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" }).format(new Date(lastRunAt));
+  m.textContent = m.textContent.replace(/ · 마지막 수집 .*$/, "") + ` · 마지막 수집 ${t} (KST)`;
+}
 loadHealth();
 
 load().then((d) => {
@@ -619,7 +627,8 @@ load().then((d) => {
     d.items.filter((r) => r.topic === b).length - d.items.filter((r) => r.topic === a).length);
   state.all = d.items.filter((r) => r.published_at).map((r) => ({ ...r, topic: r.topic || "기타", _t: parse(r.published_at).getTime(), _d: r.published_at.slice(0, 10) }))
     .sort((a, b) => b._t - a._t);
-  $("#meta").textContent = `키워드 "${d.keyword}" · 누적 ${fmt(d.total)}건 · 마지막 새 기사 반영 ${d.updated_at} (KST) · 수집은 1시간마다 확인해요`;
+  $("#meta").textContent = `키워드 "${d.keyword}" · 누적 ${fmt(d.total)}건`;
+  showLastRun();
   render();
 }).catch((e) => {
   $("#meta").textContent = "";
